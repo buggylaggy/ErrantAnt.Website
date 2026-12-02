@@ -1,43 +1,90 @@
 ---
+import { contact } from "../data/site";
+
 /** The privacy policy of the Errant Ant app, which the app's Settings → About → Privacy policy opens. */
 ---
 <article class="policy">
-  <h1>Errant Ant Privacy Policy</h1>
-  <p class="policy-date">Effective date: 26 October 2026</p>
+  <header class="policy-head">
+    <p class="eyebrow">Errant Ant</p>
+    <h1>Privacy policy</h1>
+    <p class="policy-date">Effective 2 December 2026</p>
+  </header>
 
-  <h2>Personal data we collect</h2>
-  <p>
-    We do not collect personal data. Errant Ant does not require an account, and it contains no analytics, advertising,
-    tracking or crash reporting.
-  </p>
+  <div class="policy-promise">
+    <p><strong>We do not collect personal data.</strong></p>
+    <p>
+      Errant Ant needs no account and contains no analytics, advertising, tracking or crash reporting. We run no server
+      that receives your books, your reading or your learning.
+    </p>
+  </div>
 
-  <h2>Data stored on your device</h2>
-  <p>
-    Your books, reading progress, vocabulary, notes and boards are stored on your device and are not sent to us or to
-    any third party. Dictionary lookups and translations run on your device.
-  </p>
+  <section>
+    <h2>Data stored on your device</h2>
+    <p>
+      Your books, reading progress, vocabulary, notes, boards and settings, including any API keys you enter, are stored on
+      your device. They are not sent to us. Dictionary lookups and offline translations run on your device.
+    </p>
+  </section>
 
-  <h2>Third-party services</h2>
-  <p>Errant Ant connects to the internet only when you use a feature that needs it:</p>
-  <ul>
-    <li>Project Gutenberg, when you browse its catalog or download a book.</li>
-    <li>GitHub, when you download a dictionary or a translation pack.</li>
-  </ul>
-  <p>
-    These services receive the information sent with any internet request, such as your IP address, and handle it under
-    their own privacy policies: <a href="https://www.gutenberg.org/policy/privacy_policy.html">Project Gutenberg</a> and
-    <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a>.
-  </p>
+  <section>
+    <h2>Internet features you choose to use</h2>
+    <p>Errant Ant connects to the internet only when you use a feature that needs it:</p>
+    <ul>
+      <li><strong>Project Gutenberg</strong> and its mirrors, when you browse its catalog or download a book.</li>
+      <li><strong>GitHub</strong>, when you download a dictionary or a translation pack.</li>
+      <li>
+        <strong>AI services you connect.</strong> If you add your own API key for OpenAI, Anthropic, OpenRouter, Google
+        Gemini, DeepSeek, Groq or another compatible server and use an AI feature, such as Translate with AI, Generate or
+        natural voices, the text that feature needs (for example a word and its sentence, a passage, or your topic) is sent
+        from your device directly to that provider, under your account and its terms. If you connect Claude Code or Codex
+        on your computer, Errant Ant hands the request to that program, which sends it to its provider. We never receive
+        it.
+      </li>
+      <li>
+        <strong>Sync.</strong> If you add a WebDAV server, your library is copied to and from that server, which you choose
+        and control.
+      </li>
+    </ul>
+    <p>
+      These services receive what any internet request carries, such as your IP address, and handle it under their own
+      privacy policies.
+    </p>
+  </section>
 
-  <h2>Deleting your data</h2>
-  <p>
-    You can delete your library and learning data at any time in Settings → About → Reset all data. To remove
-    everything, including downloaded dictionaries and translation packs, uninstall Errant Ant and delete its data folder.
-  </p>
+  <section>
+    <h2>System lookup on macOS</h2>
+    <p>
+      If you turn on system lookup, Errant Ant reads the text you have selected, or the part of the screen you pick, only
+      when you press its shortcut, and recognizes text with Apple's on-device Vision framework. macOS asks you for the
+      Accessibility and Screen Recording permissions it needs. What it reads stays on your device unless you then use an AI
+      feature as described above.
+    </p>
+  </section>
 
-  <h2>Changes to this policy</h2>
-  <p>We may update this Privacy Policy. Changes are posted on this page with a new effective date.</p>
+  <section>
+    <h2>Purchases</h2>
+    <p>
+      Steam and the Microsoft Store handle purchases and downloads under their own privacy policies. Errant Ant receives no
+      payment or account information from them.
+    </p>
+  </section>
 
-  <h2>Contact us</h2>
-  <p>Questions about this Privacy Policy: <a href="mailto:dev@buggylaggy.com">dev@buggylaggy.com</a></p>
+  <section>
+    <h2>Deleting your data</h2>
+    <p>
+      You can delete your library and learning data at any time in Settings → About → Reset all data, and remove API keys
+      and sync servers in Settings. To remove everything, including downloaded dictionaries and translation packs,
+      uninstall Errant Ant and delete its data folder. Copies on a sync server you added stay there until you delete them.
+    </p>
+  </section>
+
+  <section>
+    <h2>Changes to this policy</h2>
+    <p>We may update this policy. Changes are posted on this page with a new effective date.</p>
+  </section>
+
+  <section>
+    <h2>Contact us</h2>
+    <p>Questions about this policy: <a href={`mailto:${contact}`}>{contact}</a></p>
+  </section>
 </article>

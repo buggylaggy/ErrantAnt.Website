@@ -1,0 +1,15 @@
+---
+import { languages } from "../data/site";
+---
+<section class="languages" id="languages">
+  <div class="section-head on-dark">
+    <p class="eyebrow">Languages</p>
+    <h2>Read in {languages.length} languages. Use it in all of them.</h2>
+    <p>Books in any of these are counted word by word, Chinese and Japanese included, and the app itself speaks each one.</p>
+  </div>
+  <ul class="language-cloud">
+    {languages.map((language, index) => (
+      <li lang={language.code} style={`--delay: ${(index % 7) * 0.6}s`}>{language.name}</li>
+    ))}
+  </ul>
+</section>

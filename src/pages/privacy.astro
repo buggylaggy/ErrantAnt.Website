@@ -1,4 +1,9 @@
 ---
-import SitePage from "../layouts/SitePage.astro";
+import PrivacyPolicy from "../components/PrivacyPolicy.astro";
+import BaseLayout from "../layouts/BaseLayout.astro";
 ---
-<SitePage page="privacy" />
+<BaseLayout title="Privacy policy · Errant Ant" description="The privacy policy of the Errant Ant app.">
+  <div class="policy-page">
+    <PrivacyPolicy />
+  </div>
+</BaseLayout>

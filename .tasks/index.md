@@ -2,6 +2,7 @@
 
 | Task | Status | Queue | Goal |
 | --- | --- | --- | --- |
+| [20261202-site-redesign](archive/2026-12/20261202-site-redesign.md) | completed | current | Redesign errantant.com in the app's current look (quiet library art, Gouache palette, Source fonts, fresh screenshots) with an interactive reading sample and an up-to-date privacy policy |
 | [20261103-get-it-from](archive/2026-11/20261103-get-it-from.md) | completed | current | The banner store tiles' captions read "Get it from Microsoft Store" and "Get it from Steam" |
 | [20261103-store-logos](archive/2026-11/20261103-store-logos.md) | completed | current | The banner's store tiles carry the stores' own marks: Microsoft's badge with "Windows" in place of the mascot, Valve's white Steam logo alone |
 | [20261103-store-tiles](archive/2026-11/20261103-store-tiles.md) | completed | current | The Steam tile links to its store page, and the Microsoft Store and Steam tiles replace the two banner tiles left of the logo |

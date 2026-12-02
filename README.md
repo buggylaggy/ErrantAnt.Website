@@ -1,18 +1,22 @@
 # ErrantAnt.Website
 
-The website of Errant Ant at errantant.com: a start page in the style of the app's under a banner that rebuilds the
-Steam library art's tile wall from real tiles, its Microsoft Store and Steam links among them, and a privacy
-policy at `/privacy/`. It is an Astro static site; its top bar, pages, tiles, motion and backdrop come from the shared
-`vui-web` package (`/home/yuki/project/VUI.Web`), pinned in `packages/`. Both page files render the whole site from
-`src/layouts/SitePage.astro` with their own page on show, so moving between them animates in place while each file still
-works on its own. The app screenshots in the first group are WebP files in `public/screenshots/`. In `public/brand/`, the
-logo is a WebP copy of a Steam asset in the ErrantAnt repository's `Assets/` folder, as are `favicon.ico` (its 16, 32
-and 48 px entries), `apple-touch-icon.png` and the link preview `social.png` (the main capsule); `wordmark.svg` is the
-app's title art (`tools/art/errant-ant-title.vcanvas`) and `icons.svg` a sprite of the app's icons that the banner's
-tiles draw with. The store tiles carry the stores' own marks: `microsoft-store-badge.svg` is Microsoft's "Download from
-the Microsoft Store" badge as served at `get.microsoft.com/images/en-us%20dark.svg`, and `steam-logo.svg` is Valve's
-Steam logo from its store header, given a valid viewBox and the white that Valve's brand guidelines set for dark
-backgrounds.
+The website of Errant Ant at errantant.com, in the app's Gouache look: a home page and the app's privacy policy at
+`/privacy/`. It is an Astro static site with no UI library: `src/layouts/BaseLayout.astro` holds the head, header and
+footer, the home page's sections are components in `src/components/` (the painted hero, the "Try a page" reading sample
+with its Word panel, how it works, features, languages, and the closing store buttons), and shared facts (store links,
+contact, the learning languages) live in `src/data/site.ts`; the reading sample's pages are in `src/data/passages.ts`.
+Styles are `src/styles/site.css`, on the app's Gouache scheme colors; Source Serif 4 and Source Sans 3 are self-hosted
+through Fontsource.
+
+Images: `public/art/` holds WebP copies of the author's Steam art in the ErrantAnt repository's `Assets/Steam/` (the
+quiet library painting `library_hero_r3_03_quiet_library_3840x1240.png`, the painted start page background
+`gouache-c-home-background-1920x1080.png`) and of the Reader's Edition app icon
+(`src/ErrantAnt.App/Resources/Assets/AppIcon/readers-edition.png`), which also gives `favicon.ico` and
+`apple-touch-icon.png`; the link preview `social.png` is cut from `store_header_capsule_quiet_library_with_tagline_920x430.png`.
+`public/screenshots/` holds screenshots of the shipped app at 1600 × 1000. The store buttons carry the stores' own marks:
+`microsoft-store-badge.svg` is Microsoft's "Download from the Microsoft Store" badge as served at
+`get.microsoft.com/images/en-us%20dark.svg`, and `steam-logo.svg` is Valve's Steam logo from its store header, given a
+valid viewBox and the white that Valve's brand guidelines set for dark backgrounds.
 
 ## Local development
 
@@ -27,16 +31,6 @@ Build the production site into `dist/` and serve it locally with:
 npm run build
 npm run preview
 ```
-
-## Updating VUI.Web
-
-Pack the new version in the VUI.Web repository, copy the tarball into `packages/`, then install it by its file name:
-
-```bash
-npm install vui-web@file:packages/vui-web-0.4.0.tgz
-```
-
-Remove the previous tarball once nothing depends on it.
 
 ## GitHub Pages
 

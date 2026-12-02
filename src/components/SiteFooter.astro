@@ -1,0 +1,19 @@
+---
+import { contact, stores } from "../data/site";
+---
+<footer class="site-footer">
+  <div class="footer-brand">
+    <img src="/art/readers-edition-256.webp" alt="" width="44" height="44" loading="lazy" />
+    <div>
+      <p class="footer-title">Errant Ant</p>
+      <p>Learn languages through reading.</p>
+    </div>
+  </div>
+  <nav aria-label="Footer">
+    <a href={stores.steam}>Steam</a>
+    <a href={stores.microsoft}>Microsoft Store</a>
+    <a href="/privacy/">Privacy policy</a>
+    <a href={`mailto:${contact}`}>Contact</a>
+  </nav>
+  <p class="footer-legal">© 2026 Buggy Laggy Limited</p>
+</footer>

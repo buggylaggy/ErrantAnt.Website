@@ -1,0 +1,183 @@
+---
+import { passages } from "../data/passages";
+
+/** The reading sample: a page of a real book with its words colored by how well the reader knows them, and a Word panel. */
+// A term carries the punctuation right after it, so a line never starts with that comma or full stop.
+type Segment = { text: string } | { term: string; key: string; phrase: boolean; after: string };
+
+const marker = /\[\[([^\]]+)\]\]|\[([^\]]+)\]/g;
+
+const pages = passages.map((passage, index) => {
+  const sentences = passage.text.split(/(?<=[.!?。])\s*/).filter(Boolean);
+  const segments: Segment[] = [];
+  let last = 0;
+  for (const match of passage.text.matchAll(marker)) {
+    if (match.index > last) segments.push({ text: passage.text.slice(last, match.index) });
+    const term = match[1] ?? match[2];
+    const end = match.index + match[0].length;
+    const after = /^[^\s\p{L}\p{N}\[]*/u.exec(passage.text.slice(end))![0];
+    segments.push({ term, key: `${index}:${term.toLowerCase()}`, phrase: match[1] !== undefined, after });
+    last = end + after.length;
+  }
+  segments.push({ text: passage.text.slice(last) });
+
+  const terms = Object.fromEntries(
+    Object.entries(passage.terms).map(([term, facts]) => {
+      const sentence = sentences.find((s) => s.toLowerCase().includes(`[${term}]`)) ?? "";
+      // Shown as the text writes it ("Träumen"), while keyed in lower case.
+      const shown = segments.find((segment) => "key" in segment && segment.key === `${index}:${term}`);
+      return [`${index}:${term}`, { ...facts, term: shown && "term" in shown ? shown.term : term, sentence: sentence.replace(marker, (_, phrase, word) => phrase ?? word), title: passage.title }];
+    })
+  );
+  return { ...passage, segments, terms };
+});
+
+const data = Object.assign({}, ...pages.map((page) => page.terms));
+const first = Object.keys(pages[0].terms)[1];
+---
+<section class="try" id="try" data-try>
+  <div class="section-head">
+    <p class="eyebrow">Try a page</p>
+    <h2>See what you know, as you read.</h2>
+    <p>
+      Words you still need stand out; the ones you know fade away. Click a colored word to open its Word panel, then tell
+      it how you did.
+    </p>
+  </div>
+
+  <div class="try-tabs" role="tablist" aria-label="Book language">
+    {pages.map((page, index) => (
+      <button role="tab" type="button" aria-selected={index === 0 ? "true" : "false"} data-tab={index} lang={page.lang}>{page.label}</button>
+    ))}
+  </div>
+
+  <div class="try-stage">
+    <div class="book">
+      {pages.map((page, index) => (
+        <article class="book-page" data-page={index} hidden={index !== 0} lang={page.lang}>
+          <header>
+            <p class="book-title">{page.title}</p>
+            <p class="book-author">{page.author}</p>
+          </header>
+          <p class="book-text">
+            {page.segments.map((segment) =>
+              "term" in segment ? (
+                <span class="glue"><button type="button" class:list={["mark", { phrase: segment.phrase }]} data-term={segment.key}>{segment.term}</button>{segment.after}</span>
+              ) : (
+                segment.text
+              )
+            )}
+          </p>
+          <footer class="book-folio">{index + 1}</footer>
+        </article>
+      ))}
+    </div>
+
+    <aside class="word-panel" aria-live="polite" data-panel>
+      <p class="panel-term"><span class="mark" data-panel-term></span></p>
+      <p class="panel-base" data-panel-base></p>
+      <p class="panel-known"><b data-panel-percent></b> <span data-panel-count></span></p>
+      <div class="panel-meter"><span data-panel-meter></span></div>
+      <h3>Meaning</h3>
+      <p class="panel-meaning" data-panel-meaning></p>
+      <h3>Met in</h3>
+      <blockquote class="panel-sentence" data-panel-sentence></blockquote>
+      <p class="panel-source" data-panel-source></p>
+      <div class="panel-track" role="group" aria-label="How did you do?">
+        <button type="button" data-answer="missed">Didn't know it</button>
+        <button type="button" data-answer="knew">Knew it</button>
+        <button type="button" data-answer="mastered">Mastered</button>
+      </div>
+    </aside>
+  </div>
+
+  <script type="application/json" data-try-terms set:html={JSON.stringify({ terms: data, first })} />
+</section>
+
+<script>
+  interface Term { term: string; meaning: string; base?: string; met: number; known: number; sentence: string; title: string; mastered?: boolean }
+
+  const root = document.querySelector<HTMLElement>("[data-try]");
+  const source = root?.querySelector<HTMLScriptElement>("[data-try-terms]");
+  if (root && source) {
+    const { terms, first } = JSON.parse(source.textContent ?? "{}") as { terms: Record<string, Term>; first: string };
+    const panel = root.querySelector<HTMLElement>("[data-panel]")!;
+    const part = (name: string) => panel.querySelector<HTMLElement>(`[data-panel-${name}]`)!;
+    let current = first;
+
+    // How strongly a term is colored, as the app does: a word met once and never understood is new; otherwise the share
+    // of meetings without help takes the color away, and Mastered takes all of it.
+    const paint = (element: HTMLElement, term: Term) => {
+      const isNew = !term.mastered && term.known === 0 && term.met <= 1;
+      element.classList.toggle("new", isNew);
+      element.classList.toggle("mastered", Boolean(term.mastered));
+      element.style.setProperty("--strength", term.mastered ? "0" : String(isNew ? 0.85 : 1 - term.known / term.met));
+    };
+
+    const escape = (text: string) => text.replace(/[&<>]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" })[c]!);
+
+    const show = (key: string) => {
+      const term = terms[key];
+      if (!term) return;
+      current = key;
+      const percent = Math.round((term.known / term.met) * 100);
+      part("term").textContent = term.term;
+      paint(part("term"), term);
+      part("base").textContent = term.base ? `counted as ${term.base}` : "";
+      part("percent").textContent = term.mastered ? "Mastered" : `${percent}%`;
+      part("count").textContent = term.mastered ? "" : `known · ${term.known} of ${term.met}`;
+      part("meter").style.width = `${term.mastered ? 100 : percent}%`;
+      part("meaning").textContent = term.meaning;
+      const sentence = escape(term.sentence);
+      const word = escape(term.term);
+      const at = sentence.toLowerCase().indexOf(word.toLowerCase());
+      part("sentence").innerHTML = at < 0 ? sentence : `${sentence.slice(0, at)}<mark>${sentence.slice(at, at + word.length)}</mark>${sentence.slice(at + word.length)}`;
+      part("source").textContent = term.title;
+      panel.querySelectorAll<HTMLButtonElement>("[data-answer]").forEach((button) => {
+        button.setAttribute("aria-pressed", button.dataset.answer === "mastered" && term.mastered ? "true" : "false");
+      });
+      root.querySelectorAll<HTMLElement>(".book .mark").forEach((mark) => mark.classList.toggle("selected", mark.dataset.term === key));
+      panel.classList.remove("flash");
+      void panel.offsetWidth;
+      panel.classList.add("flash");
+    };
+
+    const repaint = (key: string) => {
+      root.querySelectorAll<HTMLElement>(`.book .mark[data-term="${CSS.escape(key)}"]`).forEach((mark) => paint(mark, terms[key]));
+    };
+
+    Object.keys(terms).forEach(repaint);
+
+    root.addEventListener("click", (event) => {
+      const target = event.target as HTMLElement;
+      const mark = target.closest<HTMLElement>(".book .mark");
+      if (mark?.dataset.term) {
+        show(mark.dataset.term);
+        return;
+      }
+      const answer = target.closest<HTMLElement>("[data-answer]")?.dataset.answer;
+      if (answer) {
+        const term = terms[current];
+        if (answer === "mastered") term.mastered = !term.mastered;
+        else {
+          term.mastered = false;
+          term.met += 1;
+          if (answer === "knew") term.known += 1;
+        }
+        repaint(current);
+        show(current);
+        return;
+      }
+      const tab = target.closest<HTMLElement>("[data-tab]");
+      if (tab) {
+        const index = tab.dataset.tab!;
+        root.querySelectorAll<HTMLElement>("[data-tab]").forEach((other) => other.setAttribute("aria-selected", String(other === tab)));
+        root.querySelectorAll<HTMLElement>("[data-page]").forEach((page) => (page.hidden = page.dataset.page !== index));
+        const firstTerm = root.querySelector<HTMLElement>(`[data-page="${index}"] .mark`);
+        if (firstTerm?.dataset.term) show(firstTerm.dataset.term);
+      }
+    });
+
+    show(current);
+  }
+</script>

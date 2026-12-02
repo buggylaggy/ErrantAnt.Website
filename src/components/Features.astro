@@ -1,0 +1,81 @@
+---
+/** What the app does today, each beside a screenshot of the current app. */
+const features = [
+  {
+    id: "start",
+    eyebrow: "Start page",
+    title: "A desk of your own.",
+    text: "The book you are reading, the words you are learning and the boards you are building, as tiles on a painted page. Pin what matters and arrange it your way.",
+    shot: "/screenshots/start-page.webp",
+    alt: "The Errant Ant start page: tiles for books, words and boards over a painting"
+  },
+  {
+    id: "reader",
+    eyebrow: "Reader and Word panel",
+    title: "Clean pages, and a panel for every word.",
+    text: "Paged reading in your choice of font, size and spacing. Click a word for how well you know it, your own meaning, dictionaries in its language and in English, and the sentences you met it in.",
+    shot: "/screenshots/reader.webp",
+    alt: "A book open in the Errant Ant reader with colored words and the Word panel beside it"
+  },
+  {
+    id: "translate",
+    eyebrow: "Translate",
+    title: "Translation that stays with you.",
+    text: "Offline translation packs run on your computer. Connect your own AI and words are translated as they are used in the sentence. On a Mac, look up text in any app with a shortcut.",
+    shot: "/screenshots/translate.webp",
+    alt: "The Errant Ant Translate panel with a sentence and its translation"
+  },
+  {
+    id: "vocabulary",
+    eyebrow: "Vocabulary and Phrases",
+    title: "Everything you have met, in order.",
+    text: "Every word and phrase with its counts, sorted by how well you know it, by when you added it or when you last looked it up. Bring in your own lists from text, CSV or TSV.",
+    shot: "/screenshots/vocabulary.webp",
+    alt: "The Vocabulary page listing words with how well each is known"
+  },
+  {
+    id: "map",
+    eyebrow: "Map",
+    title: "Boards for the way words connect.",
+    text: "Lay words, notes, pictures and pen strokes out on endless boards in layers, link related words, and share a board as a file.",
+    shot: "/screenshots/map.webp",
+    alt: "A Map board with words linked around their roots"
+  }
+];
+
+const extras = [
+  { title: "Offline dictionaries", text: "Wiktionary in each language and in English, Open English WordNet, JMdict and CC-CEDICT, downloaded when you turn them on." },
+  { title: "Your own AI, if you want it", text: "Connect OpenAI, Anthropic, OpenRouter, Gemini, DeepSeek, Groq or a local server to translate in context, generate reading at your level and hear natural voices." },
+  { title: "Sync on your terms", text: "Keep your library in step across computers through a WebDAV server you choose. No account with us." },
+  { title: "No account, no ads", text: "Your books and your learning stay on your computer. Nothing to sign up for, nothing tracking you." }
+];
+---
+<section class="features" id="features">
+  <div class="section-head">
+    <p class="eyebrow">Features</p>
+    <h2>Built for people who read.</h2>
+  </div>
+
+  {features.map((feature, index) => (
+    <article class:list={["feature", { flip: index % 2 === 1 }]} id={feature.id} data-reveal>
+      <div class="feature-copy">
+        <p class="eyebrow">{feature.eyebrow}</p>
+        <h3>{feature.title}</h3>
+        <p>{feature.text}</p>
+      </div>
+      <figure class="window">
+        <div class="window-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+        <img src={feature.shot} alt={feature.alt} width="1600" height="1000" loading="lazy" decoding="async" />
+      </figure>
+    </article>
+  ))}
+
+  <div class="extras">
+    {extras.map((extra) => (
+      <div class="extra" data-reveal>
+        <h3>{extra.title}</h3>
+        <p>{extra.text}</p>
+      </div>
+    ))}
+  </div>
+</section>

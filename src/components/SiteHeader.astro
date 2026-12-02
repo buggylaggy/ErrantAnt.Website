@@ -1,0 +1,32 @@
+---
+import { stores } from "../data/site";
+
+interface Props {
+  overArt: boolean;
+}
+
+const { overArt } = Astro.props;
+---
+<header class:list={["site-header", { "over-art": overArt }]} data-site-header>
+  <a class="brand" href="/" aria-label="Errant Ant home">
+    <img src="/art/readers-edition-256.webp" alt="" width="36" height="36" />
+    <span>Errant Ant</span>
+  </a>
+  <nav aria-label="Site">
+    <a href="/#try">Try a page</a>
+    <a href="/#features">Features</a>
+    <a href="/#languages">Languages</a>
+    <a href="/privacy/">Privacy</a>
+  </nav>
+  <a class="button button-small" href={stores.steam}>Get it on Steam</a>
+</header>
+
+<script>
+  // Over the painting the header is clear; once the page scrolls it turns to frosted paper.
+  const header = document.querySelector<HTMLElement>("[data-site-header]");
+  if (header) {
+    const update = () => header.classList.toggle("scrolled", window.scrollY > 24);
+    update();
+    window.addEventListener("scroll", update, { passive: true });
+  }
+</script>

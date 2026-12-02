@@ -1,0 +1,34 @@
+---
+import StoreButtons from "./StoreButtons.astro";
+---
+<section class="hero">
+  <picture class="hero-art">
+    <source media="(max-aspect-ratio: 4/5)" srcset="/art/quiet-library-portrait.webp" />
+    <img src="/art/quiet-library-2560.webp" alt="" width="2560" height="827" fetchpriority="high" />
+  </picture>
+  <div class="hero-shade" aria-hidden="true"></div>
+
+  <div class="hero-copy">
+    <p class="eyebrow">A reader for language learners</p>
+    <h1>Errant Ant</h1>
+    <p class="hero-tagline">Learn languages through reading.</p>
+    <p class="hero-lede">
+      Read your own books in the language you are learning. Errant Ant counts every word you meet and every word you look
+      up, and colors each one by how well you really know it. No flashcards, no ratings to keep.
+    </p>
+    <StoreButtons />
+  </div>
+
+  <aside class="hero-card" aria-hidden="true">
+    <p class="card-term"><span class="mark" style="--strength: 0.7">acknowledged</span></p>
+    <p class="card-known">known · 2 of 5</p>
+    <div class="card-meter"><span style="width: 40%"></span></div>
+    <p class="card-meaning">accepted as true</p>
+    <p class="card-sentence">“It is a truth universally <b>acknowledged</b>…”</p>
+  </aside>
+
+  <a class="hero-more" href="#try" aria-label="Try a page">
+    <span>Try a page</span>
+    <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg>
+  </a>
+</section>
