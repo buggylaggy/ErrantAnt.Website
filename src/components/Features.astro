@@ -1,12 +1,18 @@
 ---
-/** What the app does today, each beside a screenshot of the current app. */
+import map from "../assets/screenshots/map.webp";
+import reader from "../assets/screenshots/reader.webp";
+import startPage from "../assets/screenshots/start-page.webp";
+import translate from "../assets/screenshots/translate.webp";
+import vocabulary from "../assets/screenshots/vocabulary.webp";
+
+/** What the app does today, each beside a screenshot of the current app (imported, so each build names them by content). */
 const features = [
   {
     id: "start",
     eyebrow: "Start page",
     title: "A desk of your own.",
     text: "The book you are reading, the words you are learning and the boards you are building, as tiles on a painted page. Pin what matters and arrange it your way.",
-    shot: "/screenshots/start-page.webp",
+    shot: startPage,
     alt: "The Errant Ant start page: tiles for books, words and boards over a painting"
   },
   {
@@ -14,7 +20,7 @@ const features = [
     eyebrow: "Reader and Word panel",
     title: "Clean pages, and a panel for every word.",
     text: "Paged reading in your choice of font, size and spacing. Click a word for how well you know it, your own meaning, dictionaries in its language and in English, and the sentences you met it in.",
-    shot: "/screenshots/reader.webp",
+    shot: reader,
     alt: "A book open in the Errant Ant reader with colored words and the Word panel beside it"
   },
   {
@@ -22,7 +28,7 @@ const features = [
     eyebrow: "Translate",
     title: "Translation that stays with you.",
     text: "Offline translation packs run on your computer. Connect your own AI and words are translated as they are used in the sentence. On a Mac, look up text in any app with a shortcut.",
-    shot: "/screenshots/translate.webp",
+    shot: translate,
     alt: "The Errant Ant Translate panel with a sentence and its translation"
   },
   {
@@ -30,7 +36,7 @@ const features = [
     eyebrow: "Vocabulary and Phrases",
     title: "Everything you have met, in order.",
     text: "Every word and phrase with its counts, sorted by how well you know it, by when you added it or when you last looked it up. Bring in your own lists from text, CSV or TSV.",
-    shot: "/screenshots/vocabulary.webp",
+    shot: vocabulary,
     alt: "The Vocabulary page listing words with how well each is known"
   },
   {
@@ -38,7 +44,7 @@ const features = [
     eyebrow: "Map",
     title: "Boards for the way words connect.",
     text: "Lay words, notes, pictures and pen strokes out on endless boards in layers, link related words, and share a board as a file.",
-    shot: "/screenshots/map.webp",
+    shot: map,
     alt: "A Map board with words linked around their roots"
   }
 ];
@@ -64,8 +70,7 @@ const extras = [
         <p>{feature.text}</p>
       </div>
       <figure class="window">
-        <div class="window-bar" aria-hidden="true"><span></span><span></span><span></span></div>
-        <img src={feature.shot} alt={feature.alt} width="1600" height="1000" loading="lazy" decoding="async" />
+        <img src={feature.shot.src} alt={feature.alt} width={feature.shot.width} height={feature.shot.height} loading="lazy" decoding="async" />
       </figure>
     </article>
   ))}

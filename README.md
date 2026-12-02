@@ -12,8 +12,8 @@ Images: `public/art/` holds WebP copies of the author's Steam art in the ErrantA
 quiet library painting `library_hero_r3_03_quiet_library_3840x1240.png`, the painted start page background
 `gouache-c-home-background-1920x1080.png`) and of the Reader's Edition app icon
 (`src/ErrantAnt.App/Resources/Assets/AppIcon/readers-edition.png`), which also gives `favicon.ico` and
-`apple-touch-icon.png`; the link preview `social.png` is cut from `store_header_capsule_quiet_library_with_tagline_920x430.png`.
-`public/screenshots/` holds screenshots of the shipped app at 1600 × 1000. The store buttons carry the stores' own marks:
+`apple-touch-icon.png`; the link preview `social-quiet-library.jpg` is cut from `store_header_capsule_quiet_library_with_tagline_920x430.png`.
+`src/assets/screenshots/` holds screenshots of the shipped app, 1600 px wide (the start page from the author's Mac), imported so each build names them by content. The favicon and touch icon links carry a `?v=` query so browsers drop the old pixel icon. The store buttons carry the stores' own marks:
 `microsoft-store-badge.svg` is Microsoft's "Download from the Microsoft Store" badge as served at
 `get.microsoft.com/images/en-us%20dark.svg`, and `steam-logo.svg` is Valve's Steam logo from its store header, given a
 valid viewBox and the white that Valve's brand guidelines set for dark backgrounds.

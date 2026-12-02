@@ -265,7 +265,8 @@ p {
 }
 
 .hero h1 {
-  font-size: clamp(64px, 10.5vw, 150px);
+  font-size: clamp(54px, 9.5vw, 140px);
+  white-space: nowrap;
   font-weight: 700;
   font-variation-settings: "opsz" 60;
   line-height: 0.92;
@@ -486,12 +487,7 @@ p {
 }
 
 .book .mark {
-  margin: 0 -0.08em;
-  padding: 0 0.08em;
-  border: 0;
-  color: inherit;
-  font: inherit;
-  letter-spacing: inherit;
+  padding: 0.02em 0.07em;
   cursor: pointer;
 }
 
@@ -722,28 +718,6 @@ p {
 
 .feature .window:hover {
   transform: none;
-}
-
-.window-bar {
-  display: flex;
-  gap: 7px;
-  padding: 10px 12px;
-  background: var(--chrome);
-}
-
-.window-bar span {
-  width: 11px;
-  height: 11px;
-  border-radius: 50%;
-  background: var(--line);
-}
-
-.window-bar span:first-child {
-  background: var(--ribbon);
-}
-
-.window-bar span:last-child {
-  background: var(--cloth-pale);
 }
 
 .window img {

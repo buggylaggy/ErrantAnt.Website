@@ -75,11 +75,19 @@ first please, no asking required, surprise me with new design").
 
 ## Current state
 
-Completed 2026-12-02: committed and pushed to `main` at the user's request (the push deploys errantant.com). Known
-compromises: the Map screenshot shows the board's existing pixel-art mascot drawing beside the placed words; the start
-page shot has a "Hatter" tile that is hard to read at the default tile opacity.
+Completed 2026-12-02. First round `fb90283`; the second round (the user's review: word marks, cached favicon and
+screenshots, doubled window bar, one-line title, the user's Mac start page screenshot) committed and pushed at the
+user's request. The serif text in the user's screenshot came from a custom font set in their Chrome, not the site.
 
 ## Validation
+
+Second round (2026-12-02, same harness): marks are inline spans (role button, Enter/Space) padded 0.07em with no
+negative margins, so "occupait le siège" keep their spaces (captured, French page); screenshots moved to
+`src/assets/screenshots/` and imported (built as `start-page.q6l8sWjj.webp` etc.), the window bar removed, the start
+page is the user's Mac capture; favicon and touch icon links carry `?v=readers-edition`, the link preview is the new
+file `social-quiet-library.jpg` (85 KB); the title stays on one line at 390, 1061 and 1600 px (one line box each).
+
+First round:
 
 Results (2026-12-02, `npx astro build`, served from `dist/` by `python3 -m http.server`, headless Chrome 158 driven over
 CDP from `.tmp/cdp.mjs`):

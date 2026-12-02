@@ -62,7 +62,7 @@ const first = Object.keys(pages[0].terms)[1];
           <p class="book-text">
             {page.segments.map((segment) =>
               "term" in segment ? (
-                <span class="glue"><button type="button" class:list={["mark", { phrase: segment.phrase }]} data-term={segment.key}>{segment.term}</button>{segment.after}</span>
+                <span class="glue"><span class:list={["mark", { phrase: segment.phrase }]} role="button" tabindex="0" data-term={segment.key}>{segment.term}</span>{segment.after}</span>
               ) : (
                 segment.text
               )
@@ -147,6 +147,15 @@ const first = Object.keys(pages[0].terms)[1];
     };
 
     Object.keys(terms).forEach(repaint);
+
+    // The marks are spans (a button's own box would widen them past the word), so Enter and Space press them here.
+    root.addEventListener("keydown", (event) => {
+      const mark = (event.target as HTMLElement).closest<HTMLElement>(".book .mark");
+      if (mark && (event.key === "Enter" || event.key === " ")) {
+        event.preventDefault();
+        mark.click();
+      }
+    });
 
     root.addEventListener("click", (event) => {
       const target = event.target as HTMLElement;
