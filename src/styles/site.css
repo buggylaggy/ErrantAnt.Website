@@ -22,8 +22,8 @@
   --word: #c97a1c;
   --new: #3fa9f5;
 
-  --serif: "Source Serif 4 Variable", "Source Han Serif", "Noto Serif CJK JP", "Noto Serif CJK SC", "Songti SC", "Yu Mincho", serif;
-  --sans: "Source Sans 3 Variable", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --serif: "Source Serif 4 Variable", "Source Han Serif", "Noto Serif CJK JP", "Noto Serif CJK SC", "Noto Serif KR", "Songti SC", "Yu Mincho", "AppleMyungjo", "Batang", serif;
+  --sans: "Source Sans 3 Variable", system-ui, -apple-system, "Segoe UI", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
   --page-x: clamp(20px, 6vw, 96px);
   --radius: 14px;
   --page-stack: 0 1px 0 #ead2a8, 0 3px 0 -1px #f7e9cf, 0 4px 0 -1px #e3c796, 0 40px 70px -40px rgb(38 48 74 / 0.45);
@@ -147,6 +147,73 @@ p {
 
 .site-header nav a:hover {
   opacity: 1;
+}
+
+/* Language menu: the current language's name, opening the list of all of them. */
+.language-menu {
+  position: relative;
+}
+
+.site-header nav + .language-menu {
+  margin-left: -8px;
+}
+
+.language-menu summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  font-weight: 550;
+  list-style: none;
+  cursor: pointer;
+  opacity: 0.85;
+}
+
+.language-menu summary::-webkit-details-marker {
+  display: none;
+}
+
+.language-menu summary:hover,
+.language-menu[open] summary {
+  opacity: 1;
+  background: rgb(127 127 127 / 0.14);
+}
+
+.language-menu .language-list {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(9em, auto));
+  gap: 2px 8px;
+  max-height: min(70vh, 560px);
+  overflow-y: auto;
+  margin: 0;
+  padding: 10px;
+  color: var(--ink);
+  background: var(--raised);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  box-shadow: 0 24px 50px -24px rgb(38 48 74 / 0.5);
+  list-style: none;
+}
+
+.language-list a {
+  display: block;
+  padding: 7px 10px;
+  border-radius: 8px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.language-list a:hover {
+  background: var(--chrome);
+}
+
+.language-list a[aria-current] {
+  color: var(--cream);
+  background: var(--ink);
 }
 
 /* Buttons */
@@ -391,6 +458,7 @@ p {
 .section-head h2 {
   font-size: clamp(34px, 4.6vw, 58px);
   line-height: 1.06;
+  text-wrap: balance;
 }
 
 .section-head p:not(.eyebrow) {
@@ -694,6 +762,12 @@ p {
   order: 2;
 }
 
+.feature-copy h3,
+.get-it h2,
+.policy-head h1 {
+  text-wrap: balance;
+}
+
 .feature-copy h3 {
   font-size: clamp(30px, 3.2vw, 42px);
   line-height: 1.1;
@@ -865,6 +939,34 @@ p {
   color: var(--cream);
 }
 
+.footer-languages {
+  grid-column: 1 / -1;
+}
+
+.footer-languages .language-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 4px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 14px;
+}
+
+.footer-languages .language-list a {
+  padding: 4px 8px;
+}
+
+.footer-languages .language-list a:hover {
+  color: var(--cream);
+  background: rgb(244 231 208 / 0.08);
+}
+
+.footer-languages .language-list a[aria-current] {
+  color: var(--night);
+  background: var(--line);
+}
+
 .footer-legal {
   grid-column: 1 / -1;
   padding-top: 22px;
@@ -894,6 +996,16 @@ p {
 .policy-date {
   margin-top: 10px;
   color: var(--muted);
+}
+
+.policy-translation {
+  margin-top: 14px;
+  padding: 10px 14px;
+  color: var(--muted);
+  background: var(--canvas);
+  border-left: 3px solid var(--line);
+  border-radius: 4px;
+  font-size: 15px;
 }
 
 .policy-promise {
@@ -1015,7 +1127,7 @@ p {
     display: none;
   }
 
-  .site-header .button-small {
+  .site-header .language-menu {
     margin-left: auto;
   }
 

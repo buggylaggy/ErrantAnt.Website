@@ -1,0 +1,18 @@
+---
+import { localeOf, locales, pageUrl, type SitePage } from "../i18n/locales";
+
+/** Every site language, each linking to `page` in it; the current one marked. */
+interface Props {
+  page: SitePage;
+}
+
+const { page } = Astro.props;
+const current = localeOf(Astro.currentLocale);
+---
+<ul class="language-list">
+  {locales.map((locale) => (
+    <li>
+      <a href={pageUrl(locale.path, page)} hreflang={locale.tag} lang={locale.tag} data-lang={locale.path} aria-current={locale === current ? "true" : undefined}>{locale.name}</a>
+    </li>
+  ))}
+</ul>

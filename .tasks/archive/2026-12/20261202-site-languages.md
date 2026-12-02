@@ -1,6 +1,6 @@
 ---
 id: 20261202-site-languages
-status: ready
+status: completed
 queue: current
 depends_on: []
 created: 2026-12-02
@@ -73,17 +73,37 @@ beyond the app's.
 ## Execution slices
 
 - [x] Hero: tagline and below lower than the title (pushed on its own, 2026-12-02).
-- [ ] **Tracer**: i18n routing, the dictionary shape and `t()`, every component reading from it, the language menu and
+- [x] **Tracer**: i18n routing, the dictionary shape and `t()`, every component reading from it, the language menu and
   the landing script, with English and French complete (home, privacy, sample meanings). Proves the structure on a
   real second language before the other 21.
-- [ ] The other 21 languages, CJK font stacks checked on the Chinese, Japanese and Korean pages.
-- [ ] README.
+- [x] The other 21 languages (four parallel subagents, each checked with `.tmp/i18n/check.mjs`), CJK pages checked.
+- [x] README.
 
 ## Current state
 
-Ready (2026-12-02). Hero tweak committed and pushed separately.
+Completed 2026-12-02, not yet committed (waiting for the user's commit and push request). Notes from the translators
+for the app's own locale files (outside this task): pl, cs, ro and da, sv, nb, fi, hu, el lack the AI strings
+("Translate with AI", "Generate", natural voices; pl/cs/ro have 563 of 769 keys); nl, da, sv, el keep English "Translate
+with AI" inside `UI.Dictionaries.UntranslatableNoPack`/`NoEngine`; zh-TW "Tile" is 磚塊 (方塊 elsewhere); tr uses
+"Kelimeler" for both Words and Vocabulary; cs "Reset all data" reads "Obnovit" (restore); ru "known" reads "понято";
+Greek "Word panel" and Boards both use "πίνακας"; de and hu mix formal and informal address in a few strings.
 
 ## Validation
+
+Results (2026-12-02):
+
+- `node .tmp/i18n/check.mjs`: all 22 dictionaries ok (same shape as `en.ts`, placeholders and bold marks kept; only
+  it/nl "Privacy" equals English, the normal word there).
+- Build: 46 pages, no errors. `node .tmp/i18n/check-dist.mjs`: every page has its `lang` tag, a title, 24 `hreflang`
+  links in its head and none of `en.ts`'s sentences in its text (46 ok).
+- French in headless Chrome: home, sample (meanings in French), menu (links to the same page in each language, header
+  links stay in /fr/), privacy with the English-prevails line and its five bold leads.
+- Landing: accept-language fr → `/fr/`, zh-TW → `/zh-tw/`, pt-PT → `/pt-br/`, no → `/nb/`, ko → `/ko/`; after picking
+  English in the menu, `/` stays English (`site.lang` = en).
+- Rendered: ja, zh-tw, ko, el heroes; ja and zh-tw samples (meanings 事実として認められた, 公認的，被視為事實的); ja
+  privacy; de at 390 px (no sideways scroll, title on one line). Headings now balance their lines (`text-wrap:
+  balance`), which fixed a lone 字。 on the zh-tw sample heading.
+- Not checked: native-speaker review of the translations; Safari and Firefox.
 
 Plan:
 

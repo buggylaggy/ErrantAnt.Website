@@ -1,12 +1,15 @@
 ---
+import { t } from "../i18n";
 import StoreButtons from "./StoreButtons.astro";
+
+const text = t(Astro.currentLocale).getIt;
 ---
 <section class="get-it" id="get">
   <div class="get-art" aria-hidden="true"></div>
   <div class="get-copy">
     <img class="get-icon" src="/art/readers-edition-256.webp" alt="" width="112" height="112" loading="lazy" />
-    <h2>Your next book is waiting.</h2>
-    <p>Start with the free demo, or bring your whole library.</p>
+    <h2>{text.title}</h2>
+    <p>{text.text}</p>
     <StoreButtons />
   </div>
 </section>

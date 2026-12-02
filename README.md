@@ -1,12 +1,20 @@
 # ErrantAnt.Website
 
-The website of Errant Ant at errantant.com, in the app's Gouache look: a home page and the app's privacy policy at
-`/privacy/`. It is an Astro static site with no UI library: `src/layouts/BaseLayout.astro` holds the head, header and
-footer, the home page's sections are components in `src/components/` (the painted hero, the "Try a page" reading sample
-with its Word panel, how it works, features, languages, and the closing store buttons), and shared facts (store links,
-contact, the learning languages) live in `src/data/site.ts`; the reading sample's pages are in `src/data/passages.ts`.
-Styles are `src/styles/site.css`, on the app's Gouache scheme colors; Source Serif 4 and Source Sans 3 are self-hosted
-through Fontsource.
+The website of Errant Ant at errantant.com, in the app's Gouache look: a home page and the app's privacy policy, in
+the app's 23 interface languages. It is an Astro static site with no UI library: `src/layouts/BaseLayout.astro` holds
+the head, header and footer, the home page's sections are components in `src/components/` (the painted hero, the "Try a
+page" reading sample with its Word panel, how it works, features, languages, and the closing store buttons), store
+links and contact live in `src/data/site.ts`, and the reading sample's book pages in `src/data/passages.ts`. Styles are
+`src/styles/site.css`, on the app's Gouache scheme colors; Source Serif 4 and Source Sans 3 are self-hosted through
+Fontsource.
+
+Languages: `src/i18n/locales.ts` lists them (path, HTML tag, the app locale file its terms come from, own name);
+English pages live at `/` and `/privacy/`, the others at `/<path>/` and `/<path>/privacy/` (`src/pages/[lang]/`),
+through Astro's i18n routing. All text is in one dictionary per language, `src/i18n/<path>.ts`, typed against the
+English source `src/i18n/en.ts`, with the reading sample's meanings in that language; feature and control names follow
+the app's own translations (`ErrantAnt/src/ErrantAnt.App/Resources/Tunables/Locales/`). The privacy policy says on
+every translation that the English version applies. A first visit to `/` goes to the browser's language unless a
+language was picked from the menu before (`localStorage` `site.lang`).
 
 Images: `public/art/` holds WebP copies of the author's Steam art in the ErrantAnt repository's `Assets/Steam/` (the
 quiet library painting `library_hero_r3_03_quiet_library_3840x1240.png`, the painted start page background

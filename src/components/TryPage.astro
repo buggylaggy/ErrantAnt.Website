@@ -1,10 +1,12 @@
 ---
 import { passages } from "../data/passages";
+import { t } from "../i18n";
 
 /** The reading sample: a page of a real book with its words colored by how well the reader knows them, and a Word panel. */
 // A term carries the punctuation right after it, so a line never starts with that comma or full stop.
 type Segment = { text: string } | { term: string; key: string; phrase: boolean; after: string };
 
+const text = t(Astro.currentLocale);
 const marker = /\[\[([^\]]+)\]\]|\[([^\]]+)\]/g;
 
 const pages = passages.map((passage, index) => {
@@ -26,7 +28,17 @@ const pages = passages.map((passage, index) => {
       const sentence = sentences.find((s) => s.toLowerCase().includes(`[${term}]`)) ?? "";
       // Shown as the text writes it ("Träumen"), while keyed in lower case.
       const shown = segments.find((segment) => "key" in segment && segment.key === `${index}:${term}`);
-      return [`${index}:${term}`, { ...facts, term: shown && "term" in shown ? shown.term : term, sentence: sentence.replace(marker, (_, phrase, word) => phrase ?? word), title: passage.title }];
+      return [
+        `${index}:${term}`,
+        {
+          ...facts,
+          term: shown && "term" in shown ? shown.term : term,
+          meaning: text.meanings[passage.lang]?.[term] ?? "",
+          lang: passage.lang,
+          sentence: sentence.replace(marker, (_, phrase, word) => phrase ?? word),
+          title: passage.title
+        }
+      ];
     })
   );
   return { ...passage, segments, terms };
@@ -34,18 +46,16 @@ const pages = passages.map((passage, index) => {
 
 const data = Object.assign({}, ...pages.map((page) => page.terms));
 const first = Object.keys(pages[0].terms)[1];
+const labels = { countedAs: text.try.countedAs, knownOf: text.app.knownOf, mastered: text.app.mastered };
 ---
 <section class="try" id="try" data-try>
   <div class="section-head">
-    <p class="eyebrow">Try a page</p>
-    <h2>See what you know, as you read.</h2>
-    <p>
-      Words you still need stand out; the ones you know fade away. Click a colored word to open its Word panel, then tell
-      it how you did.
-    </p>
+    <p class="eyebrow">{text.try.eyebrow}</p>
+    <h2>{text.try.title}</h2>
+    <p>{text.try.intro}</p>
   </div>
 
-  <div class="try-tabs" role="tablist" aria-label="Book language">
+  <div class="try-tabs" role="tablist" aria-label={text.try.tabsLabel}>
     {pages.map((page, index) => (
       <button role="tab" type="button" aria-selected={index === 0 ? "true" : "false"} data-tab={index} lang={page.lang}>{page.label}</button>
     ))}
@@ -78,29 +88,34 @@ const first = Object.keys(pages[0].terms)[1];
       <p class="panel-base" data-panel-base></p>
       <p class="panel-known"><b data-panel-percent></b> <span data-panel-count></span></p>
       <div class="panel-meter"><span data-panel-meter></span></div>
-      <h3>Meaning</h3>
+      <h3>{text.app.meaning}</h3>
       <p class="panel-meaning" data-panel-meaning></p>
-      <h3>Met in</h3>
+      <h3>{text.app.metIn}</h3>
       <blockquote class="panel-sentence" data-panel-sentence></blockquote>
       <p class="panel-source" data-panel-source></p>
-      <div class="panel-track" role="group" aria-label="How did you do?">
-        <button type="button" data-answer="missed">Didn't know it</button>
-        <button type="button" data-answer="knew">Knew it</button>
-        <button type="button" data-answer="mastered">Mastered</button>
+      <div class="panel-track" role="group" aria-label={text.try.howDidYouDo}>
+        <button type="button" data-answer="missed">{text.app.didNotKnowIt}</button>
+        <button type="button" data-answer="knew">{text.app.knewIt}</button>
+        <button type="button" data-answer="mastered">{text.app.mastered}</button>
       </div>
     </aside>
   </div>
 
-  <script type="application/json" data-try-terms set:html={JSON.stringify({ terms: data, first })} />
+  <script type="application/json" data-try-terms set:html={JSON.stringify({ terms: data, first, labels })} />
 </section>
 
 <script>
-  interface Term { term: string; meaning: string; base?: string; met: number; known: number; sentence: string; title: string; mastered?: boolean }
+  interface Term { term: string; meaning: string; lang: string; base?: string; met: number; known: number; sentence: string; title: string; mastered?: boolean }
 
   const root = document.querySelector<HTMLElement>("[data-try]");
   const source = root?.querySelector<HTMLScriptElement>("[data-try-terms]");
   if (root && source) {
-    const { terms, first } = JSON.parse(source.textContent ?? "{}") as { terms: Record<string, Term>; first: string };
+    const { terms, first, labels } = JSON.parse(source.textContent ?? "{}") as {
+      terms: Record<string, Term>;
+      first: string;
+      labels: { countedAs: string; knownOf: string; mastered: string };
+    };
+    const format = (text: string, ...values: (string | number)[]) => text.replace(/\{(\d+)\}/g, (_, index) => String(values[Number(index)] ?? ""));
     const panel = root.querySelector<HTMLElement>("[data-panel]")!;
     const part = (name: string) => panel.querySelector<HTMLElement>(`[data-panel-${name}]`)!;
     let current = first;
@@ -122,10 +137,12 @@ const first = Object.keys(pages[0].terms)[1];
       current = key;
       const percent = Math.round((term.known / term.met) * 100);
       part("term").textContent = term.term;
+      part("term").lang = term.lang;
+      part("sentence").lang = term.lang;
       paint(part("term"), term);
-      part("base").textContent = term.base ? `counted as ${term.base}` : "";
-      part("percent").textContent = term.mastered ? "Mastered" : `${percent}%`;
-      part("count").textContent = term.mastered ? "" : `known · ${term.known} of ${term.met}`;
+      part("base").textContent = term.base ? format(labels.countedAs, term.base) : "";
+      part("percent").textContent = term.mastered ? labels.mastered : `${percent}%`;
+      part("count").textContent = term.mastered ? "" : format(labels.knownOf, term.known, term.met);
       part("meter").style.width = `${term.mastered ? 100 : percent}%`;
       part("meaning").textContent = term.meaning;
       const sentence = escape(term.sentence);

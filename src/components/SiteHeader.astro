@@ -1,24 +1,38 @@
 ---
 import { stores } from "../data/site";
+import { t } from "../i18n";
+import { localeOf, pageUrl, type SitePage } from "../i18n/locales";
+import LanguageList from "./LanguageList.astro";
 
 interface Props {
+  page: SitePage;
   overArt: boolean;
 }
 
-const { overArt } = Astro.props;
+const { page, overArt } = Astro.props;
+const locale = localeOf(Astro.currentLocale);
+const text = t(locale.path);
+const home = pageUrl(locale.path, "home");
 ---
 <header class:list={["site-header", { "over-art": overArt }]} data-site-header>
-  <a class="brand" href="/" aria-label="Errant Ant home">
+  <a class="brand" href={home} aria-label={text.nav.home}>
     <img src="/art/readers-edition-256.webp" alt="" width="36" height="36" />
     <span>Errant Ant</span>
   </a>
   <nav aria-label="Site">
-    <a href="/#try">Try a page</a>
-    <a href="/#features">Features</a>
-    <a href="/#languages">Languages</a>
-    <a href="/privacy/">Privacy</a>
+    <a href={`${home}#try`}>{text.nav.tryPage}</a>
+    <a href={`${home}#features`}>{text.nav.features}</a>
+    <a href={`${home}#languages`}>{text.nav.languages}</a>
+    <a href={pageUrl(locale.path, "privacy")}>{text.nav.privacy}</a>
   </nav>
-  <a class="button button-small" href={stores.steam}>Get it on Steam</a>
+  <details class="language-menu">
+    <summary aria-label={text.nav.language}>
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18Zm0 0c2.5 2.4 3.8 5.4 3.8 9s-1.3 6.6-3.8 9m0-18C9.5 5.4 8.2 8.4 8.2 12s1.3 6.6 3.8 9M3.5 9h17M3.5 15h17" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" /></svg>
+      <span>{locale.name}</span>
+    </summary>
+    <LanguageList page={page} />
+  </details>
+  <a class="button button-small" href={stores.steam}>{text.nav.getOnSteam}</a>
 </header>
 
 <script>
@@ -28,5 +42,10 @@ const { overArt } = Astro.props;
     const update = () => header.classList.toggle("scrolled", window.scrollY > 24);
     update();
     window.addEventListener("scroll", update, { passive: true });
+    // The language list closes on a click outside it.
+    const menu = header.querySelector<HTMLDetailsElement>(".language-menu");
+    document.addEventListener("click", (event) => {
+      if (menu?.open && !menu.contains(event.target as Node)) menu.open = false;
+    });
   }
 </script>

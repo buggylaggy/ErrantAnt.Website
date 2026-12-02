@@ -1,19 +1,33 @@
 ---
 import { contact, stores } from "../data/site";
+import { t } from "../i18n";
+import { localeOf, pageUrl, type SitePage } from "../i18n/locales";
+import LanguageList from "./LanguageList.astro";
+
+interface Props {
+  page: SitePage;
+}
+
+const { page } = Astro.props;
+const locale = localeOf(Astro.currentLocale);
+const text = t(locale.path);
 ---
 <footer class="site-footer">
   <div class="footer-brand">
     <img src="/art/readers-edition-256.webp" alt="" width="44" height="44" loading="lazy" />
     <div>
       <p class="footer-title">Errant Ant</p>
-      <p>Learn languages through reading.</p>
+      <p>{text.footer.tagline}</p>
     </div>
   </div>
   <nav aria-label="Footer">
-    <a href={stores.steam}>Steam</a>
-    <a href={stores.microsoft}>Microsoft Store</a>
-    <a href="/privacy/">Privacy policy</a>
-    <a href={`mailto:${contact}`}>Contact</a>
+    <a href={stores.steam}>{text.footer.steam}</a>
+    <a href={stores.microsoft}>{text.footer.microsoft}</a>
+    <a href={pageUrl(locale.path, "privacy")}>{text.footer.privacy}</a>
+    <a href={`mailto:${contact}`}>{text.footer.contact}</a>
+  </nav>
+  <nav class="footer-languages" aria-label={text.nav.language}>
+    <LanguageList page={page} />
   </nav>
   <p class="footer-legal">© 2026 Buggy Laggy Limited</p>
 </footer>

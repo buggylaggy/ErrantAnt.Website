@@ -1,0 +1,13 @@
+---
+import { t } from "../i18n";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import PrivacyPolicy from "./PrivacyPolicy.astro";
+
+/** The privacy policy page in the current page's language. */
+const text = t(Astro.currentLocale);
+---
+<BaseLayout page="privacy" title={text.meta.privacyTitle} description={text.meta.privacyDescription}>
+  <div class="policy-page">
+    <PrivacyPolicy />
+  </div>
+</BaseLayout>

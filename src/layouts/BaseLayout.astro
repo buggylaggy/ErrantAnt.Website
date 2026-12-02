@@ -5,42 +5,77 @@ import "@fontsource-variable/source-sans-3";
 import "../styles/site.css";
 import SiteFooter from "../components/SiteFooter.astro";
 import SiteHeader from "../components/SiteHeader.astro";
+import { t } from "../i18n";
+import { defaultLocale, localeOf, locales, pageUrl, type SitePage } from "../i18n/locales";
 
 interface Props {
+  page: SitePage;
   title: string;
   description: string;
   /** The header starts clear over the home page's painting, and on paper elsewhere. */
   overArt?: boolean;
 }
 
-const { title, description, overArt = false } = Astro.props;
+const { page, title, description, overArt = false } = Astro.props;
+const locale = localeOf(Astro.currentLocale);
+const text = t(locale.path);
+const absolute = (path: string) => new URL(path, Astro.site).href;
+// The first visit to the English home page goes to the browser's language, unless a language was picked before.
+const landing = page === "home" && locale.path === defaultLocale;
+const landingPaths = Object.fromEntries(locales.map((other) => [other.path, pageUrl(other.path, "home")]));
 ---
 <!doctype html>
-<html lang="en">
+<html lang={locale.tag}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    {landing && (
+      <script is:inline define:vars={{ landingPaths }}>
+        try {
+          if (!localStorage.getItem("site.lang")) {
+            for (const language of navigator.languages ?? [navigator.language]) {
+              const tag = language.toLowerCase();
+              const [base, region] = tag.split("-");
+              const match =
+                base === "zh" ? (/^(tw|hk|mo|hant)$/.test(region ?? "") ? "zh-tw" : "zh-cn")
+                : base === "pt" ? "pt-br"
+                : base === "no" || base === "nn" ? "nb"
+                : base;
+              if (match === "en") break;
+              if (landingPaths[match]) {
+                location.replace(landingPaths[match] + location.hash);
+                break;
+              }
+            }
+          }
+        } catch {}
+      </script>
+    )}
     <meta name="description" content={description} />
     <meta name="theme-color" content="#26304a" />
     <link rel="icon" href="/favicon.ico?v=readers-edition" sizes="48x48" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=readers-edition" />
     <title>{title}</title>
+    <link rel="canonical" href={absolute(pageUrl(locale.path, page))} />
+    {locales.map((other) => <link rel="alternate" hreflang={other.tag} href={absolute(pageUrl(other.path, page))} />)}
+    <link rel="alternate" hreflang="x-default" href={absolute(pageUrl(defaultLocale, page))} />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Errant Ant" />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
-    <meta property="og:url" content={new URL(Astro.url.pathname, Astro.site)} />
-    <meta property="og:image" content={new URL("/social-quiet-library.jpg", Astro.site)} />
+    <meta property="og:url" content={absolute(pageUrl(locale.path, page))} />
+    <meta property="og:locale" content={locale.app.replace("-", "_")} />
+    <meta property="og:image" content={absolute("/social-quiet-library.jpg")} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Errant Ant: Learn languages through reading, over a painting of an open book on a library desk" />
+    <meta property="og:image:alt" content={text.meta.socialAlt} />
     <meta name="twitter:card" content="summary_large_image" />
     <script is:inline>document.documentElement.classList.add("js");</script>
   </head>
   <body>
-    <SiteHeader overArt={overArt} />
+    <SiteHeader page={page} overArt={overArt} />
     <main id="top"><slot /></main>
-    <SiteFooter />
+    <SiteFooter page={page} />
     <script>
       // Sections marked data-reveal rise into place the first time they scroll into view.
       const observer = new IntersectionObserver(
@@ -55,6 +90,16 @@ const { title, description, overArt = false } = Astro.props;
         { rootMargin: "0px 0px -10% 0px" }
       );
       document.querySelectorAll("[data-reveal]").forEach((element) => observer.observe(element));
+
+      // A language picked from a menu is remembered, so the English home page stops sending this visitor elsewhere.
+      document.addEventListener("click", (event) => {
+        const link = (event.target as HTMLElement).closest<HTMLAnchorElement>("a[data-lang]");
+        if (link) {
+          try {
+            localStorage.setItem("site.lang", link.dataset.lang!);
+          } catch {}
+        }
+      });
     </script>
   </body>
 </html>
