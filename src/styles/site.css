@@ -253,11 +253,14 @@ p {
     linear-gradient(180deg, rgb(18 26 25 / 0.35) 0%, rgb(18 26 25 / 0) 22%, rgb(18 26 25 / 0) 78%, rgb(18 26 25 / 0.55) 100%);
 }
 
+/* The hero copy is centered in the painting, with the tagline and everything under it set lower than the title:
+   the extra gap above the tagline moves from the bottom padding to the top, so the title keeps about its place. */
 .hero-copy {
+  --hero-drop: clamp(28px, 4vw, 64px);
   position: relative;
   max-width: 660px;
   margin-left: var(--page-x);
-  padding: 120px 0 110px;
+  padding: calc(120px + var(--hero-drop)) 0 calc(110px - var(--hero-drop));
 }
 
 .hero .eyebrow {
@@ -275,7 +278,7 @@ p {
 }
 
 .hero-tagline {
-  margin-top: 18px;
+  margin-top: calc(18px + var(--hero-drop));
   font: italic 400 clamp(22px, 2.5vw, 32px)/1.25 var(--serif);
 }
 
@@ -1025,6 +1028,7 @@ p {
   }
 
   .hero-copy {
+    --hero-drop: 12px;
     margin-right: var(--page-x);
     padding: 140px 0 90px;
   }
