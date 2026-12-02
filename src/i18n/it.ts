@@ -118,7 +118,7 @@ const it: Dictionary = {
     effective: "In vigore dal 2 dicembre 2026",
     englishPrevails: "Questa è una traduzione. In caso di differenze rispetto alla versione inglese, prevale la versione inglese.",
     promiseTitle: "Non raccogliamo dati personali.",
-    promiseText: "Errant Ant non richiede alcun account e non contiene analisi statistiche, pubblicità, tracciamento né segnalazione degli arresti anomali. Non gestiamo alcun server che riceva i tuoi libri, le tue letture o il tuo apprendimento.",
+    promiseText: "Errant Ant non richiede alcun account e non contiene analisi statistiche, pubblicità, tracciamento né segnalazione degli arresti anomali. Il nostro unico server è quello della traduzione IA gratuita, che riceve solo le parole che gli chiedi di tradurre e non conserva nulla che ti identifichi.",
     sections: [
       {
         title: "Dati memorizzati sul tuo dispositivo",
@@ -132,6 +132,7 @@ const it: Dictionary = {
         items: [
           "**Progetto Gutenberg** e i suoi mirror, quando sfogli il suo catalogo o scarichi un libro.",
           "**GitHub**, quando scarichi un dizionario o un pacchetto di traduzione.",
+          "**Traduzione IA gratuita** (versioni Steam). Quando traduci una parola o una breve espressione senza una tua connessione all’IA, la parola e le sue due lingue, mai la sua frase, vengono inviate al nostro server di traduzione su Cloudflare, insieme a un ticket di Steam che mostra che l’app proviene da Steam. Il server verifica il ticket da sé, senza contattare Valve, e lo scarta, poi risponde da un archivio condiviso di parole e delle loro traduzioni oppure interpella OpenRouter, che invia la richiesta solo a fornitori di IA che non conservano dati. Non memorizziamo né il ticket, né il tuo ID Steam, né il tuo indirizzo IP; Cloudflare vede il tuo indirizzo IP come per qualsiasi richiesta e lo usa solo per limitare la frequenza con cui uno stesso indirizzo può fare richieste. Puoi disattivarla da Impostazioni → Traduzione.",
           "**Servizi di IA che colleghi.** Se aggiungi la tua chiave API per OpenAI, Anthropic, OpenRouter, Google Gemini, DeepSeek, Groq o un altro server compatibile e usi una funzione di IA, come Traduci con l’IA, Genera o le voci naturali, il testo di cui quella funzione ha bisogno (per esempio una parola e la sua frase, un brano o il tuo argomento) viene inviato dal tuo dispositivo direttamente a quel fornitore, con il tuo account e secondo i suoi termini. Se colleghi Claude Code o Codex sul tuo computer, Errant Ant passa la richiesta a quel programma, che la invia al proprio fornitore. Noi non la riceviamo mai.",
           "**Sincronizzazione.** Se aggiungi un server WebDAV, la tua libreria viene copiata su quel server e da quel server, che scegli e controlli tu."
         ],
@@ -152,7 +153,7 @@ const it: Dictionary = {
       {
         title: "Eliminare i tuoi dati",
         paragraphs: [
-          "Puoi eliminare la tua libreria e i tuoi dati di apprendimento in qualsiasi momento da Impostazioni → Informazioni → Reimposta tutti i dati, e rimuovere le chiavi API e i server di sincronizzazione nelle Impostazioni. Per rimuovere tutto, compresi i dizionari e i pacchetti di traduzione scaricati, disinstalla Errant Ant ed elimina la sua cartella dei dati. Le copie su un server di sincronizzazione che hai aggiunto restano lì finché non le elimini."
+          "Puoi eliminare la tua libreria e i tuoi dati di apprendimento in qualsiasi momento da Impostazioni → Informazioni → Reimposta tutti i dati, disattivare la traduzione IA gratuita da Impostazioni → Traduzione, e rimuovere le chiavi API e i server di sincronizzazione nelle Impostazioni. Per rimuovere tutto, compresi i dizionari e i pacchetti di traduzione scaricati, disinstalla Errant Ant ed elimina la sua cartella dei dati. Le copie su un server di sincronizzazione che hai aggiunto restano lì finché non le elimini."
         ]
       },
       {

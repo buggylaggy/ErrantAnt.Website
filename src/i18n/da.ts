@@ -118,7 +118,7 @@ const da: Dictionary = {
     effective: "Gælder fra 2. december 2026",
     englishPrevails: "Dette er en oversættelse. Hvis den afviger fra den engelske version, gælder den engelske version.",
     promiseTitle: "Vi indsamler ikke personoplysninger.",
-    promiseText: "Errant Ant kræver ingen konto og indeholder ingen analyse, reklamer, sporing eller nedbrudsrapportering. Vi driver ingen server, der modtager dine bøger, din læsning eller din læring.",
+    promiseText: "Errant Ant kræver ingen konto og indeholder ingen analyse, reklamer, sporing eller nedbrudsrapportering. Vores eneste server er serveren til den gratis AI-oversættelse, som kun modtager de ord, du beder den om at oversætte, og ikke opbevarer noget, der identificerer dig.",
     sections: [
       {
         title: "Data, der gemmes på din enhed",
@@ -132,6 +132,7 @@ const da: Dictionary = {
         items: [
           "**Projekt Gutenberg** og dets spejlservere, når du gennemser dets katalog eller henter en bog.",
           "**GitHub**, når du henter en ordbog eller en oversættelsespakke.",
+          "**Gratis AI-oversættelse** (Steam-udgaver). Når du oversætter et ord eller en kort vending uden din egen AI-forbindelse, sendes ordet og dets to sprog, aldrig dets sætning, til vores oversættelsesserver hos Cloudflare sammen med en billet fra Steam, der viser, at appen kommer fra Steam. Serveren kontrollerer selv billetten uden at kontakte Valve og kasserer den og svarer derefter fra et fælles lager af ord og deres oversættelser eller spørger OpenRouter, som kun sender forespørgslen til AI-udbydere, der ikke opbevarer data. Vi gemmer hverken billetten, dit Steam-id eller din IP-adresse; Cloudflare ser din IP-adresse som ved enhver forespørgsel og bruger den kun til at begrænse, hvor ofte én adresse kan spørge. Du kan slå den fra under Indstillinger → Oversættelse.",
           "**AI-tjenester, du forbinder.** Hvis du tilføjer din egen API-nøgle til OpenAI, Anthropic, OpenRouter, Google Gemini, DeepSeek, Groq eller en anden kompatibel server og bruger en AI-funktion, såsom Oversæt med AI, Generér eller naturlige stemmer, sendes den tekst, funktionen har brug for (for eksempel et ord og dets sætning, et tekstafsnit eller dit emne), direkte fra din enhed til den udbyder, under din konto og på udbyderens vilkår. Hvis du forbinder Claude Code eller Codex på din computer, giver Errant Ant forespørgslen videre til det program, som sender den til sin udbyder. Vi modtager den aldrig.",
           "**Synkronisering.** Hvis du tilføjer en WebDAV-server, kopieres dit bibliotek til og fra den server, som du vælger og kontrollerer."
         ],
@@ -152,7 +153,7 @@ const da: Dictionary = {
       {
         title: "Sletning af dine data",
         paragraphs: [
-          "Du kan til enhver tid slette dit bibliotek og dine læringsdata under Indstillinger → Om → Nulstil alle data og fjerne API-nøgler og synkroniseringsservere under Indstillinger. For at fjerne alt, også hentede ordbøger og oversættelsespakker, skal du afinstallere Errant Ant og slette dens datamappe. Kopier på en synkroniseringsserver, du har tilføjet, bliver liggende der, indtil du sletter dem."
+          "Du kan til enhver tid slette dit bibliotek og dine læringsdata under Indstillinger → Om → Nulstil alle data, slå den gratis AI-oversættelse fra under Indstillinger → Oversættelse og fjerne API-nøgler og synkroniseringsservere under Indstillinger. For at fjerne alt, også hentede ordbøger og oversættelsespakker, skal du afinstallere Errant Ant og slette dens datamappe. Kopier på en synkroniseringsserver, du har tilføjet, bliver liggende der, indtil du sletter dem."
         ]
       },
       {

@@ -118,7 +118,7 @@ const tr: Dictionary = {
     effective: "Yürürlük tarihi: 2 Aralık 2026",
     englishPrevails: "Bu bir çeviridir. İngilizce sürümden farklı olması durumunda İngilizce sürüm geçerlidir.",
     promiseTitle: "Kişisel veri toplamıyoruz.",
-    promiseText: "Errant Ant hesap gerektirmez; analiz, reklam, izleme ya da çökme raporlama içermez. Kitaplarınızı, okumalarınızı ya da öğrendiklerinizi alan hiçbir sunucu çalıştırmıyoruz.",
+    promiseText: "Errant Ant hesap gerektirmez; analiz, reklam, izleme ya da çökme raporlama içermez. Tek sunucumuz ücretsiz yapay zekâ çevirisinin sunucusudur; yalnızca çevirmesini istediğiniz kelimeleri alır ve sizi tanımlayan hiçbir şey saklamaz.",
     sections: [
       {
         title: "Cihazınızda saklanan veriler",
@@ -132,6 +132,7 @@ const tr: Dictionary = {
         items: [
           "**Gutenberg Projesi** ve yansıları, kataloğuna göz attığınızda veya bir kitap indirdiğinizde.",
           "**GitHub**, bir sözlük veya çeviri paketi indirdiğinizde.",
+          "**Ücretsiz yapay zekâ çevirisi** (Steam sürümleri). Kendi yapay zekâ bağlantınız olmadan bir kelimeyi veya kısa bir ifadeyi çevirdiğinizde kelime ve iki dili, hiçbir zaman cümlesi değil, uygulamanın Steam’den geldiğini gösteren bir Steam biletiyle birlikte Cloudflare üzerindeki çeviri sunucumuza gönderilir. Sunucu bileti Valve ile iletişime geçmeden kendisi doğrular ve atar, ardından kelimelerden ve çevirilerinden oluşan ortak bir depodan yanıt verir ya da isteği yalnızca veri saklamayan yapay zekâ sağlayıcılarına gönderen OpenRouter’a sorar. Ne bileti ne Steam kimliğinizi ne de IP adresinizi depolarız; Cloudflare, her istekte olduğu gibi IP adresinizi görür ve bunu yalnızca bir adresin ne sıklıkla soru sorabileceğini sınırlamak için kullanır. Bunu Ayarlar → Çeviri yoluyla kapatabilirsiniz.",
           "**Bağladığınız yapay zekâ hizmetleri.** OpenAI, Anthropic, OpenRouter, Google Gemini, DeepSeek, Groq veya uyumlu başka bir sunucu için kendi API anahtarınızı ekler ve Yapay zekâ ile çevir, Oluştur ya da doğal sesler gibi bir yapay zekâ özelliğini kullanırsanız, o özelliğin ihtiyaç duyduğu metin (örneğin bir kelime ve cümlesi, bir pasaj ya da konunuz) cihazınızdan doğrudan o sağlayıcıya, sizin hesabınız altında ve onun koşullarına tabi olarak gönderilir. Bilgisayarınızdaki Claude Code’u veya Codex’i bağlarsanız Errant Ant isteği o programa iletir, program da isteği kendi sağlayıcısına gönderir. Biz bunu hiçbir zaman almayız.",
           "**Eşitleme.** Bir WebDAV sunucusu eklerseniz kitaplığınız, seçtiğiniz ve denetlediğiniz o sunucuya kopyalanır ve oradan geri kopyalanır."
         ],
@@ -152,7 +153,7 @@ const tr: Dictionary = {
       {
         title: "Verilerinizi silme",
         paragraphs: [
-          "Kitaplığınızı ve öğrenme verilerinizi istediğiniz zaman Ayarlar → Hakkında → Tüm verileri sıfırla yoluyla silebilir, API anahtarlarını ve eşitleme sunucularını Ayarlar’dan kaldırabilirsiniz. İndirilen sözlükler ve çeviri paketleri dahil her şeyi kaldırmak için Errant Ant’ı kaldırın ve veri klasörünü silin. Eklediğiniz bir eşitleme sunucusundaki kopyalar, siz silene kadar orada kalır."
+          "Kitaplığınızı ve öğrenme verilerinizi istediğiniz zaman Ayarlar → Hakkında → Tüm verileri sıfırla yoluyla silebilir, ücretsiz yapay zekâ çevirisini Ayarlar → Çeviri yoluyla kapatabilir, API anahtarlarını ve eşitleme sunucularını Ayarlar’dan kaldırabilirsiniz. İndirilen sözlükler ve çeviri paketleri dahil her şeyi kaldırmak için Errant Ant’ı kaldırın ve veri klasörünü silin. Eklediğiniz bir eşitleme sunucusundaki kopyalar, siz silene kadar orada kalır."
         ]
       },
       {

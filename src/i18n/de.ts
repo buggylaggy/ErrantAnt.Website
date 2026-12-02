@@ -118,7 +118,7 @@ const de: Dictionary = {
     effective: "Gültig ab 2. Dezember 2026",
     englishPrevails: "Dies ist eine Übersetzung. Weicht sie von der englischen Fassung ab, gilt die englische Fassung.",
     promiseTitle: "Wir erheben keine personenbezogenen Daten.",
-    promiseText: "Errant Ant braucht kein Konto und enthält keine Analyse, keine Werbung, kein Tracking und keine Absturzberichte. Wir betreiben keinen Server, der deine Bücher, dein Lesen oder dein Lernen empfängt.",
+    promiseText: "Errant Ant braucht kein Konto und enthält keine Analyse, keine Werbung, kein Tracking und keine Absturzberichte. Unser einziger Server ist der für die kostenlose KI-Übersetzung, der nur die Wörter empfängt, die du übersetzen lassen möchtest, und nichts aufbewahrt, was dich identifiziert.",
     sections: [
       {
         title: "Auf deinem Gerät gespeicherte Daten",
@@ -132,6 +132,7 @@ const de: Dictionary = {
         items: [
           "**Projekt Gutenberg** und seine Spiegelserver, wenn du seinen Katalog durchsuchst oder ein Buch herunterlädst.",
           "**GitHub**, wenn du ein Wörterbuch oder ein Übersetzungspaket herunterlädst.",
+          "**Kostenlose KI-Übersetzung** (Steam-Versionen). Wenn du ein Wort oder eine kurze Wendung ohne eigene KI-Verbindung übersetzt, werden das Wort und seine beiden Sprachen, nie sein Satz, an unseren Übersetzungsserver bei Cloudflare gesendet, zusammen mit einem Ticket von Steam, das zeigt, dass die App von Steam stammt. Der Server prüft das Ticket selbst, ohne Valve zu kontaktieren, und verwirft es und antwortet dann aus einem gemeinsamen Bestand von Wörtern und ihren Übersetzungen oder fragt OpenRouter, das die Anfrage nur an KI-Anbieter sendet, die keine Daten aufbewahren. Wir speichern weder das Ticket noch deine Steam-ID noch deine IP-Adresse; Cloudflare sieht deine IP-Adresse wie bei jeder Anfrage und nutzt sie nur, um zu begrenzen, wie oft eine Adresse anfragen kann. Du kannst sie unter Einstellungen → Übersetzung ausschalten.",
           "**KI-Dienste, die du verbindest.** Wenn du deinen eigenen API-Schlüssel für OpenAI, Anthropic, OpenRouter, Google Gemini, DeepSeek, Groq oder einen anderen kompatiblen Server hinzufügst und eine KI-Funktion nutzt, etwa Mit KI übersetzen, Generieren oder natürliche Stimmen, wird der Text, den diese Funktion braucht (zum Beispiel ein Wort und sein Satz, eine Textpassage oder dein Thema), direkt von deinem Gerät an diesen Anbieter gesendet, unter deinem Konto und zu dessen Bedingungen. Wenn du Claude Code oder Codex auf deinem Computer verbindest, übergibt Errant Ant die Anfrage an dieses Programm, das sie an seinen Anbieter sendet. Wir erhalten sie nie.",
           "**Synchronisierung.** Wenn du einen WebDAV-Server hinzufügst, wird deine Bibliothek auf diesen Server und von ihm kopiert; du wählst ihn aus und hast ihn unter deiner Kontrolle."
         ],
@@ -152,7 +153,7 @@ const de: Dictionary = {
       {
         title: "Deine Daten löschen",
         paragraphs: [
-          "Du kannst deine Bibliothek und deine Lerndaten jederzeit unter Einstellungen → Über → Alle Daten zurücksetzen löschen und API-Schlüssel und Synchronisierungsserver in den Einstellungen entfernen. Um alles zu entfernen, einschließlich heruntergeladener Wörterbücher und Übersetzungspakete, deinstalliere Errant Ant und lösche seinen Datenordner. Kopien auf einem Synchronisierungsserver, den du hinzugefügt hast, bleiben dort, bis du sie löschst."
+          "Du kannst deine Bibliothek und deine Lerndaten jederzeit unter Einstellungen → Über → Alle Daten zurücksetzen löschen, die kostenlose KI-Übersetzung unter Einstellungen → Übersetzung ausschalten und API-Schlüssel und Synchronisierungsserver in den Einstellungen entfernen. Um alles zu entfernen, einschließlich heruntergeladener Wörterbücher und Übersetzungspakete, deinstalliere Errant Ant und lösche seinen Datenordner. Kopien auf einem Synchronisierungsserver, den du hinzugefügt hast, bleiben dort, bis du sie löschst."
         ]
       },
       {

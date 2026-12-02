@@ -118,7 +118,7 @@ const hu: Dictionary = {
     effective: "Hatályos: 2026. december 2.",
     englishPrevails: "Ez egy fordítás. Ha eltér az angol változattól, az angol változat az irányadó.",
     promiseTitle: "Nem gyűjtünk személyes adatokat.",
-    promiseText: "Az Errant Ant használatához nem kell fiók, és nem tartalmaz analitikát, hirdetést, nyomkövetést vagy hibajelentés-küldést. Nem üzemeltetünk olyan szervert, amely megkapná a könyveidet, az olvasásodat vagy a tanulásodat.",
+    promiseText: "Az Errant Ant használatához nem kell fiók, és nem tartalmaz analitikát, hirdetést, nyomkövetést vagy hibajelentés-küldést. Egyetlen szerverünk az ingyenes MI-fordításé, amely csak azokat a szavakat kapja meg, amelyeket lefordíttatsz vele, és semmit sem őriz meg, ami azonosítana téged.",
     sections: [
       {
         title: "Az eszközödön tárolt adatok",
@@ -132,6 +132,7 @@ const hu: Dictionary = {
         items: [
           "**Project Gutenberg** és tükrei, amikor a katalógusát böngészed vagy letöltesz egy könyvet.",
           "**GitHub**, amikor letöltesz egy szótárat vagy egy fordítócsomagot.",
+          "**Ingyenes MI-fordítás** (Steam-kiadások). Ha saját MI-kapcsolat nélkül fordítasz le egy szót vagy egy rövid kifejezést, a szót és a két nyelvét, de soha nem a mondatát, elküldjük a Cloudflare-en futó fordítószerverünkre egy Steamtől kapott jeggyel együtt, amely azt mutatja, hogy az alkalmazás a Steamről származik. A szerver maga ellenőrzi a jegyet, anélkül, hogy kapcsolatba lépne a Valve-val, majd elveti, ezután a szavak és fordításaik közös tárából válaszol, vagy az OpenRoutert kérdezi meg, amely csak olyan MI-szolgáltatóknak küldi el a kérést, amelyek nem őriznek meg adatokat. Nem tároljuk sem a jegyet, sem a Steam-azonosítódat, sem az IP-címedet; a Cloudflare, ahogy minden kérésnél, látja az IP-címedet, és csak arra használja, hogy korlátozza, milyen gyakran kérdezhet egy cím. Ezt a Beállítások → Fordítás pontban kapcsolhatod ki.",
           "**Az általad csatlakoztatott MI-szolgáltatások.** Ha megadod a saját API-kulcsodat az OpenAI, az Anthropic, az OpenRouter, a Google Gemini, a DeepSeek, a Groq vagy egy másik kompatibilis szerver számára, és MI-funkciót használsz, például a Fordítás MI-vel, a Generálás vagy a természetes hangok funkciót, akkor az a szöveg, amelyre az adott funkciónak szüksége van (például egy szó és a mondata, egy szövegrész vagy a témád), közvetlenül az eszközödről jut el az adott szolgáltatóhoz, a te fiókodon keresztül és a szolgáltató feltételei szerint. Ha a számítógépeden lévő Claude Code-ot vagy Codexet csatlakoztatod, az Errant Ant átadja a kérést annak a programnak, amely elküldi azt a saját szolgáltatójának. Mi soha nem kapjuk meg.",
           "**Szinkronizálás.** Ha hozzáadsz egy WebDAV-szervert, a könyvtárad erre a szerverre és onnan vissza másolódik; a szervert te választod és te felügyeled."
         ],
@@ -152,7 +153,7 @@ const hu: Dictionary = {
       {
         title: "Az adataid törlése",
         paragraphs: [
-          "A könyvtáradat és a tanulási adataidat bármikor törölheted a Beállítások → Névjegy → Minden adat visszaállítása pontban, az API-kulcsokat és a szinkronizálási szervereket pedig a Beállításokban távolíthatod el. Ha mindent el szeretnél távolítani, a letöltött szótárakat és fordítócsomagokat is beleértve, távolítsd el az Errant Antot, és töröld az adatmappáját. Az általad hozzáadott szinkronizálási szerveren lévő másolatok ott maradnak, amíg nem törlöd őket."
+          "A könyvtáradat és a tanulási adataidat bármikor törölheted a Beállítások → Névjegy → Minden adat visszaállítása pontban, az ingyenes MI-fordítást a Beállítások → Fordítás pontban kapcsolhatod ki, az API-kulcsokat és a szinkronizálási szervereket pedig a Beállításokban távolíthatod el. Ha mindent el szeretnél távolítani, a letöltött szótárakat és fordítócsomagokat is beleértve, távolítsd el az Errant Antot, és töröld az adatmappáját. Az általad hozzáadott szinkronizálási szerveren lévő másolatok ott maradnak, amíg nem törlöd őket."
         ]
       },
       {

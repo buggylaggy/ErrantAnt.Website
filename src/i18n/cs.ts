@@ -118,7 +118,7 @@ const cs: Dictionary = {
     effective: "Účinné od 2. prosince 2026",
     englishPrevails: "Toto je překlad. Pokud se liší od anglické verze, platí anglická verze.",
     promiseTitle: "Neshromažďujeme osobní údaje.",
-    promiseText: "Errant Ant nevyžaduje účet a neobsahuje žádnou analytiku, reklamu, sledování ani hlášení pádů. Neprovozujeme žádný server, který by přijímal vaše knihy, vaše čtení nebo vaše učení.",
+    promiseText: "Errant Ant nevyžaduje účet a neobsahuje žádnou analytiku, reklamu, sledování ani hlášení pádů. Náš jediný server je server bezplatného překladu pomocí AI, který přijímá jen slova, o jejichž překlad ho požádáte, a neuchovává nic, co by vás identifikovalo.",
     sections: [
       {
         title: "Data uložená ve vašem zařízení",
@@ -132,6 +132,7 @@ const cs: Dictionary = {
         items: [
           "**Projekt Gutenberg** a jeho zrcadla, když procházíte jeho katalog nebo stahujete knihu.",
           "**GitHub**, když stahujete slovník nebo balíček překladu.",
+          "**Bezplatný překlad pomocí AI** (verze ze Steamu). Když překládáte slovo nebo krátké slovní spojení bez vlastního připojení k AI, odešle se slovo a jeho dva jazyky, nikdy ne jeho věta, na náš překladový server u Cloudflare spolu s tiketem ze Steamu, který ukazuje, že aplikace pochází ze Steamu. Server ověří tiket sám, aniž by kontaktoval společnost Valve, a zahodí ho, poté odpoví ze sdíleného úložiště slov a jejich překladů, nebo se obrátí na OpenRouter, který požadavek posílá jen poskytovatelům AI, kteří neuchovávají žádná data. Neukládáme tiket, vaše Steam ID ani vaši IP adresu; Cloudflare vidí vaši IP adresu jako u každého požadavku a používá ji jen k omezení toho, jak často může jedna adresa žádat. Můžete ho vypnout v Nastavení → Překlad.",
           "**Služby AI, které připojíte.** Pokud přidáte vlastní klíč API pro OpenAI, Anthropic, OpenRouter, Google Gemini, DeepSeek, Groq nebo jiný kompatibilní server a použijete funkci AI, například překlad pomocí AI, generování nebo přirozené hlasy, text, který tato funkce potřebuje (například slovo a jeho věta, úryvek nebo vaše téma), se odešle z vašeho zařízení přímo tomuto poskytovateli, pod vaším účtem a podle jeho podmínek. Pokud připojíte Claude Code nebo Codex ve svém počítači, Errant Ant předá požadavek tomuto programu, který ho odešle svému poskytovateli. My ho nikdy nedostáváme.",
           "**Synchronizace.** Pokud přidáte server WebDAV, vaše knihovna se kopíruje na tento server a z něj; tento server vybíráte a spravujete vy."
         ],
@@ -152,7 +153,7 @@ const cs: Dictionary = {
       {
         title: "Smazání vašich dat",
         paragraphs: [
-          "Svou knihovnu a data o učení můžete kdykoli smazat v Nastavení → O aplikaci → Obnovit všechna data a klíče API a synchronizační servery odebrat v Nastavení. Chcete-li odstranit vše, včetně stažených slovníků a balíčků překladu, odinstalujte Errant Ant a smažte jeho složku s daty. Kopie na synchronizačním serveru, který jste přidali, tam zůstanou, dokud je nesmažete."
+          "Svou knihovnu a data o učení můžete kdykoli smazat v Nastavení → O aplikaci → Obnovit všechna data, bezplatný překlad pomocí AI vypnout v Nastavení → Překlad a klíče API a synchronizační servery odebrat v Nastavení. Chcete-li odstranit vše, včetně stažených slovníků a balíčků překladu, odinstalujte Errant Ant a smažte jeho složku s daty. Kopie na synchronizačním serveru, který jste přidali, tam zůstanou, dokud je nesmažete."
         ]
       },
       {

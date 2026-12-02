@@ -118,7 +118,7 @@ const pl: Dictionary = {
     effective: "Obowiązuje od 2 grudnia 2026 r.",
     englishPrevails: "To jest tłumaczenie. W razie rozbieżności z wersją angielską obowiązuje wersja angielska.",
     promiseTitle: "Nie zbieramy danych osobowych.",
-    promiseText: "Errant Ant nie wymaga konta i nie zawiera analityki, reklam, śledzenia ani raportowania awarii. Nie prowadzimy żadnego serwera, który odbierałby Twoje książki, Twoje czytanie czy Twoją naukę.",
+    promiseText: "Errant Ant nie wymaga konta i nie zawiera analityki, reklam, śledzenia ani raportowania awarii. Naszym jedynym serwerem jest serwer darmowego tłumaczenia z AI, który otrzymuje tylko słowa, o których przetłumaczenie go prosisz, i nie przechowuje niczego, co Cię identyfikuje.",
     sections: [
       {
         title: "Dane przechowywane na Twoim urządzeniu",
@@ -132,6 +132,7 @@ const pl: Dictionary = {
         items: [
           "**Projekt Gutenberg** i jego serwery lustrzane – gdy przeglądasz jego katalog lub pobierasz książkę.",
           "**GitHub** – gdy pobierasz słownik lub pakiet tłumaczenia.",
+          "**Darmowe tłumaczenie z AI** (wersje ze Steam). Gdy tłumaczysz słowo lub krótkie wyrażenie bez własnego połączenia z AI, słowo i jego dwa języki, nigdy jego zdanie, są wysyłane do naszego serwera tłumaczeń w Cloudflare wraz z biletem ze Steam, który pokazuje, że aplikacja pochodzi ze Steam. Serwer sam sprawdza bilet, bez kontaktowania się z Valve, i odrzuca go, a następnie odpowiada ze wspólnego zasobu słów i ich tłumaczeń albo pyta OpenRouter, który wysyła żądanie tylko do dostawców AI, którzy nie przechowują danych. Nie zapisujemy ani biletu, ani Twojego identyfikatora Steam, ani Twojego adresu IP; Cloudflare widzi Twój adres IP jak przy każdym żądaniu i używa go tylko do ograniczania tego, jak często jeden adres może pytać. Możesz to wyłączyć w Ustawienia → Tłumaczenie.",
           "**Podłączone przez Ciebie usługi AI.** Jeśli dodasz własny klucz API do OpenAI, Anthropic, OpenRouter, Google Gemini, DeepSeek, Groq lub innego zgodnego serwera i użyjesz funkcji AI, takiej jak tłumaczenie z AI, generowanie czy naturalne głosy, tekst potrzebny tej funkcji (na przykład słowo i jego zdanie, fragment lub Twój temat) jest wysyłany z Twojego urządzenia bezpośrednio do tego dostawcy, w ramach Twojego konta i na jego warunkach. Jeśli podłączysz Claude Code lub Codex na swoim komputerze, Errant Ant przekazuje żądanie temu programowi, który wysyła je do swojego dostawcy. My nigdy go nie otrzymujemy.",
           "**Synchronizacja.** Jeśli dodasz serwer WebDAV, Twoja biblioteka jest kopiowana na ten serwer i z niego; to Ty go wybierasz i kontrolujesz."
         ],
@@ -152,7 +153,7 @@ const pl: Dictionary = {
       {
         title: "Usuwanie danych",
         paragraphs: [
-          "Możesz w każdej chwili usunąć swoją bibliotekę i dane nauki w Ustawienia → Informacje → Zresetuj wszystkie dane, a klucze API i serwery synchronizacji usunąć w Ustawieniach. Aby usunąć wszystko, łącznie z pobranymi słownikami i pakietami tłumaczenia, odinstaluj Errant Ant i usuń jego folder z danymi. Kopie na dodanym przez Ciebie serwerze synchronizacji pozostają tam, dopóki ich nie usuniesz."
+          "Możesz w każdej chwili usunąć swoją bibliotekę i dane nauki w Ustawienia → Informacje → Zresetuj wszystkie dane, wyłączyć darmowe tłumaczenie z AI w Ustawienia → Tłumaczenie, a klucze API i serwery synchronizacji usunąć w Ustawieniach. Aby usunąć wszystko, łącznie z pobranymi słownikami i pakietami tłumaczenia, odinstaluj Errant Ant i usuń jego folder z danymi. Kopie na dodanym przez Ciebie serwerze synchronizacji pozostają tam, dopóki ich nie usuniesz."
         ]
       },
       {

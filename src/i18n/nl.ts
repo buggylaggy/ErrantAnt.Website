@@ -118,7 +118,7 @@ const nl: Dictionary = {
     effective: "Van kracht vanaf 2 december 2026",
     englishPrevails: "Dit is een vertaling. Als deze afwijkt van de Engelse versie, geldt de Engelse versie.",
     promiseTitle: "We verzamelen geen persoonsgegevens.",
-    promiseText: "Errant Ant heeft geen account nodig en bevat geen analyses, advertenties, tracking of crashrapportage. We draaien geen server die je boeken, wat je leest of wat je leert ontvangt.",
+    promiseText: "Errant Ant heeft geen account nodig en bevat geen analyses, advertenties, tracking of crashrapportage. Onze enige server is die van de gratis AI-vertaling, die alleen de woorden ontvangt die je hem vraagt te vertalen en niets bewaart wat jou identificeert.",
     sections: [
       {
         title: "Gegevens die op je apparaat worden opgeslagen",
@@ -132,6 +132,7 @@ const nl: Dictionary = {
         items: [
           "**Project Gutenberg** en zijn mirrors, wanneer je de catalogus doorbladert of een boek downloadt.",
           "**GitHub**, wanneer je een woordenboek of een vertaalpakket downloadt.",
+          "**Gratis AI-vertaling** (Steam-versies). Als je een woord of een korte woordgroep vertaalt zonder eigen AI-koppeling, worden het woord en de twee talen ervan, nooit de zin ervan, naar onze vertaalserver bij Cloudflare verstuurd, samen met een ticket van Steam waaruit blijkt dat de app van Steam komt. De server controleert het ticket zelf, zonder contact op te nemen met Valve, en gooit het weg, en antwoordt dan uit een gedeelde verzameling woorden en hun vertalingen of vraagt het aan OpenRouter, dat het verzoek alleen naar AI-aanbieders stuurt die geen gegevens bewaren. We slaan noch het ticket, noch je Steam-ID, noch je IP-adres op; Cloudflare ziet je IP-adres zoals bij elk verzoek en gebruikt het alleen om te beperken hoe vaak één adres iets kan vragen. Je kunt dit uitschakelen via Instellingen → Vertaling.",
           "**AI-diensten die je koppelt.** Als je je eigen API-sleutel toevoegt voor OpenAI, Anthropic, OpenRouter, Google Gemini, DeepSeek, Groq of een andere compatibele server en een AI-functie gebruikt, zoals Vertalen met AI, Genereren of natuurlijke stemmen, wordt de tekst die die functie nodig heeft (bijvoorbeeld een woord en de zin ervan, een passage of je onderwerp) rechtstreeks van je apparaat naar die aanbieder verstuurd, onder jouw account en volgens diens voorwaarden. Als je Claude Code of Codex op je computer koppelt, geeft Errant Ant het verzoek door aan dat programma, dat het naar zijn aanbieder stuurt. Wij ontvangen het nooit.",
           "**Synchronisatie.** Als je een WebDAV-server toevoegt, wordt je bibliotheek naar en van die server gekopieerd; die server kies en beheer je zelf."
         ],
@@ -152,7 +153,7 @@ const nl: Dictionary = {
       {
         title: "Je gegevens verwijderen",
         paragraphs: [
-          "Je kunt je bibliotheek en leergegevens op elk moment verwijderen via Instellingen → Over → Alle gegevens wissen, en API-sleutels en synchronisatieservers verwijderen in Instellingen. Wil je alles verwijderen, inclusief gedownloade woordenboeken en vertaalpakketten, de-installeer dan Errant Ant en verwijder de gegevensmap ervan. Kopieën op een synchronisatieserver die je hebt toegevoegd, blijven daar staan totdat je ze verwijdert."
+          "Je kunt je bibliotheek en leergegevens op elk moment verwijderen via Instellingen → Over → Alle gegevens wissen, de gratis AI-vertaling uitschakelen via Instellingen → Vertaling, en API-sleutels en synchronisatieservers verwijderen in Instellingen. Wil je alles verwijderen, inclusief gedownloade woordenboeken en vertaalpakketten, de-installeer dan Errant Ant en verwijder de gegevensmap ervan. Kopieën op een synchronisatieserver die je hebt toegevoegd, blijven daar staan totdat je ze verwijdert."
         ]
       },
       {

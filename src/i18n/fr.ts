@@ -118,7 +118,7 @@ const fr: Dictionary = {
     effective: "En vigueur au 2 décembre 2026",
     englishPrevails: "Ceci est une traduction. En cas de différence avec la version anglaise, la version anglaise prévaut.",
     promiseTitle: "Nous ne collectons aucune donnée personnelle.",
-    promiseText: "Errant Ant ne demande aucun compte et ne contient ni mesure d’audience, ni publicité, ni pistage, ni rapports de plantage. Nous n’exploitons aucun serveur qui reçoive vos livres, votre lecture ou votre apprentissage.",
+    promiseText: "Errant Ant ne demande aucun compte et ne contient ni mesure d’audience, ni publicité, ni pistage, ni rapports de plantage. Notre seul serveur est celui de la traduction IA gratuite, qui reçoit uniquement les mots que vous lui demandez de traduire et ne conserve rien qui vous identifie.",
     sections: [
       {
         title: "Données stockées sur votre appareil",
@@ -132,6 +132,7 @@ const fr: Dictionary = {
         items: [
           "**Projet Gutenberg** et ses miroirs, quand vous parcourez son catalogue ou téléchargez un livre.",
           "**GitHub**, quand vous téléchargez un dictionnaire ou un pack de traduction.",
+          "**Traduction IA gratuite** (versions Steam). Lorsque vous traduisez un mot ou une courte expression sans votre propre connexion d’IA, le mot et ses deux langues, jamais sa phrase, sont envoyés à notre serveur de traduction chez Cloudflare, avec un ticket de Steam qui montre que l’application provient de Steam. Le serveur vérifie lui-même le ticket, sans contacter Valve, et le supprime, puis répond à partir d’une réserve partagée de mots et de leurs traductions ou interroge OpenRouter, qui n’envoie la requête qu’à des fournisseurs d’IA qui ne conservent aucune donnée. Nous ne stockons ni le ticket, ni votre identifiant Steam, ni votre adresse IP ; Cloudflare voit votre adresse IP comme pour toute requête et ne l’utilise que pour limiter la fréquence à laquelle une même adresse peut faire des demandes. Vous pouvez la désactiver dans Paramètres → Traduction.",
           "**Les services d’IA que vous connectez.** Si vous ajoutez votre propre clé d’API pour OpenAI, Anthropic, OpenRouter, Google Gemini, DeepSeek, Groq ou un autre serveur compatible et utilisez une fonction d’IA, comme Traduire avec l’IA, Générer ou les voix naturelles, le texte dont cette fonction a besoin (par exemple un mot et sa phrase, un passage ou votre sujet) est envoyé directement de votre appareil à ce fournisseur, sous votre compte et selon ses conditions. Si vous connectez Claude Code ou Codex sur votre ordinateur, Errant Ant transmet la demande à ce programme, qui l’envoie à son fournisseur. Nous ne la recevons jamais.",
           "**Synchronisation.** Si vous ajoutez un serveur WebDAV, votre bibliothèque est copiée vers ce serveur et depuis celui-ci, que vous choisissez et contrôlez."
         ],
@@ -152,7 +153,7 @@ const fr: Dictionary = {
       {
         title: "Supprimer vos données",
         paragraphs: [
-          "Vous pouvez supprimer à tout moment votre bibliothèque et vos données d’apprentissage dans Paramètres → À propos → Réinitialiser toutes les données, et retirer les clés d’API et les serveurs de synchronisation dans les Paramètres. Pour tout supprimer, y compris les dictionnaires et les packs de traduction téléchargés, désinstallez Errant Ant et supprimez son dossier de données. Les copies sur un serveur de synchronisation que vous avez ajouté y restent jusqu’à ce que vous les supprimiez."
+          "Vous pouvez supprimer à tout moment votre bibliothèque et vos données d’apprentissage dans Paramètres → À propos → Réinitialiser toutes les données, désactiver la traduction IA gratuite dans Paramètres → Traduction, et retirer les clés d’API et les serveurs de synchronisation dans les Paramètres. Pour tout supprimer, y compris les dictionnaires et les packs de traduction téléchargés, désinstallez Errant Ant et supprimez son dossier de données. Les copies sur un serveur de synchronisation que vous avez ajouté y restent jusqu’à ce que vous les supprimiez."
         ]
       },
       {

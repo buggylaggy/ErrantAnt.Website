@@ -118,7 +118,7 @@ const ro: Dictionary = {
     effective: "În vigoare de la 2 decembrie 2026",
     englishPrevails: "Aceasta este o traducere. Dacă diferă de versiunea în engleză, se aplică versiunea în engleză.",
     promiseTitle: "Nu colectăm date personale.",
-    promiseText: "Errant Ant nu are nevoie de cont și nu conține analiză de utilizare, publicitate, urmărire sau raportare a erorilor. Nu operăm niciun server care să primească cărțile tale, cititul tău sau învățarea ta.",
+    promiseText: "Errant Ant nu are nevoie de cont și nu conține analiză de utilizare, publicitate, urmărire sau raportare a erorilor. Singurul nostru server este cel al traducerii AI gratuite, care primește doar cuvintele pe care îi ceri să le traducă și nu păstrează nimic care să te identifice.",
     sections: [
       {
         title: "Date stocate pe dispozitivul tău",
@@ -132,6 +132,7 @@ const ro: Dictionary = {
         items: [
           "**Proiectul Gutenberg** și oglinzile lui, când îi răsfoiești catalogul sau descarci o carte.",
           "**GitHub**, când descarci un dicționar sau un pachet de traducere.",
+          "**Traducere AI gratuită** (versiunile Steam). Când traduci un cuvânt sau o expresie scurtă fără o conexiune AI proprie, cuvântul și cele două limbi ale lui, niciodată propoziția lui, sunt trimise către serverul nostru de traducere de pe Cloudflare, împreună cu un tichet de la Steam care arată că aplicația provine de pe Steam. Serverul verifică singur tichetul, fără a contacta Valve, și îl elimină, apoi răspunde dintr-o rezervă comună de cuvinte și traducerile lor sau întreabă OpenRouter, care trimite cererea doar furnizorilor AI care nu păstrează date. Nu stocăm nici tichetul, nici ID-ul tău Steam, nici adresa ta IP; Cloudflare vede adresa ta IP ca la orice cerere și o folosește doar pentru a limita cât de des poate cere o singură adresă. O poți dezactiva din Setări → Traducere.",
           "**Serviciile AI pe care le conectezi.** Dacă adaugi propria cheie API pentru OpenAI, Anthropic, OpenRouter, Google Gemini, DeepSeek, Groq sau alt server compatibil și folosești o funcție AI, cum ar fi traducerea cu AI, generarea sau vocile naturale, textul de care are nevoie acea funcție (de exemplu, un cuvânt și propoziția lui, un pasaj sau subiectul tău) este trimis de pe dispozitivul tău direct către acel furnizor, prin contul tău și conform condițiilor lui. Dacă conectezi Claude Code sau Codex pe calculatorul tău, Errant Ant transmite cererea acelui program, care o trimite furnizorului său. Noi nu o primim niciodată.",
           "**Sincronizare.** Dacă adaugi un server WebDAV, biblioteca ta este copiată pe acel server și de pe el, server pe care îl alegi și îl controlezi tu."
         ],
@@ -152,7 +153,7 @@ const ro: Dictionary = {
       {
         title: "Ștergerea datelor tale",
         paragraphs: [
-          "Îți poți șterge oricând biblioteca și datele de învățare din Setări → Despre → Resetează toate datele, iar cheile API și serverele de sincronizare le poți elimina din Setări. Ca să elimini totul, inclusiv dicționarele și pachetele de traducere descărcate, dezinstalează Errant Ant și șterge-i folderul de date. Copiile de pe un server de sincronizare pe care l-ai adăugat rămân acolo până când le ștergi."
+          "Îți poți șterge oricând biblioteca și datele de învățare din Setări → Despre → Resetează toate datele, poți dezactiva traducerea AI gratuită din Setări → Traducere, iar cheile API și serverele de sincronizare le poți elimina din Setări. Ca să elimini totul, inclusiv dicționarele și pachetele de traducere descărcate, dezinstalează Errant Ant și șterge-i folderul de date. Copiile de pe un server de sincronizare pe care l-ai adăugat rămân acolo până când le ștergi."
         ]
       },
       {

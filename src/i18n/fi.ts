@@ -118,7 +118,7 @@ const fi: Dictionary = {
     effective: "Voimassa 2.12.2026 alkaen",
     englishPrevails: "Tämä on käännös. Jos se poikkeaa englanninkielisestä versiosta, sovelletaan englanninkielistä versiota.",
     promiseTitle: "Emme kerää henkilötietoja.",
-    promiseText: "Errant Ant ei vaadi tiliä, eikä se sisällä analytiikkaa, mainontaa, seurantaa tai kaatumisraportointia. Emme ylläpidä palvelinta, joka vastaanottaisi kirjojasi, lukemistasi tai oppimistasi.",
+    promiseText: "Errant Ant ei vaadi tiliä, eikä se sisällä analytiikkaa, mainontaa, seurantaa tai kaatumisraportointia. Ainoa palvelimemme on ilmaisen tekoälykäännöksen palvelin, joka vastaanottaa vain sanat, jotka pyydät sitä kääntämään, eikä säilytä mitään, mikä tunnistaa sinut.",
     sections: [
       {
         title: "Laitteellesi tallennetut tiedot",
@@ -132,6 +132,7 @@ const fi: Dictionary = {
         items: [
           "**Project Gutenberg** ja sen peilipalvelimet, kun selaat sen luetteloa tai lataat kirjan.",
           "**GitHub**, kun lataat sanakirjan tai käännöspaketin.",
+          "**Ilmainen tekoälykäännös** (Steam-versiot). Kun käännät sanan tai lyhyen ilmauksen ilman omaa tekoälyyhteyttä, sana ja sen kaksi kieltä, ei koskaan sen lausetta, lähetetään Cloudflaressa toimivalle käännöspalvelimellemme yhdessä Steamin tiketin kanssa, joka osoittaa, että sovellus on peräisin Steamista. Palvelin tarkistaa tiketin itse ottamatta yhteyttä Valveen ja hävittää sen ja vastaa sitten sanojen ja niiden käännösten jaetusta varastosta tai kysyy OpenRouterilta, joka lähettää pyynnön vain tekoälypalveluntarjoajille, jotka eivät säilytä tietoja. Emme tallenna tikettiä, Steam-tunnustasi emmekä IP-osoitettasi; Cloudflare näkee IP-osoitteesi kuten minkä tahansa pyynnön yhteydessä ja käyttää sitä vain rajoittaakseen, kuinka usein yhdestä osoitteesta voi kysyä. Voit kytkeä sen pois päältä kohdassa Asetukset → Käännös.",
           "**Yhdistämäsi tekoälypalvelut.** Jos lisäät oman API-avaimesi OpenAI:lle, Anthropicille, OpenRouterille, Google Geminille, DeepSeekille, Groqille tai muulle yhteensopivalle palvelimelle ja käytät tekoälyominaisuutta, kuten Käännä tekoälyllä, Luo tai luonnolliset äänet, ominaisuuden tarvitsema teksti (esimerkiksi sana ja sen lause, tekstikatkelma tai aiheesi) lähetetään laitteeltasi suoraan kyseiselle palveluntarjoajalle omalla tililläsi ja sen ehtojen mukaisesti. Jos yhdistät tietokoneellasi olevan Claude Coden tai Codexin, Errant Ant välittää pyynnön kyseiselle ohjelmalle, joka lähettää sen omalle palveluntarjoajalleen. Me emme koskaan vastaanota sitä.",
           "**Synkronointi.** Jos lisäät WebDAV-palvelimen, kirjastosi kopioidaan kyseiselle palvelimelle ja sieltä takaisin. Palvelimen valitset ja sitä hallitset sinä."
         ],
@@ -152,7 +153,7 @@ const fi: Dictionary = {
       {
         title: "Tietojesi poistaminen",
         paragraphs: [
-          "Voit poistaa kirjastosi ja oppimistietosi milloin tahansa kohdassa Asetukset → Tietoja → Nollaa kaikki tiedot sekä poistaa API-avaimet ja synkronointipalvelimet Asetuksista. Jos haluat poistaa kaiken, myös ladatut sanakirjat ja käännöspaketit, poista Errant Antin asennus ja poista sen datakansio. Lisäämälläsi synkronointipalvelimella olevat kopiot säilyvät siellä, kunnes poistat ne."
+          "Voit poistaa kirjastosi ja oppimistietosi milloin tahansa kohdassa Asetukset → Tietoja → Nollaa kaikki tiedot, kytkeä ilmaisen tekoälykäännöksen pois päältä kohdassa Asetukset → Käännös sekä poistaa API-avaimet ja synkronointipalvelimet Asetuksista. Jos haluat poistaa kaiken, myös ladatut sanakirjat ja käännöspaketit, poista Errant Antin asennus ja poista sen datakansio. Lisäämälläsi synkronointipalvelimella olevat kopiot säilyvät siellä, kunnes poistat ne."
         ]
       },
       {

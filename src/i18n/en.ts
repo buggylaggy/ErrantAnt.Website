@@ -122,7 +122,7 @@ const en = {
     /** Shown on translations only. */
     englishPrevails: "This is a translation. If it differs from the English version, the English version applies.",
     promiseTitle: "We do not collect personal data.",
-    promiseText: "Errant Ant needs no account and contains no analytics, advertising, tracking or crash reporting. We run no server that receives your books, your reading or your learning.",
+    promiseText: "Errant Ant needs no account and contains no analytics, advertising, tracking or crash reporting. Our only server is the free AI translation's, which receives just the words you ask it to translate and keeps nothing that identifies you.",
     sections: [
       {
         title: "Data stored on your device",
@@ -136,6 +136,7 @@ const en = {
         items: [
           "**Project Gutenberg** and its mirrors, when you browse its catalog or download a book.",
           "**GitHub**, when you download a dictionary or a translation pack.",
+          "**Free AI translation** (Steam builds). When you translate a word or a short phrase without an AI connection of your own, the word and its two languages, never its sentence, are sent to our translation server on Cloudflare, with a ticket from Steam that shows the app came from Steam. The server checks the ticket itself, without contacting Valve, and discards it, then answers from a shared store of words and their translations or asks OpenRouter, which sends the request only to AI providers that keep no data. We store neither the ticket nor your Steam ID nor your IP address; Cloudflare sees your IP address as with any request and uses it only to limit how often one address can ask. You can turn this off in Settings → Translation.",
           "**AI services you connect.** If you add your own API key for OpenAI, Anthropic, OpenRouter, Google Gemini, DeepSeek, Groq or another compatible server and use an AI feature, such as Translate with AI, Generate or natural voices, the text that feature needs (for example a word and its sentence, a passage, or your topic) is sent from your device directly to that provider, under your account and its terms. If you connect Claude Code or Codex on your computer, Errant Ant hands the request to that program, which sends it to its provider. We never receive it.",
           "**Sync.** If you add a WebDAV server, your library is copied to and from that server, which you choose and control."
         ],
@@ -156,7 +157,7 @@ const en = {
       {
         title: "Deleting your data",
         paragraphs: [
-          "You can delete your library and learning data at any time in Settings → About → Reset all data, and remove API keys and sync servers in Settings. To remove everything, including downloaded dictionaries and translation packs, uninstall Errant Ant and delete its data folder. Copies on a sync server you added stay there until you delete them."
+          "You can delete your library and learning data at any time in Settings → About → Reset all data, turn off the free AI translation in Settings → Translation, and remove API keys and sync servers in Settings. To remove everything, including downloaded dictionaries and translation packs, uninstall Errant Ant and delete its data folder. Copies on a sync server you added stay there until you delete them."
         ]
       },
       {
