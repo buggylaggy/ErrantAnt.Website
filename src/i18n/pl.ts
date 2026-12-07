@@ -164,6 +164,137 @@ const pl: Dictionary = {
     contactTitle: "Skontaktuj się z nami",
     contactText: "Pytania dotyczące tej polityki:"
   },
+  tools: {
+    meta: {
+      title: "Errant Tools: zrzuty ekranu, tekst z obrazów, sprawdzanie słów i historia schowka",
+      description: "Cztery klawisze do wszystkiego, co masz na ekranie: rób i przypinaj zrzuty ekranu, odczytuj tekst z obrazów, sprawdzaj słowa i zachowuj wszystko, co kopiujesz.",
+      privacyTitle: "Polityka prywatności · Errant Tools",
+      privacyDescription: "Polityka prywatności aplikacji Errant Tools."
+    },
+    nav: {
+      home: "Strona główna Errant Tools",
+      keys: "Klawisze",
+      plans: "Za darmo i Pro",
+      products: "Produkty"
+    },
+    hero: {
+      eyebrow: "Od twórców Errant Ant",
+      tagline: "Cztery klawisze do wszystkiego, co masz na ekranie.",
+      lede: "Rób i przypinaj zrzuty ekranu, odczytuj tekst z obrazów, sprawdzaj słowa i zachowuj wszystko, co kopiujesz. Na Twoim komputerze, offline.",
+      storeSoon: "Wkrótce w Microsoft Store",
+      inErrantAnt: "W Errant Ant na Steamie",
+      platforms: "Windows w Microsoft Store · na macOS i Linuksie narzędzia są częścią Errant Ant"
+    },
+    keys: {
+      title: "Po jednym klawiszu na każde",
+      text: "Naciśnij go w dowolnej aplikacji. To klawisze domyślne; zmieniaj je, kiedy chcesz.",
+      play: "Pokaż {0}",
+      list: [
+        { key: "F1", name: "Zrzut ekranu", text: "Wybierz okno lub obszar, zaznacz je piórem, ramką lub strzałką, a potem skopiuj, zapisz albo przypnij nad wszystkimi oknami." },
+        { key: "F2", name: "Odczytaj tekst", text: "Wybierz dowolny fragment ekranu z tekstem, obraz, wideo, zablokowany dokument, a słowa zostaną skopiowane, gotowe do wklejenia." },
+        { key: "F3", name: "Sprawdź słowo", text: "Zaznacz słowo w dowolnej aplikacji, a obok pojawi się jego znaczenie ze słowników na Twoim komputerze." },
+        { key: "F4", name: "Schowek", text: "Wszystko, co kopiujesz, tekst, obrazy i pliki, zachowane i do przeszukania, jeden klawisz od ponownego wklejenia." }
+      ]
+    },
+    preview: {
+      before: "Le ",
+      word: "papillon",
+      after: " se pose sur la fleur.",
+      meaning: "motyl",
+      meaningLabel: "Znaczenie",
+      auto: "Automatycznie",
+      language: "Polski",
+      copied: "Skopiowano tekst",
+      manager: "Menedżer schowka",
+      search: "Szukaj w kopiach",
+      secondsAgo: "{0} s temu",
+      minutesAgo: "{0} min temu",
+      text: "Tekst",
+      images: "Obrazy",
+      files: "Pliki"
+    },
+    shots: {
+      title: "W działaniu",
+      alt: [
+        "Fragment francuskiej strony oznaczony ramką, strzałką, uśmiechem i notatką",
+        "Zaznaczony akapit francuskiej strony, jego tekst skopiowany",
+        "Znaczenie, forma i przykłady zaznaczonego francuskiego słowa „explique”",
+        "Menedżer schowka nad francuską stroną, ze skopiowanym tekstem, zrzutami ekranu i plikiem"
+      ]
+    },
+    plans: {
+      title: "Za darmo, a Pro, gdy chcesz więcej",
+      free: "Za darmo",
+      freeNote: "Bez konta, bez sieci",
+      freeItems: [
+        "Zrzuty ekranu do skopiowania, zapisania i przypięcia, do 3 przypiętych naraz",
+        "Pióro, ramka i strzałka w jednym kolorze",
+        "Sprawdzanie słów w słownikach offline",
+        "Ostatnie 20 kopii: tekst, obrazy i pliki, z wyszukiwaniem"
+      ],
+      pro: "Pro",
+      proNote: "Jeden zakup, na zawsze Twój",
+      proItems: [
+        "Wszystkie narzędzia do rysowania, kolory, grubości i tekst; przypinanie bez limitu",
+        "Odczytywanie tekstu z obrazów (F2 i w zrzutach ekranu)",
+        "Pakiety tłumaczenia dla całych zdań, offline",
+        "Przypinanie w schowku, notatki i dłuższa historia",
+        "Półprzezroczyste okna i motywy kolorystyczne"
+      ],
+      unlock: "Odblokuj Pro w aplikacji przez Microsoft Store."
+    },
+    ant: {
+      text: "Uczysz się języka? **Errant Ant** ma wszystkie te narzędzia wbudowane, a do tego czytnik, który pamięta słowa, które znasz.",
+      link: "Poznaj Errant Ant"
+    },
+    footer: {
+      tagline: "Cztery klawisze do wszystkiego, co masz na ekranie.",
+      errantAnt: "Errant Ant"
+    },
+    privacy: {
+      eyebrow: "Errant Tools",
+      title: "Polityka prywatności",
+      effective: "Obowiązuje od 7 grudnia 2026 r.",
+      promiseTitle: "Nie zbieramy danych osobowych.",
+      promiseText: "Errant Tools nie wymaga konta i nie zawiera analityki, reklam, śledzenia, raportowania awarii ani AI. Twoje zrzuty ekranu, odczytany tekst, sprawdzane słowa i historia schowka pozostają na Twoim urządzeniu.",
+      sections: [
+        {
+          title: "Dane przechowywane na Twoim urządzeniu",
+          paragraphs: [
+            "Historia schowka (kopiowany przez Ciebie tekst, obrazy i pliki), jej notatki, historia sprawdzania słów i ustawienia są przechowywane we własnym folderze danych Errant Tools na Twoim urządzeniu, oddzielnie od danych Errant Ant. Zapisane zrzuty ekranu trafiają do folderu Obrazy (w systemie macOS tam, gdzie system zapisuje własne zrzuty ekranu), a przypięte zrzuty ekranu pozostają tylko na ekranie, dopóki ich nie zamkniesz. Nic z tego nie jest do nas wysyłane."
+          ]
+        },
+        {
+          title: "Odczytywanie ekranu i schowka",
+          paragraphs: [
+            "Errant Tools patrzy na ekran tylko wtedy, gdy naciśniesz jego klawisz zrzutu ekranu lub odczytywania tekstu, a zaznaczony przez Ciebie tekst odczytuje tylko wtedy, gdy naciśniesz jego klawisz sprawdzania słów. Tekst na obrazach jest rozpoznawany na Twoim urządzeniu przez modele dołączone do aplikacji. Gdy menedżer schowka jest włączony, zachowuje to, co kopiujesz; historię możesz w każdej chwili wyczyścić lub ustawić jej czyszczenie według harmonogramu. W macOS system prosi Cię o potrzebne do tego uprawnienia „Dostępność” i „Nagrywanie ekranu”."
+          ]
+        },
+        {
+          title: "Internet",
+          paragraphs: [
+            "Errant Tools łączy się z internetem tylko po to, by pobrać wybrane przez Ciebie słowniki i pakiety tłumaczenia z serwisu **GitHub**, który otrzymuje to, co niesie każde żądanie internetowe, na przykład Twój adres IP, i obsługuje je zgodnie z własną polityką prywatności. Sprawdzanie słów i tłumaczenia działają potem na Twoim urządzeniu."
+          ]
+        },
+        {
+          title: "Zakupy",
+          paragraphs: [
+            "Pobieranie i zakup Pro obsługuje Microsoft Store zgodnie z własną polityką prywatności. Errant Tools jedynie pyta Store, czy Pro jest odblokowane, i nie otrzymuje żadnych informacji o płatnościach ani o koncie."
+          ]
+        },
+        {
+          title: "Usuwanie danych",
+          paragraphs: [
+            "Historię schowka możesz w każdej chwili wyczyścić w aplikacji. Aby usunąć wszystko, łącznie z pobranymi słownikami i pakietami tłumaczenia, odinstaluj Errant Tools i usuń jego folder z danymi."
+          ]
+        },
+        {
+          title: "Zmiany tej polityki",
+          paragraphs: ["Możemy aktualizować tę politykę. Zmiany są publikowane na tej stronie wraz z nową datą wejścia w życie."]
+        }
+      ] as { title: string; paragraphs: string[]; items?: string[]; after?: string }[]
+    }
+  },
   meanings: {
     en: {
       universally: "przez wszystkich; w każdym przypadku",

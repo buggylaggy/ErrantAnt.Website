@@ -164,6 +164,137 @@ const ko: Dictionary = {
     contactTitle: "문의하기",
     contactText: "이 방침에 관한 문의:"
   },
+  tools: {
+    meta: {
+      title: "Errant Tools: 스크린샷, 그림 속 텍스트, 찾기와 클립보드 기록",
+      description: "화면에 있는 무엇이든 키 네 개로: 스크린샷을 찍어 고정하고, 그림 속 텍스트를 읽고, 단어를 찾고, 복사한 모든 것을 보관합니다.",
+      privacyTitle: "개인정보 처리방침 · Errant Tools",
+      privacyDescription: "Errant Tools 앱의 개인정보 처리방침입니다."
+    },
+    nav: {
+      home: "Errant Tools 홈",
+      keys: "키",
+      plans: "무료와 Pro",
+      products: "제품"
+    },
+    hero: {
+      eyebrow: "Errant Ant 제작진이 만든",
+      tagline: "화면에 있는 무엇이든, 키 네 개로.",
+      lede: "스크린샷을 찍어 고정하고, 그림 속 텍스트를 읽고, 단어를 찾고, 복사한 모든 것을 보관하세요. 내 컴퓨터에서, 오프라인으로.",
+      storeSoon: "Microsoft Store 출시 예정",
+      inErrantAnt: "Steam의 Errant Ant에 포함",
+      platforms: "Windows는 Microsoft Store에서 · macOS와 Linux에서는 Errant Ant에 도구가 포함되어 있습니다"
+    },
+    keys: {
+      title: "기능마다 키 하나",
+      text: "어떤 앱에서든 누르세요. 처음 설정된 키는 다음과 같으며, 언제든 바꿀 수 있습니다.",
+      play: "{0} 보기",
+      list: [
+        { key: "F1", name: "스크린샷", text: "창이나 영역을 고르고 펜, 상자, 화살표로 표시한 다음, 복사하거나 저장하거나 모든 창 위에 고정하세요." },
+        { key: "F2", name: "텍스트 읽기", text: "그림, 동영상, 잠긴 문서 등 텍스트가 있는 화면의 어느 부분이든 고르면 글자가 복사되어 바로 붙여 넣을 수 있습니다." },
+        { key: "F3", name: "찾기", text: "어떤 앱에서든 단어를 선택하면 내 컴퓨터에 있는 사전에서 찾은 뜻이 옆에 나타납니다." },
+        { key: "F4", name: "클립보드", text: "복사한 텍스트, 이미지, 파일을 모두 보관하고 검색할 수 있으며, 키 하나로 다시 붙여 넣을 수 있습니다." }
+      ]
+    },
+    preview: {
+      before: "Le ",
+      word: "papillon",
+      after: " se pose sur la fleur.",
+      meaning: "나비",
+      meaningLabel: "의미",
+      auto: "자동",
+      language: "한국어",
+      copied: "텍스트 복사됨",
+      manager: "클립보드 관리자",
+      search: "복사본 검색",
+      secondsAgo: "{0}초 전",
+      minutesAgo: "{0}분 전",
+      text: "텍스트",
+      images: "이미지",
+      files: "파일"
+    },
+    shots: {
+      title: "사용하는 모습",
+      alt: [
+        "프랑스어 페이지의 일부를 골라 상자, 화살표, 웃는 얼굴, 메모로 표시한 모습",
+        "프랑스어 페이지의 문단을 선택해 글자를 복사한 모습",
+        "선택한 프랑스어 단어 ‘explique’의 뜻, 형태, 예문",
+        "프랑스어 페이지 위에 연 클립보드 관리자: 복사한 텍스트, 스크린샷, 파일"
+      ]
+    },
+    plans: {
+      title: "무료로, 더 필요하면 Pro로",
+      free: "무료",
+      freeNote: "계정도 네트워크도 필요 없음",
+      freeItems: [
+        "스크린샷 복사, 저장, 고정 (한 번에 최대 3개 고정)",
+        "한 가지 색의 펜, 상자, 화살표",
+        "오프라인 사전에서 찾기",
+        "최근 복사본 20개: 텍스트, 이미지, 파일, 검색 지원"
+      ],
+      pro: "Pro",
+      proNote: "한 번 구매로 계속 사용",
+      proItems: [
+        "모든 그리기 도구, 색, 굵기, 텍스트, 무제한 고정",
+        "그림 속 텍스트 읽기 (F2 및 스크린샷에서)",
+        "문장 전체를 위한 번역 팩, 오프라인",
+        "클립보드 고정, 메모, 더 긴 기록",
+        "반투명 윈도우와 색 구성"
+      ],
+      unlock: "앱에서 Microsoft Store를 통해 Pro를 잠금 해제하세요."
+    },
+    ant: {
+      text: "언어를 배우고 있나요? **Errant Ant**에는 이 모든 도구와 함께, 아는 단어를 기억하는 리더가 들어 있습니다.",
+      link: "Errant Ant 알아보기"
+    },
+    footer: {
+      tagline: "화면에 있는 무엇이든, 키 네 개로.",
+      errantAnt: "Errant Ant"
+    },
+    privacy: {
+      eyebrow: "Errant Tools",
+      title: "개인정보 처리방침",
+      effective: "시행일: 2026년 12월 7일",
+      promiseTitle: "저희는 개인정보를 수집하지 않습니다.",
+      promiseText: "Errant Tools는 계정이 필요 없으며 분석, 광고, 추적, 충돌 보고, AI가 전혀 없습니다. 스크린샷, 앱이 읽은 텍스트, 찾기 기록, 클립보드 기록은 기기에 남습니다.",
+      sections: [
+        {
+          title: "기기에 저장되는 데이터",
+          paragraphs: [
+            "클립보드 기록(복사한 텍스트, 이미지, 파일)과 그 메모, 찾기 기록, 설정은 기기에 있는 Errant Tools 전용 데이터 폴더에 Errant Ant의 데이터와 분리되어 저장됩니다. 저장한 스크린샷은 사진 폴더로 가고(macOS에서는 시스템이 자체 스크린샷을 저장하는 위치), 고정한 스크린샷은 닫을 때까지 화면에만 남습니다. 이 중 어떤 것도 저희에게 전송되지 않습니다."
+          ]
+        },
+        {
+          title: "화면과 클립보드 읽기",
+          paragraphs: [
+            "Errant Tools는 스크린샷 키나 텍스트 읽기 키를 누를 때만 화면을 보고, 찾기 키를 누를 때만 선택한 텍스트를 읽습니다. 그림 속 텍스트는 앱에 포함된 모델로 기기에서 인식됩니다. 클립보드 관리자가 켜져 있는 동안에는 복사한 것을 보관하며, 기록은 언제든 지우거나 일정에 따라 지워지게 할 수 있습니다. macOS에서는 이에 필요한 손쉬운 사용 및 화면 기록 권한을 시스템이 요청합니다."
+          ]
+        },
+        {
+          title: "인터넷",
+          paragraphs: [
+            "Errant Tools는 선택한 사전과 번역 팩을 **GitHub**에서 내려받을 때만 인터넷에 연결합니다. GitHub는 IP 주소처럼 모든 인터넷 요청에 담기는 정보를 받으며, 자체 개인정보 처리방침에 따라 처리합니다. 이후 찾기와 번역은 기기에서 실행됩니다."
+          ]
+        },
+        {
+          title: "구매",
+          paragraphs: [
+            "Microsoft Store는 자체 개인정보 처리방침에 따라 다운로드와 Pro 구매를 처리합니다. Errant Tools는 Store에 Pro가 잠금 해제되었는지만 묻고, 결제 정보나 계정 정보는 받지 않습니다."
+          ]
+        },
+        {
+          title: "데이터 삭제",
+          paragraphs: [
+            "클립보드 기록은 앱에서 언제든 지울 수 있습니다. 내려받은 사전과 번역 팩을 포함해 모든 것을 제거하려면 Errant Tools를 제거하고 데이터 폴더를 삭제하세요."
+          ]
+        },
+        {
+          title: "방침 변경",
+          paragraphs: ["이 방침은 업데이트될 수 있습니다. 변경 사항은 새 시행일과 함께 이 페이지에 게시됩니다."]
+        }
+      ] as { title: string; paragraphs: string[]; items?: string[]; after?: string }[]
+    }
+  },
   meanings: {
     en: {
       universally: "누구에게나; 어느 경우에나",

@@ -164,6 +164,137 @@ const fr: Dictionary = {
     contactTitle: "Nous contacter",
     contactText: "Pour toute question sur cette politique :"
   },
+  tools: {
+    meta: {
+      title: "Errant Tools : captures d’écran, texte des images, recherche et historique du presse-papiers",
+      description: "Quatre touches pour tout ce qui est à l’écran : prenez et épinglez des captures d’écran, lisez le texte des images, cherchez des mots et gardez tout ce que vous copiez.",
+      privacyTitle: "Politique de confidentialité · Errant Tools",
+      privacyDescription: "La politique de confidentialité de l’application Errant Tools."
+    },
+    nav: {
+      home: "Accueil d’Errant Tools",
+      keys: "Touches",
+      plans: "Gratuit et Pro",
+      products: "Produits"
+    },
+    hero: {
+      eyebrow: "Par les créateurs d’Errant Ant",
+      tagline: "Quatre touches pour tout ce qui est à l’écran.",
+      lede: "Prenez et épinglez des captures d’écran, lisez le texte des images, cherchez des mots et gardez tout ce que vous copiez. Sur votre ordinateur, hors ligne.",
+      storeSoon: "Bientôt sur le Microsoft Store",
+      inErrantAnt: "Dans Errant Ant sur Steam",
+      platforms: "Windows sur le Microsoft Store · sous macOS et Linux, les outils sont inclus dans Errant Ant"
+    },
+    keys: {
+      title: "Une touche pour chaque chose",
+      text: "Appuyez dessus dans n’importe quelle application. Voici les touches de départ ; changez-les quand vous voulez.",
+      play: "Montrer {0}",
+      list: [
+        { key: "F1", name: "Capture d’écran", text: "Choisissez une fenêtre ou une zone, annotez-la avec un stylo, un cadre ou une flèche, puis copiez-la, enregistrez-la ou épinglez-la au-dessus de tout." },
+        { key: "F2", name: "Lire le texte", text: "Choisissez n’importe quelle partie de l’écran qui contient du texte, une image, une vidéo, un document verrouillé, et les mots sont copiés, prêts à coller." },
+        { key: "F3", name: "Rechercher", text: "Sélectionnez un mot dans n’importe quelle application et son sens apparaît à côté, tiré des dictionnaires de votre ordinateur." },
+        { key: "F4", name: "Presse-papiers", text: "Tout ce que vous copiez, texte, images et fichiers, gardé et consultable, à une touche d’être collé de nouveau." }
+      ]
+    },
+    preview: {
+      before: "The ",
+      word: "butterfly",
+      after: " lands on the flower.",
+      meaning: "papillon",
+      meaningLabel: "Sens",
+      auto: "Auto",
+      language: "Français",
+      copied: "Texte copié",
+      manager: "Gestionnaire de presse-papiers",
+      search: "Rechercher dans les copies",
+      secondsAgo: "il y a {0} s",
+      minutesAgo: "il y a {0} min",
+      text: "Texte",
+      images: "Images",
+      files: "Fichiers"
+    },
+    shots: {
+      title: "Les outils à l’œuvre",
+      alt: [
+        "Une zone d’une page en français, annotée d’un cadre, d’une flèche, d’un smiley et d’une note",
+        "Un paragraphe d’une page en français sélectionné, son texte copié",
+        "Le sens, la forme et des exemples du mot français sélectionné « explique »",
+        "Le gestionnaire de presse-papiers sur une page en français, avec du texte copié, des captures et un fichier"
+      ]
+    },
+    plans: {
+      title: "Gratuit, et Pro quand vous voulez plus",
+      free: "Gratuit",
+      freeNote: "Sans compte, sans réseau",
+      freeItems: [
+        "Des captures d’écran à copier, enregistrer et épingler, jusqu’à 3 épinglées à la fois",
+        "Un stylo, un cadre et une flèche d’une seule couleur",
+        "La recherche dans des dictionnaires hors ligne",
+        "Les 20 dernières copies : texte, images et fichiers, avec la recherche"
+      ],
+      pro: "Pro",
+      proNote: "Un seul achat, à vous pour de bon",
+      proItems: [
+        "Tous les outils de dessin, couleurs, épaisseurs et le texte ; épinglage illimité",
+        "Lire le texte des images (F2, et dans les captures d’écran)",
+        "Des packs de traduction pour des phrases entières, hors ligne",
+        "Épingles, notes et un historique plus long dans le presse-papiers",
+        "Fenêtres translucides et jeux de couleurs"
+      ],
+      unlock: "Débloquez Pro dans l’application, via le Microsoft Store."
+    },
+    ant: {
+      text: "Vous apprenez une langue ? **Errant Ant** intègre tous ces outils, plus une liseuse qui se souvient des mots que vous connaissez.",
+      link: "Découvrir Errant Ant"
+    },
+    footer: {
+      tagline: "Quatre touches pour tout ce qui est à l’écran.",
+      errantAnt: "Errant Ant"
+    },
+    privacy: {
+      eyebrow: "Errant Tools",
+      title: "Politique de confidentialité",
+      effective: "En vigueur au 7 décembre 2026",
+      promiseTitle: "Nous ne collectons aucune donnée personnelle.",
+      promiseText: "Errant Tools ne demande aucun compte et ne contient ni statistiques, ni publicité, ni pistage, ni rapports de plantage, ni IA. Vos captures d’écran, le texte qu’il lit, vos recherches et votre historique du presse-papiers restent sur votre appareil.",
+      sections: [
+        {
+          title: "Données stockées sur votre appareil",
+          paragraphs: [
+            "Votre historique du presse-papiers (le texte, les images et les fichiers que vous copiez), ses notes, votre historique de recherche et vos réglages sont stockés dans le dossier de données propre à Errant Tools sur votre appareil, séparément des données d’Errant Ant. Les captures d’écran que vous enregistrez vont dans votre dossier Images (sur macOS, là où le système enregistre ses propres captures d’écran), et les captures d’écran épinglées restent seulement à l’écran jusqu’à ce que vous les fermiez. Rien de tout cela ne nous est envoyé."
+          ]
+        },
+        {
+          title: "Lecture de l’écran et du presse-papiers",
+          paragraphs: [
+            "Errant Tools ne regarde l’écran que lorsque vous appuyez sur sa touche de capture d’écran ou de lecture du texte, et ne lit le texte sélectionné que lorsque vous appuyez sur sa touche de recherche. Le texte des images est reconnu sur votre appareil par les modèles fournis avec l’application. Tant que le gestionnaire de presse-papiers est activé, il garde ce que vous copiez ; vous pouvez effacer l’historique à tout moment ou le faire effacer selon un calendrier. Sous macOS, le système vous demande les autorisations Accessibilité et Enregistrement de l’écran nécessaires."
+          ]
+        },
+        {
+          title: "Internet",
+          paragraphs: [
+            "Errant Tools ne se connecte à Internet que pour télécharger les dictionnaires et les packs de traduction que vous choisissez, depuis **GitHub**, qui reçoit ce que transmet toute requête Internet, comme votre adresse IP, et le traite selon sa propre politique de confidentialité. Les recherches et les traductions s’effectuent ensuite sur votre appareil."
+          ]
+        },
+        {
+          title: "Achats",
+          paragraphs: [
+            "Le Microsoft Store gère les téléchargements et l’achat de Pro selon sa propre politique de confidentialité. Errant Tools demande seulement au Store si Pro est débloqué, et ne reçoit aucune information de paiement ni de compte."
+          ]
+        },
+        {
+          title: "Supprimer vos données",
+          paragraphs: [
+            "Vous pouvez effacer l’historique du presse-papiers dans l’application à tout moment. Pour tout supprimer, y compris les dictionnaires et les packs de traduction téléchargés, désinstallez Errant Tools et supprimez son dossier de données."
+          ]
+        },
+        {
+          title: "Modifications de cette politique",
+          paragraphs: ["Nous pouvons mettre à jour cette politique. Les modifications sont publiées sur cette page avec une nouvelle date d’entrée en vigueur."]
+        }
+      ] as { title: string; paragraphs: string[]; items?: string[]; after?: string }[]
+    }
+  },
   meanings: {
     en: {
       universally: "universellement ; par tout le monde",

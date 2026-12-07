@@ -1,7 +1,7 @@
 ---
 import { stores } from "../data/site";
 import { t } from "../i18n";
-import { localeOf, pageUrl, type SitePage } from "../i18n/locales";
+import { isToolsPage, localeOf, pageUrl, type SitePage } from "../i18n/locales";
 import LanguageList from "./LanguageList.astro";
 
 interface Props {
@@ -12,19 +12,34 @@ interface Props {
 const { page, overArt } = Astro.props;
 const locale = localeOf(Astro.currentLocale);
 const text = t(locale.path);
-const home = pageUrl(locale.path, "home");
+const tools = isToolsPage(page);
+const home = pageUrl(locale.path, tools ? "tools" : "home");
+const antHome = pageUrl(locale.path, "home");
+const toolsHome = pageUrl(locale.path, "tools");
 ---
 <header class:list={["site-header", { "over-art": overArt }]} data-site-header>
-  <a class="brand" href={home} aria-label={text.nav.home}>
-    <img src="/art/readers-edition-256.webp" alt="" width="36" height="36" />
-    <span>Errant Ant</span>
+  <a class="brand" href={home} aria-label={tools ? text.tools.nav.home : text.nav.home}>
+    <img src={tools ? "/art/errant-tools-256.webp" : "/art/readers-edition-256.webp"} alt="" width="36" height="36" />
+    <span>{tools ? "Errant Tools" : "Errant Ant"}</span>
   </a>
-  <nav aria-label="Site">
-    <a href={`${home}#try`}>{text.nav.tryPage}</a>
-    <a href={`${home}#features`}>{text.nav.features}</a>
-    <a href={`${home}#languages`}>{text.nav.languages}</a>
-    <a href={pageUrl(locale.path, "privacy")}>{text.nav.privacy}</a>
+  <nav class="product-switch" aria-label={text.tools.nav.products}>
+    <a href={antHome} aria-current={tools ? undefined : "page"}>Errant Ant</a>
+    <a href={toolsHome} aria-current={tools ? "page" : undefined}>Errant Tools</a>
   </nav>
+  {tools ? (
+    <nav aria-label="Site">
+      <a href={`${home}#keys`}>{text.tools.nav.keys}</a>
+      <a href={`${home}#plans`}>{text.tools.nav.plans}</a>
+      <a href={pageUrl(locale.path, "toolsPrivacy")}>{text.nav.privacy}</a>
+    </nav>
+  ) : (
+    <nav aria-label="Site">
+      <a href={`${home}#try`}>{text.nav.tryPage}</a>
+      <a href={`${home}#features`}>{text.nav.features}</a>
+      <a href={`${home}#languages`}>{text.nav.languages}</a>
+      <a href={pageUrl(locale.path, "privacy")}>{text.nav.privacy}</a>
+    </nav>
+  )}
   <details class="language-menu">
     <summary aria-label={text.nav.language}>
       <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18Zm0 0c2.5 2.4 3.8 5.4 3.8 9s-1.3 6.6-3.8 9m0-18C9.5 5.4 8.2 8.4 8.2 12s1.3 6.6 3.8 9M3.5 9h17M3.5 15h17" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" /></svg>
@@ -32,7 +47,8 @@ const home = pageUrl(locale.path, "home");
     </summary>
     <LanguageList page={page} />
   </details>
-  <a class="button button-small" href={stores.steam}>{text.nav.getOnSteam}</a>
+  {!tools && <a class="button button-small" href={stores.steam}>{text.nav.getOnSteam}</a>}
+  {tools && stores.toolsMicrosoft && <a class="button button-small" href={stores.toolsMicrosoft}>{text.footer.microsoft}</a>}
 </header>
 
 <script>

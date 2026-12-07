@@ -164,6 +164,137 @@ const cs: Dictionary = {
     contactTitle: "Kontaktujte nás",
     contactText: "Dotazy k těmto zásadám:"
   },
+  tools: {
+    meta: {
+      title: "Errant Tools: snímky obrazovky, text z obrázků, vyhledávání slov a historie schránky",
+      description: "Čtyři klávesy pro cokoli na vaší obrazovce: pořizujte a připínejte snímky obrazovky, čtěte text v obrázcích, vyhledávejte slova a uchovejte vše, co zkopírujete.",
+      privacyTitle: "Zásady ochrany osobních údajů · Errant Tools",
+      privacyDescription: "Zásady ochrany osobních údajů aplikace Errant Tools."
+    },
+    nav: {
+      home: "Úvodní stránka Errant Tools",
+      keys: "Klávesy",
+      plans: "Zdarma a Pro",
+      products: "Produkty"
+    },
+    hero: {
+      eyebrow: "Od tvůrců Errant Ant",
+      tagline: "Čtyři klávesy pro cokoli na vaší obrazovce.",
+      lede: "Pořizujte a připínejte snímky obrazovky, čtěte text v obrázcích, vyhledávejte slova a uchovejte vše, co zkopírujete. Ve vašem počítači, offline.",
+      storeSoon: "Brzy v Microsoft Store",
+      inErrantAnt: "Součástí Errant Ant ve službě Steam",
+      platforms: "Windows v Microsoft Store · v macOS a Linuxu jsou nástroje součástí Errant Ant"
+    },
+    keys: {
+      title: "Na každou věc jedna klávesa",
+      text: "Stiskněte ji v jakékoli aplikaci. Toto jsou výchozí klávesy; můžete je kdykoli změnit.",
+      play: "Ukázat {0}",
+      list: [
+        { key: "F1", name: "Snímek obrazovky", text: "Vyberte okno nebo oblast, označte je perem, rámečkem nebo šipkou a pak je zkopírujte, uložte nebo připněte nad všechna okna." },
+        { key: "F2", name: "Číst text", text: "Vyberte jakoukoli část obrazovky s textem, obrázek, video, uzamčený dokument, a slova se zkopírují, připravená k vložení." },
+        { key: "F3", name: "Vyhledat", text: "Označte slovo v jakékoli aplikaci a vedle něj se objeví jeho význam ze slovníků ve vašem počítači." },
+        { key: "F4", name: "Schránka", text: "Vše, co zkopírujete, text, obrázky i soubory, je uchováno a prohledatelné a jednou klávesou znovu vložené." }
+      ]
+    },
+    preview: {
+      before: "Le ",
+      word: "papillon",
+      after: " se pose sur la fleur.",
+      meaning: "motýl",
+      meaningLabel: "Význam",
+      auto: "Automaticky",
+      language: "Čeština",
+      copied: "Text zkopírován",
+      manager: "Správce schránky",
+      search: "Hledat v kopiích",
+      secondsAgo: "před {0} s",
+      minutesAgo: "před {0} min",
+      text: "Text",
+      images: "Obrázky",
+      files: "Soubory"
+    },
+    shots: {
+      title: "V akci",
+      alt: [
+        "Výřez francouzské stránky označený rámečkem, šipkou, smajlíkem a poznámkou",
+        "Vybraný odstavec francouzské stránky, jeho text zkopírovaný",
+        "Význam, tvar a příklady vybraného francouzského slova „explique“",
+        "Správce schránky nad francouzskou stránkou se zkopírovaným textem, snímky obrazovky a souborem"
+      ]
+    },
+    plans: {
+      title: "Zdarma, a Pro, když chcete víc",
+      free: "Zdarma",
+      freeNote: "Bez účtu, bez sítě",
+      freeItems: [
+        "Snímky obrazovky ke zkopírování, uložení a připnutí, až 3 připnuté najednou",
+        "Pero, rámeček a šipka v jedné barvě",
+        "Vyhledávání v offline slovnících",
+        "Posledních 20 kopií: text, obrázky a soubory, s hledáním"
+      ],
+      pro: "Pro",
+      proNote: "Jeden nákup, navždy váš",
+      proItems: [
+        "Všechny kreslicí nástroje, barvy, tloušťky a text; neomezené připínání",
+        "Čtení textu v obrázcích (F2 i ve snímcích obrazovky)",
+        "Balíčky překladu pro celé věty, offline",
+        "Připínání ve schránce, poznámky a delší historie",
+        "Průsvitná okna a barevná schémata"
+      ],
+      unlock: "Odemkněte Pro v aplikaci přes Microsoft Store."
+    },
+    ant: {
+      text: "Učíte se jazyk? **Errant Ant** má všechny tyto nástroje vestavěné a navíc čtečku, která si pamatuje slova, která znáte.",
+      link: "Seznamte se s Errant Ant"
+    },
+    footer: {
+      tagline: "Čtyři klávesy pro cokoli na vaší obrazovce.",
+      errantAnt: "Errant Ant"
+    },
+    privacy: {
+      eyebrow: "Errant Tools",
+      title: "Zásady ochrany osobních údajů",
+      effective: "Účinné od 7. prosince 2026",
+      promiseTitle: "Neshromažďujeme žádné osobní údaje.",
+      promiseText: "Errant Tools nepotřebuje účet a neobsahuje žádnou analytiku, reklamu, sledování, hlášení pádů ani AI. Vaše snímky obrazovky, text, který přečte, vaše vyhledávání a historie schránky zůstávají ve vašem zařízení.",
+      sections: [
+        {
+          title: "Data uložená ve vašem zařízení",
+          paragraphs: [
+            "Historie schránky (text, obrázky a soubory, které zkopírujete), její poznámky, historie vyhledávání a nastavení se ukládají do vlastní datové složky Errant Tools ve vašem zařízení, odděleně od dat Errant Ant. Snímky obrazovky, které uložíte, se ukládají do složky Obrázky (v macOS tam, kam systém ukládá vlastní snímky obrazovky), a připnuté snímky obrazovky zůstávají jen na obrazovce, dokud je nezavřete. Nic z toho se nám neodesílá."
+          ]
+        },
+        {
+          title: "Čtení obrazovky a schránky",
+          paragraphs: [
+            "Errant Tools se na obrazovku dívá jen tehdy, když stisknete jeho klávesu pro snímek obrazovky nebo čtení textu, a vybraný text čte jen tehdy, když stisknete jeho klávesu pro vyhledávání. Text v obrázcích se rozpoznává ve vašem zařízení pomocí modelů, které jsou součástí aplikace. Když je správce schránky zapnutý, uchovává to, co zkopírujete; historii můžete kdykoli vymazat nebo nechat mazat podle plánu. V macOS vás systém požádá o oprávnění „Zpřístupnění“ a „Nahrávání obrazovky“, která k tomu jsou potřeba."
+          ]
+        },
+        {
+          title: "Internet",
+          paragraphs: [
+            "Errant Tools se připojuje k internetu jen ke stažení slovníků a balíčků překladu, které si vyberete, ze služby **GitHub**, která dostává to, co nese každý internetový požadavek, například vaši IP adresu, a zachází s tím podle svých vlastních zásad ochrany osobních údajů. Vyhledávání a překlady pak probíhají ve vašem zařízení."
+          ]
+        },
+        {
+          title: "Nákupy",
+          paragraphs: [
+            "Stahování a nákup Pro zajišťuje Microsoft Store podle svých vlastních zásad ochrany osobních údajů. Errant Tools se Store pouze ptá, zda je Pro odemčené, a nedostává žádné platební údaje ani údaje o účtu."
+          ]
+        },
+        {
+          title: "Smazání vašich dat",
+          paragraphs: [
+            "Historii schránky můžete v aplikaci kdykoli vymazat. Chcete-li odstranit vše, včetně stažených slovníků a balíčků překladu, odinstalujte Errant Tools a smažte jeho složku s daty."
+          ]
+        },
+        {
+          title: "Změny těchto zásad",
+          paragraphs: ["Tyto zásady můžeme aktualizovat. Změny zveřejníme na této stránce s novým datem účinnosti."]
+        }
+      ] as { title: string; paragraphs: string[]; items?: string[]; after?: string }[]
+    }
+  },
   meanings: {
     en: {
       universally: "všemi; v každém případě",

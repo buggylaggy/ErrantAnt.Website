@@ -168,6 +168,143 @@ const en = {
     contactTitle: "Contact us",
     contactText: "Questions about this policy:"
   },
+  /** Errant Tools' pages (`/tools/` and `/tools/privacy/`). Key names (F1–F4) and product names are not translated. */
+  tools: {
+    meta: {
+      title: "Errant Tools: screenshots, text from pictures, lookup and clipboard history",
+      description: "Four keys for whatever is on your screen: take and pin screenshots, read the text in pictures, look words up and keep everything you copy.",
+      privacyTitle: "Privacy policy · Errant Tools",
+      privacyDescription: "The privacy policy of the Errant Tools app."
+    },
+    nav: {
+      home: "Errant Tools home",
+      keys: "Keys",
+      plans: "Free and Pro",
+      products: "Products"
+    },
+    hero: {
+      eyebrow: "From the makers of Errant Ant",
+      tagline: "Four keys for whatever is on your screen.",
+      lede: "Take and pin screenshots, read the text in pictures, look words up and keep everything you copy. On your computer, offline.",
+      storeSoon: "Coming soon to the Microsoft Store",
+      inErrantAnt: "Inside Errant Ant on Steam",
+      platforms: "Windows on the Microsoft Store · on macOS and Linux, the tools come with Errant Ant"
+    },
+    keys: {
+      title: "One key for each",
+      text: "Press it in any app. These are the keys it starts with; change them whenever you like.",
+      play: "Show {0}",
+      list: [
+        { key: "F1", name: "Screenshot", text: "Pick a window or a region, mark it with a pen, a box or an arrow, then copy it, save it or pin it on top of everything." },
+        { key: "F2", name: "Read text", text: "Pick any part of the screen with text in it, a picture, a video, a locked document, and the words are copied, ready to paste." },
+        { key: "F3", name: "Look up", text: "Select a word in any app and its meaning appears beside it, from dictionaries on your computer." },
+        { key: "F4", name: "Clipboard", text: "Everything you copy, text, pictures and files, kept and searchable, one key away from being pasted again." }
+      ]
+    },
+    /**
+     * The words inside the moving previews, copied from the app's own locale file (keys in brackets), so a page shows the
+     * sentence the app's preview shows in that language: a sentence in another language, its word's meaning in this one.
+     */
+    preview: {
+      before: "Le ", // UI.Tools.PreviewBefore
+      word: "papillon", // UI.Tools.PreviewWord
+      after: " se pose sur la fleur.", // UI.Tools.PreviewAfter
+      meaning: "butterfly", // UI.Tools.PreviewWordMeaning
+      meaningLabel: "Meaning", // UI.WordPanel.ExplainMeaning
+      auto: "Auto", // UI.Translate.Auto
+      language: "English", // the page language's own name, as the panel's target list shows it
+      copied: "Text copied", // UI.Clipboard.CopiedTextKind
+      manager: "Clipboard manager", // UI.Clipboard.Manager
+      search: "Search copies", // UI.Clipboard.Search
+      secondsAgo: "{0} s ago", // UI.Clipboard.SecondsAgo
+      minutesAgo: "{0} min ago", // UI.Clipboard.MinutesAgo
+      text: "Text", // UI.Clipboard.KindText
+      images: "Images", // UI.Clipboard.KindImages
+      files: "Files" // UI.Clipboard.KindFiles
+    },
+    /** The "See it in use" row: each tool's real screenshot over a French reading page, in the keys' order (F1–F4). */
+    shots: {
+      title: "See it in use",
+      alt: [
+        "A region of a French page, marked with a box, an arrow, a smiley and a note",
+        "A paragraph of a French page picked, its text copied",
+        "The meaning, form and examples of the selected French word “explique”",
+        "The clipboard manager over a French page, with copied text, screenshots and a file"
+      ]
+    },
+    plans: {
+      title: "Free, and Pro when you want more",
+      free: "Free",
+      freeNote: "No account, no network",
+      freeItems: [
+        "Screenshots to copy, save and pin, up to 3 pins at once",
+        "A pen, a box and an arrow in one color",
+        "Lookup in offline dictionaries",
+        "The last 20 copies: text, pictures and files, with search"
+      ],
+      pro: "Pro",
+      proNote: "One purchase, yours to keep",
+      proItems: [
+        "Every drawing tool, color, width and text; unlimited pins",
+        "Read text in pictures (F2, and in screenshots)",
+        "Translation packs for whole sentences, offline",
+        "Clipboard pins, notes and a longer history",
+        "Translucent windows and color schemes"
+      ],
+      unlock: "Unlock Pro in the app, through the Microsoft Store."
+    },
+    ant: {
+      text: "Learning a language? **Errant Ant** has every tool built in, plus a reader that remembers the words you know.",
+      link: "Meet Errant Ant"
+    },
+    footer: {
+      tagline: "Four keys for whatever is on your screen.",
+      errantAnt: "Errant Ant"
+    },
+    privacy: {
+      eyebrow: "Errant Tools",
+      title: "Privacy policy",
+      effective: "Effective 7 December 2026",
+      promiseTitle: "We do not collect personal data.",
+      promiseText: "Errant Tools needs no account and contains no analytics, advertising, tracking, crash reporting or AI. Your screenshots, the text it reads, your lookups and your clipboard history stay on your device.",
+      sections: [
+        {
+          title: "Data stored on your device",
+          paragraphs: [
+            "Your clipboard history (the text, pictures and files you copy), its notes, your lookup history and your settings are stored in Errant Tools' own data folder on your device, apart from Errant Ant's data. Screenshots you save go to your Pictures folder (on macOS, where the system saves its own screenshots), and pinned screenshots stay only on your screen until you close them. None of this is sent to us."
+          ]
+        },
+        {
+          title: "Reading the screen and the clipboard",
+          paragraphs: [
+            "Errant Tools looks at the screen only when you press its screenshot or text-reading key, and reads the text you have selected only when you press its lookup key. Text in pictures is recognized on your device by the models that come with the app. While the clipboard manager is on, it keeps what you copy; you can clear the history at any time or have it cleared on a schedule. On macOS, the system asks you for the Accessibility and Screen Recording permissions these need."
+          ]
+        },
+        {
+          title: "Internet",
+          paragraphs: [
+            "Errant Tools connects to the internet only to download the dictionaries and translation packs you choose, from **GitHub**, which receives what any internet request carries, such as your IP address, and handles it under its own privacy policy. Lookups and translations then run on your device."
+          ]
+        },
+        {
+          title: "Purchases",
+          paragraphs: [
+            "The Microsoft Store handles downloads and the Pro purchase under its own privacy policy. Errant Tools only asks the Store whether Pro is unlocked, and receives no payment or account information."
+          ]
+        },
+        {
+          title: "Deleting your data",
+          paragraphs: [
+            "You can clear the clipboard history in the app at any time. To remove everything, including downloaded dictionaries and translation packs, uninstall Errant Tools and delete its data folder."
+          ]
+        },
+        {
+          title: "Changes to this policy",
+          paragraphs: ["We may update this policy. Changes are posted on this page with a new effective date."]
+        }
+      ] as { title: string; paragraphs: string[]; items?: string[]; after?: string }[]
+    }
+  },
   /**
    * The reading sample's meanings in this language, by the book page's language and the term (in lower case, as
    * `src/data/passages.ts` marks it).

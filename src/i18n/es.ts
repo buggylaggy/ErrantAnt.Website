@@ -164,6 +164,137 @@ const es: Dictionary = {
     contactTitle: "Contacto",
     contactText: "Preguntas sobre esta política:"
   },
+  tools: {
+    meta: {
+      title: "Errant Tools: capturas de pantalla, texto de imágenes, consulta e historial del portapapeles",
+      description: "Cuatro teclas para todo lo que hay en tu pantalla: haz y fija capturas de pantalla, lee el texto de las imágenes, consulta palabras y guarda todo lo que copias.",
+      privacyTitle: "Política de privacidad · Errant Tools",
+      privacyDescription: "La política de privacidad de la aplicación Errant Tools."
+    },
+    nav: {
+      home: "Inicio de Errant Tools",
+      keys: "Teclas",
+      plans: "Gratis y Pro",
+      products: "Productos"
+    },
+    hero: {
+      eyebrow: "De los creadores de Errant Ant",
+      tagline: "Cuatro teclas para todo lo que hay en tu pantalla.",
+      lede: "Haz y fija capturas de pantalla, lee el texto de las imágenes, consulta palabras y guarda todo lo que copias. En tu ordenador, sin conexión.",
+      storeSoon: "Próximamente en Microsoft Store",
+      inErrantAnt: "Incluido en Errant Ant en Steam",
+      platforms: "Windows en Microsoft Store · en macOS y Linux, las herramientas vienen con Errant Ant"
+    },
+    keys: {
+      title: "Una tecla para cada cosa",
+      text: "Púlsala en cualquier aplicación. Estas son las teclas con las que empieza; cámbialas cuando quieras.",
+      play: "Mostrar {0}",
+      list: [
+        { key: "F1", name: "Captura de pantalla", text: "Elige una ventana o una zona, márcala con un lápiz, un recuadro o una flecha, y luego cópiala, guárdala o fíjala por encima de todo." },
+        { key: "F2", name: "Leer texto", text: "Elige cualquier parte de la pantalla que tenga texto, una imagen, un vídeo, un documento protegido, y las palabras se copian, listas para pegar." },
+        { key: "F3", name: "Consulta", text: "Selecciona una palabra en cualquier aplicación y su significado aparece al lado, sacado de diccionarios en tu ordenador." },
+        { key: "F4", name: "Portapapeles", text: "Todo lo que copias, texto, imágenes y archivos, guardado y con búsqueda, a una tecla de volver a pegarse." }
+      ]
+    },
+    preview: {
+      before: "Le ",
+      word: "papillon",
+      after: " se pose sur la fleur.",
+      meaning: "mariposa",
+      meaningLabel: "Significado",
+      auto: "Automático",
+      language: "Español",
+      copied: "Texto copiado",
+      manager: "Gestor del portapapeles",
+      search: "Buscar copias",
+      secondsAgo: "hace {0} s",
+      minutesAgo: "hace {0} min",
+      text: "Texto",
+      images: "Imágenes",
+      files: "Archivos"
+    },
+    shots: {
+      title: "En acción",
+      alt: [
+        "Una zona de una página en francés marcada con un recuadro, una flecha, una carita y una nota",
+        "Un párrafo de una página en francés seleccionado y su texto copiado",
+        "El significado, la forma y ejemplos de la palabra francesa seleccionada «explique»",
+        "El gestor del portapapeles sobre una página en francés, con texto copiado, capturas y un archivo"
+      ]
+    },
+    plans: {
+      title: "Gratis, y Pro cuando quieras más",
+      free: "Gratis",
+      freeNote: "Sin cuenta, sin red",
+      freeItems: [
+        "Capturas de pantalla para copiar, guardar y fijar, hasta 3 fijadas a la vez",
+        "Un lápiz, un recuadro y una flecha en un color",
+        "Consulta en diccionarios sin conexión",
+        "Las últimas 20 copias: texto, imágenes y archivos, con búsqueda"
+      ],
+      pro: "Pro",
+      proNote: "Un solo pago, para siempre",
+      proItems: [
+        "Todas las herramientas de dibujo, colores, grosores y texto; fijadas sin límite",
+        "Leer texto en imágenes (F2, y en capturas de pantalla)",
+        "Paquetes de traducción para frases completas, sin conexión",
+        "Copias fijadas, notas y un historial más largo en el portapapeles",
+        "Ventanas translúcidas y esquemas de colores"
+      ],
+      unlock: "Desbloquea Pro en la aplicación, a través de Microsoft Store."
+    },
+    ant: {
+      text: "¿Aprendes un idioma? **Errant Ant** trae todas las herramientas integradas, además de un lector que recuerda las palabras que ya conoces.",
+      link: "Descubre Errant Ant"
+    },
+    footer: {
+      tagline: "Cuatro teclas para todo lo que hay en tu pantalla.",
+      errantAnt: "Errant Ant"
+    },
+    privacy: {
+      eyebrow: "Errant Tools",
+      title: "Política de privacidad",
+      effective: "En vigor desde el 7 de diciembre de 2026",
+      promiseTitle: "No recopilamos datos personales.",
+      promiseText: "Errant Tools no necesita cuenta y no contiene analíticas, publicidad, rastreo, informes de errores ni IA. Tus capturas de pantalla, el texto que lee, tus consultas y tu historial del portapapeles se quedan en tu dispositivo.",
+      sections: [
+        {
+          title: "Datos guardados en tu dispositivo",
+          paragraphs: [
+            "Tu historial del portapapeles (el texto, las imágenes y los archivos que copias), sus notas, tu historial de consultas y tus ajustes se guardan en la carpeta de datos propia de Errant Tools en tu dispositivo, separados de los datos de Errant Ant. Las capturas de pantalla que guardas van a tu carpeta Imágenes (en macOS, donde el sistema guarda sus propias capturas de pantalla), y las capturas de pantalla fijadas permanecen solo en tu pantalla hasta que las cierras. Nada de esto se nos envía."
+          ]
+        },
+        {
+          title: "Lectura de la pantalla y del portapapeles",
+          paragraphs: [
+            "Errant Tools mira la pantalla solo cuando pulsas su tecla de captura de pantalla o de lectura de texto, y lee el texto que has seleccionado solo cuando pulsas su tecla de consulta. El texto de las imágenes se reconoce en tu dispositivo con los modelos que vienen con la aplicación. Mientras el gestor del portapapeles está activado, guarda lo que copias; puedes borrar el historial en cualquier momento o hacer que se borre de forma programada. En macOS, el sistema te pide los permisos de Accesibilidad y Grabación de pantalla que esto necesita."
+          ]
+        },
+        {
+          title: "Internet",
+          paragraphs: [
+            "Errant Tools se conecta a internet solo para descargar los diccionarios y paquetes de traducción que eliges, desde **GitHub**, que recibe lo que lleva cualquier solicitud por internet, como tu dirección IP, y lo trata según su propia política de privacidad. Después, las consultas y las traducciones se realizan en tu dispositivo."
+          ]
+        },
+        {
+          title: "Compras",
+          paragraphs: [
+            "Microsoft Store gestiona las descargas y la compra de Pro según su propia política de privacidad. Errant Tools solo pregunta a la Store si Pro está desbloqueado, y no recibe ninguna información de pago ni de cuenta."
+          ]
+        },
+        {
+          title: "Eliminar tus datos",
+          paragraphs: [
+            "Puedes borrar el historial del portapapeles en la aplicación en cualquier momento. Para eliminarlo todo, incluidos los diccionarios y los paquetes de traducción descargados, desinstala Errant Tools y elimina su carpeta de datos."
+          ]
+        },
+        {
+          title: "Cambios en esta política",
+          paragraphs: ["Podemos actualizar esta política. Los cambios se publican en esta página con una nueva fecha de entrada en vigor."]
+        }
+      ] as { title: string; paragraphs: string[]; items?: string[]; after?: string }[]
+    }
+  },
   meanings: {
     en: {
       universally: "universalmente; por todos, en todos los casos",

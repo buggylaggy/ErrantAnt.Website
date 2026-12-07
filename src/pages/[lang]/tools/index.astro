@@ -1,0 +1,7 @@
+---
+import ToolsHome from "../../../components/tools/ToolsHome.astro";
+import { defaultLocale, locales } from "../../../i18n/locales";
+
+export const getStaticPaths = () => locales.filter((locale) => locale.path !== defaultLocale).map((locale) => ({ params: { lang: locale.path } }));
+---
+<ToolsHome />

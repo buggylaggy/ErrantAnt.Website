@@ -149,6 +149,34 @@ p {
   opacity: 1;
 }
 
+/* Product switch: Errant Ant's pages and Errant Tools', the current one filled. */
+.site-header .product-switch {
+  gap: 0;
+  margin-left: 0;
+  padding: 3px;
+  border: 1px solid rgb(221 182 124 / 0.85);
+  border-radius: 999px;
+  background: rgb(252 244 230 / 0.6);
+  font-size: 14px;
+}
+
+.site-header .product-switch a {
+  padding: 4px 12px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.site-header .product-switch a[aria-current] {
+  background: var(--cloth);
+  color: var(--cream);
+  opacity: 1;
+}
+
+.site-header.over-art:not(.scrolled) .product-switch {
+  border-color: rgb(244 231 208 / 0.4);
+  background: rgb(29 37 54 / 0.25);
+}
+
 /* Language menu: the current language's name, opening the list of all of them. */
 .language-menu {
   position: relative;
@@ -1127,6 +1155,10 @@ p {
     display: none;
   }
 
+  .site-header .product-switch {
+    display: flex;
+  }
+
   .site-header .language-menu {
     margin-left: auto;
   }
@@ -1212,5 +1244,17 @@ p {
   .js [data-reveal] {
     opacity: 1;
     transform: none;
+  }
+}
+
+/* On a phone the switch names both products, so the brand keeps only its icon. */
+@media (max-width: 520px) {
+  .site-header {
+    gap: 14px;
+  }
+
+  .brand span,
+  .language-menu summary span {
+    display: none;
   }
 }

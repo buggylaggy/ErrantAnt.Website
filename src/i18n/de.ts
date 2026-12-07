@@ -164,6 +164,137 @@ const de: Dictionary = {
     contactTitle: "Kontakt",
     contactText: "Fragen zu dieser Erklärung:"
   },
+  tools: {
+    meta: {
+      title: "Errant Tools: Bildschirmfotos, Text aus Bildern, Nachschlagen und Zwischenablage-Verlauf",
+      description: "Vier Tasten für alles auf deinem Bildschirm: Bildschirmfotos aufnehmen und anheften, Text in Bildern lesen, Wörter nachschlagen und alles behalten, was du kopierst.",
+      privacyTitle: "Datenschutzerklärung · Errant Tools",
+      privacyDescription: "Die Datenschutzerklärung der App Errant Tools."
+    },
+    nav: {
+      home: "Errant Tools Startseite",
+      keys: "Tasten",
+      plans: "Kostenlos und Pro",
+      products: "Produkte"
+    },
+    hero: {
+      eyebrow: "Von den Machern von Errant Ant",
+      tagline: "Vier Tasten für alles auf deinem Bildschirm.",
+      lede: "Bildschirmfotos aufnehmen und anheften, Text in Bildern lesen, Wörter nachschlagen und alles behalten, was du kopierst. Auf deinem Computer, offline.",
+      storeSoon: "Bald im Microsoft Store",
+      inErrantAnt: "In Errant Ant auf Steam enthalten",
+      platforms: "Windows im Microsoft Store · unter macOS und Linux sind die Tools in Errant Ant enthalten"
+    },
+    keys: {
+      title: "Eine Taste für jedes",
+      text: "Drück sie in jeder App. Das sind die Tasten, mit denen es startet; ändere sie, wann immer du willst.",
+      play: "{0} zeigen",
+      list: [
+        { key: "F1", name: "Bildschirmfoto", text: "Wähle ein Fenster oder einen Bereich, markiere ihn mit Stift, Rahmen oder Pfeil und kopiere, speichere oder hefte ihn über allem anderen an." },
+        { key: "F2", name: "Text lesen", text: "Wähle einen beliebigen Bildschirmbereich mit Text, ein Bild, ein Video, ein geschütztes Dokument, und die Wörter werden kopiert, bereit zum Einfügen." },
+        { key: "F3", name: "Nachschlagen", text: "Markiere ein Wort in einer beliebigen App, und seine Bedeutung erscheint daneben, aus Wörterbüchern auf deinem Computer." },
+        { key: "F4", name: "Zwischenablage", text: "Alles, was du kopierst, Text, Bilder und Dateien, bleibt erhalten und durchsuchbar, nur eine Taste davon entfernt, wieder eingefügt zu werden." }
+      ]
+    },
+    preview: {
+      before: "Le ",
+      word: "papillon",
+      after: " se pose sur la fleur.",
+      meaning: "Schmetterling",
+      meaningLabel: "Bedeutung",
+      auto: "Automatisch",
+      language: "Deutsch",
+      copied: "Text kopiert",
+      manager: "Zwischenablage-Manager",
+      search: "Kopien durchsuchen",
+      secondsAgo: "vor {0} s",
+      minutesAgo: "vor {0} Min.",
+      text: "Text",
+      images: "Bilder",
+      files: "Dateien"
+    },
+    shots: {
+      title: "So sieht es im Einsatz aus",
+      alt: [
+        "Ein Ausschnitt einer französischen Seite, markiert mit Rahmen, Pfeil, Smiley und Notiz",
+        "Ein Absatz einer französischen Seite ausgewählt, sein Text kopiert",
+        "Bedeutung, Form und Beispiele des ausgewählten französischen Worts „explique“",
+        "Der Zwischenablage-Manager über einer französischen Seite, mit kopiertem Text, Screenshots und einer Datei"
+      ]
+    },
+    plans: {
+      title: "Kostenlos, und Pro, wenn du mehr willst",
+      free: "Kostenlos",
+      freeNote: "Kein Konto, kein Netzwerk",
+      freeItems: [
+        "Bildschirmfotos zum Kopieren, Speichern und Anheften, bis zu 3 angeheftete gleichzeitig",
+        "Ein Stift, ein Rahmen und ein Pfeil in einer Farbe",
+        "Nachschlagen in Offline-Wörterbüchern",
+        "Die letzten 20 Kopien: Text, Bilder und Dateien, mit Suche"
+      ],
+      pro: "Pro",
+      proNote: "Einmal kaufen, für immer behalten",
+      proItems: [
+        "Alle Zeichenwerkzeuge, Farben, Stärken und Text; unbegrenzt anheften",
+        "Text in Bildern lesen (F2 und in Bildschirmfotos)",
+        "Übersetzungspakete für ganze Sätze, offline",
+        "Angeheftete Kopien, Notizen und ein längerer Verlauf in der Zwischenablage",
+        "Durchscheinende Fenster und Farbschemata"
+      ],
+      unlock: "Schalte Pro in der App frei, über den Microsoft Store."
+    },
+    ant: {
+      text: "Du lernst eine Sprache? In **Errant Ant** sind alle Tools eingebaut, dazu ein Reader, der sich die Wörter merkt, die du kennst.",
+      link: "Errant Ant kennenlernen"
+    },
+    footer: {
+      tagline: "Vier Tasten für alles auf deinem Bildschirm.",
+      errantAnt: "Errant Ant"
+    },
+    privacy: {
+      eyebrow: "Errant Tools",
+      title: "Datenschutzerklärung",
+      effective: "Gültig ab 7. Dezember 2026",
+      promiseTitle: "Wir erheben keine personenbezogenen Daten.",
+      promiseText: "Errant Tools braucht kein Konto und enthält keine Analyse, keine Werbung, kein Tracking, keine Absturzberichte und keine KI. Deine Bildschirmfotos, der Text, den es liest, deine Nachschlagevorgänge und dein Zwischenablage-Verlauf bleiben auf deinem Gerät.",
+      sections: [
+        {
+          title: "Auf deinem Gerät gespeicherte Daten",
+          paragraphs: [
+            "Dein Zwischenablage-Verlauf (der Text, die Bilder und die Dateien, die du kopierst), seine Notizen, dein Nachschlageverlauf und deine Einstellungen werden im eigenen Datenordner von Errant Tools auf deinem Gerät gespeichert, getrennt von den Daten von Errant Ant. Bildschirmfotos, die du speicherst, landen in deinem Bilder-Ordner (unter macOS dort, wo das System seine eigenen Bildschirmfotos speichert), und angeheftete Bildschirmfotos bleiben nur auf deinem Bildschirm, bis du sie schließt. Nichts davon wird an uns gesendet."
+          ]
+        },
+        {
+          title: "Bildschirm und Zwischenablage lesen",
+          paragraphs: [
+            "Errant Tools sieht sich den Bildschirm nur an, wenn du die Taste für Bildschirmfotos oder zum Textlesen drückst, und liest den markierten Text nur, wenn du die Taste zum Nachschlagen drückst. Text in Bildern wird auf deinem Gerät von den Modellen erkannt, die mit der App geliefert werden. Solange der Zwischenablage-Manager eingeschaltet ist, behält er, was du kopierst; du kannst den Verlauf jederzeit leeren oder nach einem Zeitplan leeren lassen. Unter macOS fragt dich das System nach den Berechtigungen für Bedienungshilfen und Bildschirmaufnahme, die dafür nötig sind."
+          ]
+        },
+        {
+          title: "Internet",
+          paragraphs: [
+            "Errant Tools verbindet sich nur mit dem Internet, um die Wörterbücher und Übersetzungspakete herunterzuladen, die du auswählst, und zwar von **GitHub**, das erhält, was jede Internetanfrage mit sich bringt, etwa deine IP-Adresse, und es nach seiner eigenen Datenschutzerklärung behandelt. Nachschlagen und Übersetzungen laufen danach auf deinem Gerät."
+          ]
+        },
+        {
+          title: "Käufe",
+          paragraphs: [
+            "Der Microsoft Store wickelt Downloads und den Kauf von Pro nach seiner eigenen Datenschutzerklärung ab. Errant Tools fragt den Store nur, ob Pro freigeschaltet ist, und erhält keine Zahlungs- oder Kontoinformationen."
+          ]
+        },
+        {
+          title: "Deine Daten löschen",
+          paragraphs: [
+            "Du kannst den Zwischenablage-Verlauf jederzeit in der App leeren. Um alles zu entfernen, einschließlich heruntergeladener Wörterbücher und Übersetzungspakete, deinstalliere Errant Tools und lösche seinen Datenordner."
+          ]
+        },
+        {
+          title: "Änderungen dieser Erklärung",
+          paragraphs: ["Wir können diese Erklärung aktualisieren. Änderungen werden auf dieser Seite mit einem neuen Gültigkeitsdatum veröffentlicht."]
+        }
+      ] as { title: string; paragraphs: string[]; items?: string[]; after?: string }[]
+    }
+  },
   meanings: {
     en: {
       universally: "allgemein; von allen, in jedem Fall",

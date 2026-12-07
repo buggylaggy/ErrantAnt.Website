@@ -1,10 +1,19 @@
 ---
 import { contact } from "../data/site";
 import { strong, t } from "../i18n";
+import type { Dictionary } from "../i18n/en";
 import { defaultLocale } from "../i18n/locales";
 
-/** The privacy policy of the Errant Ant app, which the app's Settings → About → Privacy policy opens. */
-const text = t(Astro.currentLocale).privacy;
+type Policy = Pick<Dictionary["privacy"], "eyebrow" | "title" | "effective" | "promiseTitle" | "promiseText" | "sections">;
+
+interface Props {
+  /** The policy shown: Errant Ant's (the app's Settings → About → Privacy policy opens it) unless another is given. */
+  policy?: Policy;
+}
+
+/** A privacy policy page's text; the translation note and the contact are the same for every policy. */
+const shared = t(Astro.currentLocale).privacy;
+const text = Astro.props.policy ?? shared;
 const translated = (Astro.currentLocale ?? defaultLocale) !== defaultLocale;
 ---
 <article class="policy">
@@ -12,7 +21,7 @@ const translated = (Astro.currentLocale ?? defaultLocale) !== defaultLocale;
     <p class="eyebrow">{text.eyebrow}</p>
     <h1>{text.title}</h1>
     <p class="policy-date">{text.effective}</p>
-    {translated && <p class="policy-translation">{text.englishPrevails}</p>}
+    {translated && <p class="policy-translation">{shared.englishPrevails}</p>}
   </header>
 
   <div class="policy-promise">
@@ -34,7 +43,7 @@ const translated = (Astro.currentLocale ?? defaultLocale) !== defaultLocale;
   ))}
 
   <section>
-    <h2>{text.contactTitle}</h2>
-    <p>{text.contactText} <a href={`mailto:${contact}`}>{contact}</a></p>
+    <h2>{shared.contactTitle}</h2>
+    <p>{shared.contactText} <a href={`mailto:${contact}`}>{contact}</a></p>
   </section>
 </article>

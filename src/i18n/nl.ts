@@ -164,6 +164,137 @@ const nl: Dictionary = {
     contactTitle: "Contact opnemen",
     contactText: "Vragen over dit beleid:"
   },
+  tools: {
+    meta: {
+      title: "Errant Tools: schermafbeeldingen, tekst uit afbeeldingen, opzoeken en klembordgeschiedenis",
+      description: "Vier toetsen voor alles op je scherm: maak schermafbeeldingen en zet ze vast, lees de tekst in afbeeldingen, zoek woorden op en bewaar alles wat je kopieert.",
+      privacyTitle: "Privacybeleid · Errant Tools",
+      privacyDescription: "Het privacybeleid van de app Errant Tools."
+    },
+    nav: {
+      home: "Startpagina van Errant Tools",
+      keys: "Toetsen",
+      plans: "Gratis en Pro",
+      products: "Producten"
+    },
+    hero: {
+      eyebrow: "Van de makers van Errant Ant",
+      tagline: "Vier toetsen voor alles op je scherm.",
+      lede: "Maak schermafbeeldingen en zet ze vast, lees de tekst in afbeeldingen, zoek woorden op en bewaar alles wat je kopieert. Op je eigen computer, offline.",
+      storeSoon: "Binnenkort in de Microsoft Store",
+      inErrantAnt: "In Errant Ant op Steam",
+      platforms: "Windows in de Microsoft Store · op macOS en Linux zitten de tools in Errant Ant"
+    },
+    keys: {
+      title: "Eén toets voor elk",
+      text: "Druk erop in elke app. Dit zijn de toetsen waarmee het begint; verander ze wanneer je wilt.",
+      play: "{0} tonen",
+      list: [
+        { key: "F1", name: "Schermafbeelding", text: "Kies een venster of een gebied, markeer het met een pen, een kader of een pijl, en kopieer het, sla het op of zet het vast boven alles." },
+        { key: "F2", name: "Tekst lezen", text: "Kies een willekeurig deel van het scherm met tekst erin, een afbeelding, een video, een beveiligd document, en de woorden worden gekopieerd, klaar om te plakken." },
+        { key: "F3", name: "Opzoeken", text: "Selecteer een woord in een willekeurige app en de betekenis verschijnt ernaast, uit woordenboeken op je computer." },
+        { key: "F4", name: "Klembord", text: "Alles wat je kopieert, tekst, afbeeldingen en bestanden, bewaard en doorzoekbaar, één toets verwijderd van opnieuw plakken." }
+      ]
+    },
+    preview: {
+      before: "Le ",
+      word: "papillon",
+      after: " se pose sur la fleur.",
+      meaning: "vlinder",
+      meaningLabel: "Betekenis",
+      auto: "Automatisch",
+      language: "Nederlands",
+      copied: "Tekst gekopieerd",
+      manager: "Klembordbeheer",
+      search: "Kopieën zoeken",
+      secondsAgo: "{0} s geleden",
+      minutesAgo: "{0} min geleden",
+      text: "Tekst",
+      images: "Afbeeldingen",
+      files: "Bestanden"
+    },
+    shots: {
+      title: "In gebruik",
+      alt: [
+        "Een uitsnede van een Franse pagina, gemarkeerd met een kader, een pijl, een smiley en een notitie",
+        "Een alinea van een Franse pagina geselecteerd, de tekst gekopieerd",
+        "Betekenis, vorm en voorbeelden van het geselecteerde Franse woord ‘explique’",
+        "Klembordbeheer boven een Franse pagina, met gekopieerde tekst, schermafbeeldingen en een bestand"
+      ]
+    },
+    plans: {
+      title: "Gratis, en Pro als je meer wilt",
+      free: "Gratis",
+      freeNote: "Geen account, geen netwerk",
+      freeItems: [
+        "Schermafbeeldingen om te kopiëren, op te slaan en vast te zetten, tot 3 tegelijk vastgezet",
+        "Een pen, een kader en een pijl in één kleur",
+        "Opzoeken in offline woordenboeken",
+        "De laatste 20 kopieën: tekst, afbeeldingen en bestanden, met zoeken"
+      ],
+      pro: "Pro",
+      proNote: "Eén aankoop, voor altijd van jou",
+      proItems: [
+        "Alle tekengereedschappen, kleuren, diktes en tekst; onbeperkt vastzetten",
+        "Tekst in afbeeldingen lezen (F2, en in schermafbeeldingen)",
+        "Vertaalpakketten voor hele zinnen, offline",
+        "Vastgezette kopieën, notities en een langere geschiedenis in het klembord",
+        "Doorschijnende vensters en kleurenschema’s"
+      ],
+      unlock: "Ontgrendel Pro in de app, via de Microsoft Store."
+    },
+    ant: {
+      text: "Leer je een taal? In **Errant Ant** zit elke tool ingebouwd, plus een lezer die onthoudt welke woorden je kent.",
+      link: "Maak kennis met Errant Ant"
+    },
+    footer: {
+      tagline: "Vier toetsen voor alles op je scherm.",
+      errantAnt: "Errant Ant"
+    },
+    privacy: {
+      eyebrow: "Errant Tools",
+      title: "Privacybeleid",
+      effective: "Van kracht vanaf 7 december 2026",
+      promiseTitle: "We verzamelen geen persoonsgegevens.",
+      promiseText: "Errant Tools heeft geen account nodig en bevat geen analyse, advertenties, tracking, crashrapportage of AI. Je schermafbeeldingen, de tekst die het leest, wat je opzoekt en je klembordgeschiedenis blijven op je apparaat.",
+      sections: [
+        {
+          title: "Gegevens op je apparaat",
+          paragraphs: [
+            "Je klembordgeschiedenis (de tekst, afbeeldingen en bestanden die je kopieert), de notities daarbij, je opzoekgeschiedenis en je instellingen worden opgeslagen in de eigen gegevensmap van Errant Tools op je apparaat, gescheiden van de gegevens van Errant Ant. Schermafbeeldingen die je opslaat, komen in je map Afbeeldingen terecht (op macOS waar het systeem zijn eigen schermafbeeldingen bewaart), en vastgezette schermafbeeldingen blijven alleen op je scherm tot je ze sluit. Niets hiervan wordt naar ons verstuurd."
+          ]
+        },
+        {
+          title: "Het scherm en het klembord lezen",
+          paragraphs: [
+            "Errant Tools kijkt alleen naar het scherm wanneer je op de toets voor schermafbeeldingen of tekst lezen drukt, en leest de tekst die je hebt geselecteerd alleen wanneer je op de opzoektoets drukt. Tekst in afbeeldingen wordt op je apparaat herkend door de modellen die bij de app horen. Zolang klembordbeheer aan staat, bewaart het wat je kopieert; je kunt de geschiedenis op elk moment wissen of volgens een schema laten wissen. Op macOS vraagt het systeem je om de toestemmingen voor Toegankelijkheid en Schermopname die daarvoor nodig zijn."
+          ]
+        },
+        {
+          title: "Internet",
+          paragraphs: [
+            "Errant Tools maakt alleen verbinding met internet om de woordenboeken en vertaalpakketten te downloaden die je kiest, van **GitHub**, dat ontvangt wat elk internetverzoek meestuurt, zoals je IP-adres, en dat volgens zijn eigen privacybeleid behandelt. Opzoeken en vertalen gebeurt daarna op je apparaat."
+          ]
+        },
+        {
+          title: "Aankopen",
+          paragraphs: [
+            "De Microsoft Store verwerkt downloads en de aankoop van Pro volgens zijn eigen privacybeleid. Errant Tools vraagt de Store alleen of Pro ontgrendeld is, en ontvangt geen betalings- of accountgegevens."
+          ]
+        },
+        {
+          title: "Je gegevens verwijderen",
+          paragraphs: [
+            "Je kunt de klembordgeschiedenis op elk moment in de app wissen. Wil je alles verwijderen, inclusief gedownloade woordenboeken en vertaalpakketten, de-installeer dan Errant Tools en verwijder de gegevensmap ervan."
+          ]
+        },
+        {
+          title: "Wijzigingen in dit beleid",
+          paragraphs: ["We kunnen dit beleid bijwerken. Wijzigingen worden op deze pagina gepubliceerd met een nieuwe ingangsdatum."]
+        }
+      ] as { title: string; paragraphs: string[]; items?: string[]; after?: string }[]
+    }
+  },
   meanings: {
     en: {
       universally: "algemeen; door iedereen, in alle gevallen",

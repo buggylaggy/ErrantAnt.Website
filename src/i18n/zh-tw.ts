@@ -164,6 +164,137 @@ const zhTw: Dictionary = {
     contactTitle: "聯絡我們",
     contactText: "關於本政策的問題："
   },
+  tools: {
+    meta: {
+      title: "Errant Tools：截圖、辨識圖片中的文字、查詞和剪貼板記錄",
+      description: "四個鍵，應付螢幕上的一切：截圖並釘選在螢幕上，讀取圖片中的文字，查詞，並保留你拷貝的所有內容。",
+      privacyTitle: "隱私權政策 · Errant Tools",
+      privacyDescription: "Errant Tools 應用程式的隱私權政策。"
+    },
+    nav: {
+      home: "Errant Tools 首頁",
+      keys: "按鍵",
+      plans: "免費版與 Pro",
+      products: "產品"
+    },
+    hero: {
+      eyebrow: "來自 Errant Ant 的開發者",
+      tagline: "四個鍵，應付螢幕上的一切。",
+      lede: "截圖並釘選在螢幕上，讀取圖片中的文字，查詞，並保留你拷貝的所有內容。在你的電腦上，離線執行。",
+      storeSoon: "即將在 Microsoft Store 推出",
+      inErrantAnt: "內建於 Steam 上的 Errant Ant",
+      platforms: "Windows 版在 Microsoft Store 提供 · 在 macOS 和 Linux 上，這些工具隨 Errant Ant 提供"
+    },
+    keys: {
+      title: "一項功能一個鍵",
+      text: "在任何應用程式中按下即可。以下是初始按鍵，你可以隨時變更。",
+      play: "示範 {0}",
+      list: [
+        { key: "F1", name: "截圖", text: "選取一個視窗或區域，用畫筆、方框或箭頭標註，然後拷貝、儲存，或釘選在所有視窗之上。" },
+        { key: "F2", name: "讀取文字", text: "選取螢幕上任何含有文字的部分，圖片、影片、鎖定的文件都可以，文字就會被拷貝，隨時可以貼上。" },
+        { key: "F3", name: "查詞", text: "在任何應用程式中選取一個詞，它的釋義就會出現在旁邊，來自你電腦上的辭典。" },
+        { key: "F4", name: "剪貼板", text: "你拷貝的一切，文字、圖片和檔案，都會保留並可搜尋，按一個鍵就能再次貼上。" }
+      ]
+    },
+    preview: {
+      before: "Le ",
+      word: "papillon",
+      after: " se pose sur la fleur.",
+      meaning: "蝴蝶",
+      meaningLabel: "含義",
+      auto: "自動",
+      language: "繁體中文",
+      copied: "已拷貝文字",
+      manager: "剪貼板管理器",
+      search: "搜尋拷貝",
+      secondsAgo: "{0} 秒前",
+      minutesAgo: "{0} 分鐘前",
+      text: "文字",
+      images: "圖片",
+      files: "檔案"
+    },
+    shots: {
+      title: "實際使用",
+      alt: [
+        "選取法語頁面的一塊區域，並用方框、箭頭、笑臉和便籤做了標註",
+        "選取法語頁面的一段，文字已複製",
+        "所選法語單字「explique」的釋義、詞形和例句",
+        "法語頁面上方的剪貼板管理器，裡面有複製的文字、截圖和一個檔案"
+      ]
+    },
+    plans: {
+      title: "免費使用，想要更多時選擇 Pro",
+      free: "免費版",
+      freeNote: "無需帳號，無需連網",
+      freeItems: [
+        "截圖後拷貝、儲存和釘選，最多同時釘選 3 張",
+        "單色的畫筆、方框和箭頭",
+        "在離線辭典中查詞",
+        "最近 20 筆拷貝：文字、圖片和檔案，支援搜尋"
+      ],
+      pro: "Pro",
+      proNote: "一次購買，永久擁有",
+      proItems: [
+        "全部繪圖工具、顏色、粗細和文字；不限釘選數量",
+        "讀取圖片中的文字（F2，以及在截圖中）",
+        "離線翻譯整句的翻譯套件",
+        "剪貼板釘選、備註和更長的記錄",
+        "半透明視窗和配色"
+      ],
+      unlock: "在應用程式中透過 Microsoft Store 解鎖 Pro。"
+    },
+    ant: {
+      text: "正在學語言嗎？**Errant Ant** 內建了所有這些工具，還有一個能記住你認識哪些詞的閱讀器。",
+      link: "認識 Errant Ant"
+    },
+    footer: {
+      tagline: "四個鍵，應付螢幕上的一切。",
+      errantAnt: "Errant Ant"
+    },
+    privacy: {
+      eyebrow: "Errant Tools",
+      title: "隱私權政策",
+      effective: "2026年12月7日生效",
+      promiseTitle: "我們不蒐集個人資料。",
+      promiseText: "Errant Tools 不需要帳號，不含任何分析、廣告、追蹤、當機回報或 AI。你的截圖、它讀取的文字、你的查詞和剪貼板記錄都留在你的裝置上。",
+      sections: [
+        {
+          title: "儲存在你裝置上的資料",
+          paragraphs: [
+            "你的剪貼板記錄（你拷貝的文字、圖片和檔案）及其備註、查詞記錄和設定，都儲存在你裝置上 Errant Tools 自己的資料資料夾中，與 Errant Ant 的資料分開。你儲存的截圖會放進「圖片」資料夾（在 macOS 上，是系統儲存它自己截圖的位置），釘選的截圖只留在你的螢幕上，直到你關閉它們。這些都不會傳送給我們。"
+          ]
+        },
+        {
+          title: "讀取螢幕和剪貼板",
+          paragraphs: [
+            "Errant Tools 只會在你按下截圖鍵或讀取文字鍵時查看螢幕，只會在你按下查詞鍵時讀取你選取的文字。圖片中的文字由應用程式內附的模型在你的裝置上辨識。剪貼板管理器開啟期間，它會保留你拷貝的內容；你可以隨時清除記錄，或讓它依排程自動清除。在 macOS 上，系統會向你要求這些功能所需的「輔助使用」和「螢幕錄製」權限。"
+          ]
+        },
+        {
+          title: "網際網路",
+          paragraphs: [
+            "Errant Tools 只會在下載你選擇的辭典和翻譯套件時連上網際網路，下載來源是 **GitHub**。GitHub 會收到任何網際網路請求都會帶有的資訊，例如你的 IP 位址，並依其自身的隱私權政策處理。之後，查詞和翻譯都在你的裝置上執行。"
+          ]
+        },
+        {
+          title: "購買",
+          paragraphs: [
+            "Microsoft Store 依其自身的隱私權政策處理下載和 Pro 購買。Errant Tools 只會詢問 Store 是否已解鎖 Pro，不會收到任何付款或帳號資訊。"
+          ]
+        },
+        {
+          title: "刪除你的資料",
+          paragraphs: [
+            "你可以隨時在應用程式中清除剪貼板記錄。若要移除所有內容，包括已下載的辭典和翻譯套件，請解除安裝 Errant Tools 並刪除其資料資料夾。"
+          ]
+        },
+        {
+          title: "本政策的變更",
+          paragraphs: ["我們可能會更新本政策。變更內容會公布在本頁面，並附上新的生效日期。"]
+        }
+      ] as { title: string; paragraphs: string[]; items?: string[]; after?: string }[]
+    }
+  },
   meanings: {
     en: {
       universally: "普遍地；人人都",

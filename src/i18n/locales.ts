@@ -40,12 +40,15 @@ export const locales: SiteLocale[] = [
 
 export const defaultLocale = "en";
 
-export type SitePage = "home" | "privacy";
+/** The site's pages: Errant Ant's home and privacy policy, and Errant Tools' (under `tools/`). */
+export type SitePage = "home" | "privacy" | "tools" | "toolsPrivacy";
+
+const pagePaths: Record<SitePage, string> = { home: "", privacy: "privacy/", tools: "tools/", toolsPrivacy: "tools/privacy/" };
 
 /** The address of `page` in the language at `path`. */
-export const pageUrl = (path: string, page: SitePage) => {
-  const root = path === defaultLocale ? "/" : `/${path}/`;
-  return page === "home" ? root : `${root}privacy/`;
-};
+export const pageUrl = (path: string, page: SitePage) => `${path === defaultLocale ? "/" : `/${path}/`}${pagePaths[page]}`;
+
+/** Whether `page` is one of Errant Tools' pages. */
+export const isToolsPage = (page: SitePage) => page === "tools" || page === "toolsPrivacy";
 
 export const localeOf = (path: string | undefined) => locales.find((locale) => locale.path === path) ?? locales[0];

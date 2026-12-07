@@ -164,6 +164,137 @@ const zhCn: Dictionary = {
     contactTitle: "联系我们",
     contactText: "关于本政策的问题："
   },
+  tools: {
+    meta: {
+      title: "Errant Tools：截屏、识别图片中的文字、查词和剪贴板历史",
+      description: "四个键，应对屏幕上的一切：截屏并固定在屏幕上，读取图片中的文字，查词，并保留你复制的所有内容。",
+      privacyTitle: "隐私政策 · Errant Tools",
+      privacyDescription: "Errant Tools 应用的隐私政策。"
+    },
+    nav: {
+      home: "Errant Tools 首页",
+      keys: "按键",
+      plans: "免费版与 Pro",
+      products: "产品"
+    },
+    hero: {
+      eyebrow: "来自 Errant Ant 的开发者",
+      tagline: "四个键，应对屏幕上的一切。",
+      lede: "截屏并固定在屏幕上，读取图片中的文字，查词，并保留你复制的所有内容。在你的电脑上，离线运行。",
+      storeSoon: "即将登陆 Microsoft Store",
+      inErrantAnt: "内置于 Steam 上的 Errant Ant",
+      platforms: "Windows 版在 Microsoft Store 提供 · 在 macOS 和 Linux 上，这些工具随 Errant Ant 提供"
+    },
+    keys: {
+      title: "一项功能一个键",
+      text: "在任何应用中按下即可。以下是初始按键，你可以随时更改。",
+      play: "演示 {0}",
+      list: [
+        { key: "F1", name: "截屏", text: "选取一个窗口或区域，用画笔、方框或箭头标注，然后复制、保存，或固定在所有窗口之上。" },
+        { key: "F2", name: "读取文字", text: "选取屏幕上任何含有文字的部分，图片、视频、锁定的文档都可以，文字就会被复制，随时可以粘贴。" },
+        { key: "F3", name: "查词", text: "在任何应用中选中一个词，它的释义就会出现在旁边，来自你电脑上的词典。" },
+        { key: "F4", name: "剪贴板", text: "你复制的一切，文本、图片和文件，都会保留并可搜索，按一个键就能再次粘贴。" }
+      ]
+    },
+    preview: {
+      before: "Le ",
+      word: "papillon",
+      after: " se pose sur la fleur.",
+      meaning: "蝴蝶",
+      meaningLabel: "含义",
+      auto: "自动",
+      language: "简体中文",
+      copied: "已复制文本",
+      manager: "剪贴板管理器",
+      search: "搜索拷贝",
+      secondsAgo: "{0} 秒前",
+      minutesAgo: "{0} 分钟前",
+      text: "文本",
+      images: "图片",
+      files: "文件"
+    },
+    shots: {
+      title: "实际使用",
+      alt: [
+        "选取法语页面的一块区域，并用方框、箭头、笑脸和便签做了标注",
+        "选取法语页面的一段，文字已复制",
+        "所选法语单词“explique”的释义、词形和例句",
+        "法语页面上方的剪贴板管理器，里面有复制的文字、截图和一个文件"
+      ]
+    },
+    plans: {
+      title: "免费使用，想要更多时选择 Pro",
+      free: "免费版",
+      freeNote: "无需账号，无需联网",
+      freeItems: [
+        "截屏后复制、保存和固定，最多同时固定 3 张",
+        "单色的画笔、方框和箭头",
+        "在离线词典中查词",
+        "最近 20 条拷贝：文本、图片和文件，支持搜索"
+      ],
+      pro: "Pro",
+      proNote: "一次购买，永久拥有",
+      proItems: [
+        "全部绘图工具、颜色、粗细和文字；不限固定数量",
+        "读取图片中的文字（F2，以及在截屏中）",
+        "离线翻译整句的翻译包",
+        "剪贴板固定、备注和更长的历史",
+        "半透明窗口和配色方案"
+      ],
+      unlock: "在应用中通过 Microsoft Store 解锁 Pro。"
+    },
+    ant: {
+      text: "在学语言？**Errant Ant** 内置了所有这些工具，还有一个能记住你认识哪些词的阅读器。",
+      link: "了解 Errant Ant"
+    },
+    footer: {
+      tagline: "四个键，应对屏幕上的一切。",
+      errantAnt: "Errant Ant"
+    },
+    privacy: {
+      eyebrow: "Errant Tools",
+      title: "隐私政策",
+      effective: "2026年12月7日起生效",
+      promiseTitle: "我们不收集个人数据。",
+      promiseText: "Errant Tools 无需账号，不含任何分析、广告、跟踪、崩溃报告或 AI。你的截屏、它读取的文字、你的查词和剪贴板历史都留在你的设备上。",
+      sections: [
+        {
+          title: "存储在你设备上的数据",
+          paragraphs: [
+            "你的剪贴板历史（你复制的文本、图片和文件）及其备注、查词历史和设置，都存储在你设备上 Errant Tools 自己的数据文件夹中，与 Errant Ant 的数据分开。你保存的截屏会放进“图片”文件夹（在 macOS 上，是系统保存它自己截屏的位置），固定的截屏只留在你的屏幕上，直到你关闭它们。这些都不会发送给我们。"
+          ]
+        },
+        {
+          title: "读取屏幕和剪贴板",
+          paragraphs: [
+            "Errant Tools 仅在你按下截屏键或读取文字键时查看屏幕，仅在你按下查词键时读取你选中的文字。图片中的文字由应用自带的模型在你的设备上识别。剪贴板管理器开启期间，它会保留你复制的内容；你可以随时清除历史，或让它按计划自动清除。在 macOS 上，系统会向你请求这些功能所需的“辅助功能”和“录屏”权限。"
+          ]
+        },
+        {
+          title: "互联网",
+          paragraphs: [
+            "Errant Tools 仅在下载你选择的词典和翻译包时连接互联网，下载来源是 **GitHub**。GitHub 会收到任何互联网请求都会携带的信息，例如你的 IP 地址，并按其自身的隐私政策处理。此后，查词和翻译都在你的设备上运行。"
+          ]
+        },
+        {
+          title: "购买",
+          paragraphs: [
+            "Microsoft Store 按其自身的隐私政策处理下载和 Pro 购买。Errant Tools 只会询问 Store 是否已解锁 Pro，不会收到任何付款或账号信息。"
+          ]
+        },
+        {
+          title: "删除你的数据",
+          paragraphs: [
+            "你可以随时在应用中清除剪贴板历史。如需删除全部内容，包括已下载的词典和翻译包，请卸载 Errant Tools 并删除其数据文件夹。"
+          ]
+        },
+        {
+          title: "本政策的变更",
+          paragraphs: ["我们可能会更新本政策。变更将发布在本页面，并注明新的生效日期。"]
+        }
+      ] as { title: string; paragraphs: string[]; items?: string[]; after?: string }[]
+    }
+  },
   meanings: {
     en: {
       universally: "普遍地；人人都",

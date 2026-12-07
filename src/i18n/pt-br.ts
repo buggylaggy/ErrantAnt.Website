@@ -164,6 +164,137 @@ const ptBr: Dictionary = {
     contactTitle: "Fale conosco",
     contactText: "Dúvidas sobre esta política:"
   },
+  tools: {
+    meta: {
+      title: "Errant Tools: capturas de tela, texto de imagens, consulta e histórico da área de transferência",
+      description: "Quatro teclas para tudo o que está na sua tela: tire e fixe capturas de tela, leia o texto de imagens, consulte palavras e guarde tudo o que você copia.",
+      privacyTitle: "Política de privacidade · Errant Tools",
+      privacyDescription: "A política de privacidade do app Errant Tools."
+    },
+    nav: {
+      home: "Início do Errant Tools",
+      keys: "Teclas",
+      plans: "Grátis e Pro",
+      products: "Produtos"
+    },
+    hero: {
+      eyebrow: "Dos criadores do Errant Ant",
+      tagline: "Quatro teclas para tudo o que está na sua tela.",
+      lede: "Tire e fixe capturas de tela, leia o texto de imagens, consulte palavras e guarde tudo o que você copia. No seu computador, offline.",
+      storeSoon: "Em breve na Microsoft Store",
+      inErrantAnt: "Incluído no Errant Ant na Steam",
+      platforms: "Windows na Microsoft Store · no macOS e no Linux, as ferramentas vêm com o Errant Ant"
+    },
+    keys: {
+      title: "Uma tecla para cada coisa",
+      text: "Pressione-a em qualquer app. Estas são as teclas iniciais; mude-as quando quiser.",
+      play: "Mostrar {0}",
+      list: [
+        { key: "F1", name: "Captura de tela", text: "Escolha uma janela ou uma região, marque-a com uma caneta, um retângulo ou uma seta e depois copie, salve ou fixe por cima de tudo." },
+        { key: "F2", name: "Ler texto", text: "Escolha qualquer parte da tela com texto, uma imagem, um vídeo, um documento protegido, e as palavras são copiadas, prontas para colar." },
+        { key: "F3", name: "Consulta", text: "Selecione uma palavra em qualquer app e o significado dela aparece ao lado, vindo dos dicionários no seu computador." },
+        { key: "F4", name: "Área de transferência", text: "Tudo o que você copia, textos, imagens e arquivos, guardado e pesquisável, a uma tecla de ser colado de novo." }
+      ]
+    },
+    preview: {
+      before: "Le ",
+      word: "papillon",
+      after: " se pose sur la fleur.",
+      meaning: "borboleta",
+      meaningLabel: "Significado",
+      auto: "Automático",
+      language: "Português (Brasil)",
+      copied: "Texto copiado",
+      manager: "Gerenciador da área de transferência",
+      search: "Buscar cópias",
+      secondsAgo: "há {0} s",
+      minutesAgo: "há {0} min",
+      text: "Texto",
+      images: "Imagens",
+      files: "Arquivos"
+    },
+    shots: {
+      title: "Em ação",
+      alt: [
+        "Uma área de uma página em francês marcada com uma caixa, uma seta, um smile e uma nota",
+        "Um parágrafo de uma página em francês selecionado, com o texto copiado",
+        "O significado, a forma e exemplos da palavra francesa selecionada “explique”",
+        "O gerenciador da área de transferência sobre uma página em francês, com texto copiado, capturas de tela e um arquivo"
+      ]
+    },
+    plans: {
+      title: "Grátis, e Pro quando você quiser mais",
+      free: "Grátis",
+      freeNote: "Sem conta, sem rede",
+      freeItems: [
+        "Capturas de tela para copiar, salvar e fixar, até 3 fixadas de cada vez",
+        "Uma caneta, um retângulo e uma seta em uma cor",
+        "Consulta em dicionários offline",
+        "As últimas 20 cópias: textos, imagens e arquivos, com busca"
+      ],
+      pro: "Pro",
+      proNote: "Uma compra, sua para sempre",
+      proItems: [
+        "Todas as ferramentas de desenho, cores, espessuras e texto; fixações ilimitadas",
+        "Ler texto em imagens (F2, e em capturas de tela)",
+        "Pacotes de tradução para frases inteiras, offline",
+        "Cópias fixadas, notas e um histórico maior na área de transferência",
+        "Janelas translúcidas e esquemas de cores"
+      ],
+      unlock: "Desbloqueie o Pro no app, pela Microsoft Store."
+    },
+    ant: {
+      text: "Aprendendo um idioma? O **Errant Ant** tem todas as ferramentas integradas, além de um leitor que lembra as palavras que você conhece.",
+      link: "Conheça o Errant Ant"
+    },
+    footer: {
+      tagline: "Quatro teclas para tudo o que está na sua tela.",
+      errantAnt: "Errant Ant"
+    },
+    privacy: {
+      eyebrow: "Errant Tools",
+      title: "Política de privacidade",
+      effective: "Em vigor a partir de 7 de dezembro de 2026",
+      promiseTitle: "Não coletamos dados pessoais.",
+      promiseText: "O Errant Tools não precisa de conta e não contém análises, publicidade, rastreamento, relatórios de falhas nem IA. Suas capturas de tela, o texto que ele lê, suas consultas e seu histórico da área de transferência ficam no seu dispositivo.",
+      sections: [
+        {
+          title: "Dados armazenados no seu dispositivo",
+          paragraphs: [
+            "Seu histórico da área de transferência (os textos, as imagens e os arquivos que você copia), as notas dele, seu histórico de consultas e suas configurações são armazenados na pasta de dados do próprio Errant Tools no seu dispositivo, separados dos dados do Errant Ant. As capturas de tela que você salva vão para a sua pasta Imagens (no macOS, onde o sistema salva as próprias capturas de tela), e as capturas de tela fixadas ficam só na sua tela até você fechá-las. Nada disso é enviado para nós."
+          ]
+        },
+        {
+          title: "Leitura da tela e da área de transferência",
+          paragraphs: [
+            "O Errant Tools olha a tela somente quando você pressiona a tecla de captura de tela ou de leitura de texto, e lê o texto que você selecionou somente quando você pressiona a tecla de consulta. O texto em imagens é reconhecido no seu dispositivo pelos modelos que vêm com o app. Enquanto o gerenciador da área de transferência estiver ativado, ele guarda o que você copia; você pode limpar o histórico a qualquer momento ou programar a limpeza. No macOS, o sistema pede a você as permissões de Acessibilidade e Gravação de Tela de que esses recursos precisam."
+          ]
+        },
+        {
+          title: "Internet",
+          paragraphs: [
+            "O Errant Tools se conecta à internet somente para baixar os dicionários e os pacotes de tradução que você escolher, do **GitHub**, que recebe o que qualquer solicitação pela internet carrega, como seu endereço IP, e trata isso conforme sua própria política de privacidade. Depois, as consultas e as traduções acontecem no seu dispositivo."
+          ]
+        },
+        {
+          title: "Compras",
+          paragraphs: [
+            "A Microsoft Store cuida dos downloads e da compra do Pro conforme sua própria política de privacidade. O Errant Tools apenas pergunta à Store se o Pro está desbloqueado e não recebe nenhuma informação de pagamento ou de conta."
+          ]
+        },
+        {
+          title: "Como excluir seus dados",
+          paragraphs: [
+            "Você pode limpar o histórico da área de transferência no app a qualquer momento. Para remover tudo, incluindo dicionários e pacotes de tradução baixados, desinstale o Errant Tools e exclua a pasta de dados dele."
+          ]
+        },
+        {
+          title: "Alterações nesta política",
+          paragraphs: ["Podemos atualizar esta política. As alterações são publicadas nesta página com uma nova data de vigência."]
+        }
+      ] as { title: string; paragraphs: string[]; items?: string[]; after?: string }[]
+    }
+  },
   meanings: {
     en: {
       universally: "universalmente; por todos, em todos os casos",

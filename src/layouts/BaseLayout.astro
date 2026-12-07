@@ -6,7 +6,7 @@ import "../styles/site.css";
 import SiteFooter from "../components/SiteFooter.astro";
 import SiteHeader from "../components/SiteHeader.astro";
 import { t } from "../i18n";
-import { defaultLocale, localeOf, locales, pageUrl, type SitePage } from "../i18n/locales";
+import { defaultLocale, isToolsPage, localeOf, locales, pageUrl, type SitePage } from "../i18n/locales";
 
 interface Props {
   page: SitePage;
@@ -20,9 +20,13 @@ const { page, title, description, overArt = false } = Astro.props;
 const locale = localeOf(Astro.currentLocale);
 const text = t(locale.path);
 const absolute = (path: string) => new URL(path, Astro.site).href;
-// The first visit to the English home page goes to the browser's language, unless a language was picked before.
-const landing = page === "home" && locale.path === defaultLocale;
-const landingPaths = Object.fromEntries(locales.map((other) => [other.path, pageUrl(other.path, "home")]));
+// Errant Tools' pages carry its name and icon; the rest are Errant Ant's.
+const tools = isToolsPage(page);
+const product = tools ? "Errant Tools" : "Errant Ant";
+// The first visit to an English home page (Errant Ant's or Errant Tools') goes to the browser's language, unless a
+// language was picked before.
+const landing = (page === "home" || page === "tools") && locale.path === defaultLocale;
+const landingPaths = Object.fromEntries(locales.map((other) => [other.path, pageUrl(other.path, page)]));
 ---
 <!doctype html>
 <html lang={locale.tag}>
@@ -53,23 +57,35 @@ const landingPaths = Object.fromEntries(locales.map((other) => [other.path, page
     )}
     <meta name="description" content={description} />
     <meta name="theme-color" content="#26304a" />
-    <link rel="icon" href="/favicon.ico?v=readers-edition" sizes="48x48" />
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=readers-edition" />
+    <link rel="icon" href={tools ? "/errant-tools.ico" : "/favicon.ico?v=readers-edition"} sizes="48x48" />
+    <link rel="apple-touch-icon" href={tools ? "/art/errant-tools-touch-180.png" : "/apple-touch-icon.png?v=readers-edition"} />
     <title>{title}</title>
     <link rel="canonical" href={absolute(pageUrl(locale.path, page))} />
     {locales.map((other) => <link rel="alternate" hreflang={other.tag} href={absolute(pageUrl(other.path, page))} />)}
     <link rel="alternate" hreflang="x-default" href={absolute(pageUrl(defaultLocale, page))} />
     <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="Errant Ant" />
+    <meta property="og:site_name" content={product} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={absolute(pageUrl(locale.path, page))} />
     <meta property="og:locale" content={locale.app.replace("-", "_")} />
-    <meta property="og:image" content={absolute("/social-quiet-library.jpg")} />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content={text.meta.socialAlt} />
-    <meta name="twitter:card" content="summary_large_image" />
+    {tools ? (
+      <>
+        <meta property="og:image" content={absolute("/art/errant-tools-512.png")} />
+        <meta property="og:image:width" content="512" />
+        <meta property="og:image:height" content="512" />
+        <meta property="og:image:alt" content={product} />
+        <meta name="twitter:card" content="summary" />
+      </>
+    ) : (
+      <>
+        <meta property="og:image" content={absolute("/social-quiet-library.jpg")} />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta property="og:image:alt" content={text.meta.socialAlt} />
+        <meta name="twitter:card" content="summary_large_image" />
+      </>
+    )}
     <script is:inline>document.documentElement.classList.add("js");</script>
   </head>
   <body>

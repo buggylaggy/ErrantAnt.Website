@@ -164,6 +164,137 @@ const tr: Dictionary = {
     contactTitle: "Bize ulaşın",
     contactText: "Bu politika hakkındaki sorularınız için:"
   },
+  tools: {
+    meta: {
+      title: "Errant Tools: ekran resimleri, görsellerden metin, sözlükte arama ve pano geçmişi",
+      description: "Ekranınızdaki her şey için dört tuş: ekran resmi alıp iliştirin, görsellerdeki metni okuyun, kelimelere bakın ve kopyaladığınız her şeyi saklayın.",
+      privacyTitle: "Gizlilik politikası · Errant Tools",
+      privacyDescription: "Errant Tools uygulamasının gizlilik politikası."
+    },
+    nav: {
+      home: "Errant Tools ana sayfası",
+      keys: "Tuşlar",
+      plans: "Ücretsiz ve Pro",
+      products: "Ürünler"
+    },
+    hero: {
+      eyebrow: "Errant Ant’ın yapımcılarından",
+      tagline: "Ekranınızdaki her şey için dört tuş.",
+      lede: "Ekran resmi alıp iliştirin, görsellerdeki metni okuyun, kelimelere bakın ve kopyaladığınız her şeyi saklayın. Bilgisayarınızda, çevrimdışı.",
+      storeSoon: "Yakında Microsoft Store’da",
+      inErrantAnt: "Steam’de Errant Ant’ın içinde",
+      platforms: "Microsoft Store’da Windows · macOS ve Linux’ta araçlar Errant Ant ile birlikte gelir"
+    },
+    keys: {
+      title: "Her biri için bir tuş",
+      text: "Herhangi bir uygulamada basın. Başlangıç tuşları bunlardır; istediğiniz zaman değiştirin.",
+      play: "{0} tuşunu göster",
+      list: [
+        { key: "F1", name: "Ekran resmi", text: "Bir pencere ya da bölge seçin, kalem, kutu veya okla işaretleyin, ardından kopyalayın, kaydedin ya da her şeyin üstüne iliştirin." },
+        { key: "F2", name: "Metni oku", text: "Ekranın metin içeren herhangi bir bölümünü seçin, bir görsel, bir video, kilitli bir belge; kelimeler kopyalanır, yapıştırılmaya hazırdır." },
+        { key: "F3", name: "Sözlükte bak", text: "Herhangi bir uygulamada bir kelime seçin; anlamı, bilgisayarınızdaki sözlüklerden hemen yanında belirir." },
+        { key: "F4", name: "Pano", text: "Kopyaladığınız her şey, metin, görsel ve dosya, saklanır ve aranabilir; yeniden yapıştırılmasına yalnızca bir tuş kalır." }
+      ]
+    },
+    preview: {
+      before: "Le ",
+      word: "papillon",
+      after: " se pose sur la fleur.",
+      meaning: "kelebek",
+      meaningLabel: "Anlam",
+      auto: "Otomatik",
+      language: "Türkçe",
+      copied: "Metin kopyalandı",
+      manager: "Pano yöneticisi",
+      search: "Kopyalarda ara",
+      secondsAgo: "{0} sn önce",
+      minutesAgo: "{0} dk önce",
+      text: "Metin",
+      images: "Görseller",
+      files: "Dosyalar"
+    },
+    shots: {
+      title: "Kullanımda",
+      alt: [
+        "Fransızca bir sayfanın bir bölümü; çerçeve, ok, gülen yüz ve notla işaretlenmiş",
+        "Fransızca bir sayfadan seçilen paragraf, metni kopyalanmış",
+        "Seçilen Fransızca “explique” sözcüğünün anlamı, biçimi ve örnekleri",
+        "Fransızca bir sayfanın üzerinde pano yöneticisi; kopyalanan metin, ekran görüntüleri ve bir dosya"
+      ]
+    },
+    plans: {
+      title: "Ücretsiz, daha fazlasını istediğinizde Pro",
+      free: "Ücretsiz",
+      freeNote: "Hesap yok, ağ yok",
+      freeItems: [
+        "Kopyalamak, kaydetmek ve iliştirmek için ekran resimleri, aynı anda en fazla 3 iliştirme",
+        "Tek renkte bir kalem, bir kutu ve bir ok",
+        "Çevrimdışı sözlüklerde arama",
+        "Son 20 kopya: metin, görsel ve dosya, aramayla"
+      ],
+      pro: "Pro",
+      proNote: "Tek seferlik satın alma, sonsuza dek sizin",
+      proItems: [
+        "Tüm çizim araçları, renkler, kalınlıklar ve metin; sınırsız iliştirme",
+        "Görsellerdeki metni okuma (F2 ve ekran resimlerinde)",
+        "Cümlelerin tamamı için çeviri paketleri, çevrimdışı",
+        "Panoda sabitleme, notlar ve daha uzun geçmiş",
+        "Yarı saydam pencereler ve renk şemaları"
+      ],
+      unlock: "Pro’nun kilidini uygulamada, Microsoft Store üzerinden açın."
+    },
+    ant: {
+      text: "Dil mi öğreniyorsunuz? **Errant Ant**’ta tüm araçlar yerleşik olarak bulunur, ayrıca bildiğiniz kelimeleri hatırlayan bir okuyucu da vardır.",
+      link: "Errant Ant ile tanışın"
+    },
+    footer: {
+      tagline: "Ekranınızdaki her şey için dört tuş.",
+      errantAnt: "Errant Ant"
+    },
+    privacy: {
+      eyebrow: "Errant Tools",
+      title: "Gizlilik politikası",
+      effective: "Yürürlük tarihi: 7 Aralık 2026",
+      promiseTitle: "Kişisel veri toplamıyoruz.",
+      promiseText: "Errant Tools hesap gerektirmez; analiz, reklam, izleme, çökme raporlama ya da yapay zekâ içermez. Ekran resimleriniz, okuduğu metinler, aramalarınız ve pano geçmişiniz cihazınızda kalır.",
+      sections: [
+        {
+          title: "Cihazınızda saklanan veriler",
+          paragraphs: [
+            "Pano geçmişiniz (kopyaladığınız metinler, görseller ve dosyalar), notları, arama geçmişiniz ve ayarlarınız, cihazınızda Errant Tools’un kendi veri klasöründe, Errant Ant’ın verilerinden ayrı olarak saklanır. Kaydettiğiniz ekran resimleri Resimler klasörünüze gider (macOS’ta, sistemin kendi ekran resimlerini kaydettiği yere), iliştirilen ekran resimleri ise siz kapatana kadar yalnızca ekranınızda kalır. Bunların hiçbiri bize gönderilmez."
+          ]
+        },
+        {
+          title: "Ekranı ve panoyu okuma",
+          paragraphs: [
+            "Errant Tools ekrana yalnızca ekran resmi ya da metin okuma tuşuna bastığınızda bakar ve seçtiğiniz metni yalnızca arama tuşuna bastığınızda okur. Görsellerdeki metin, uygulamayla birlikte gelen modeller tarafından cihazınızda tanınır. Pano yöneticisi açıkken kopyaladıklarınızı saklar; geçmişi istediğiniz zaman temizleyebilir ya da bir zamanlamayla temizlenmesini sağlayabilirsiniz. macOS’te sistem, bunların gerektirdiği Erişilebilirlik ve Ekran Kaydı izinlerini sizden ister."
+          ]
+        },
+        {
+          title: "İnternet",
+          paragraphs: [
+            "Errant Tools internete yalnızca seçtiğiniz sözlükleri ve çeviri paketlerini **GitHub**’dan indirmek için bağlanır; GitHub, IP adresiniz gibi her internet isteğinin taşıdığı bilgileri alır ve bunları kendi gizlilik politikasına göre işler. Aramalar ve çeviriler ardından cihazınızda çalışır."
+          ]
+        },
+        {
+          title: "Satın almalar",
+          paragraphs: [
+            "Microsoft Store, indirmeleri ve Pro satın alımını kendi gizlilik politikasına göre yürütür. Errant Tools, Store’a yalnızca Pro’nun kilidinin açık olup olmadığını sorar ve hiçbir ödeme veya hesap bilgisi almaz."
+          ]
+        },
+        {
+          title: "Verilerinizi silme",
+          paragraphs: [
+            "Pano geçmişini uygulamada istediğiniz zaman temizleyebilirsiniz. İndirilen sözlükler ve çeviri paketleri dahil her şeyi kaldırmak için Errant Tools’u kaldırın ve veri klasörünü silin."
+          ]
+        },
+        {
+          title: "Bu politikadaki değişiklikler",
+          paragraphs: ["Bu politikayı güncelleyebiliriz. Değişiklikler bu sayfada yeni bir yürürlük tarihiyle yayımlanır."]
+        }
+      ] as { title: string; paragraphs: string[]; items?: string[]; after?: string }[]
+    }
+  },
   meanings: {
     en: {
       universally: "herkesçe; her durumda",

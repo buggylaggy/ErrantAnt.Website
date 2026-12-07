@@ -1,0 +1,87 @@
+---
+import { format, t } from "../../i18n";
+
+/**
+ * The web version of the app's moving tool previews (ErrantAnt `src/ErrantAnt.App/Tools/ToolPreview.cs`): another app's
+ * window with a sentence, and over it the four scenes, F1 screenshot, F2 text reading, F3 lookup and F4 clipboard, in
+ * the app's words for this language. `src/scripts/toolPreview.ts` plays them; the page's key buttons choose the scene.
+ */
+const text = t(Astro.currentLocale).tools.preview;
+const icon = (name: string) => `--icon: url(/tools-icons/${name}.svg)`;
+---
+<div class="tool-preview" data-tool-preview>
+  <div class="tp-stage" data-part="stage">
+    <div class="tp-window" data-part="window">
+      <div class="tp-lights"><i></i><i></i><i></i></div>
+      <div class="tp-text">
+        <span class="tp-bar" style="width: 190px"></span>
+        <p class="tp-line" data-part="line">{text.before}<span class="tp-word"><span class="tp-highlight" data-part="highlight"></span><span data-part="word">{text.word}</span></span>{text.after}</p>
+        <span class="tp-bar" style="width: 270px"></span>
+        <div class="tp-paste-row">
+          <span class="tp-bar" style="width: 140px"></span>
+          <span class="tp-paste" data-part="pasteLine"><span>{text.word}</span><i class="tp-caret" data-part="pasteCaret"></i></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="tp-overlay">
+      <svg class="tp-dim" data-part="dim" viewBox="0 0 600 280" preserveAspectRatio="none" aria-hidden="true"><path fill-rule="evenodd" /></svg>
+      <div class="tp-snap-dim" data-part="snapDim"></div>
+      <div class="tp-snap" data-part="snap"></div>
+      <div class="tp-region" data-part="region"></div>
+      <div class="tp-handles" data-part="handles"><i></i><i></i><i></i><i></i></div>
+      <div class="tp-mark" data-part="mark"></div>
+      <div class="tp-tag" data-part="sizeTag"><span data-part="sizeText"></span></div>
+
+      <div class="tp-pin" data-part="pin">
+        <p class="tp-line">{text.before}<span>{text.word}</span>{text.after}</p>
+        <div class="tp-mark" data-part="pinMark"></div>
+      </div>
+      <div class="tp-raised tp-tools" data-part="pinTools">
+        <i class="tp-icon" style={icon("pencil_outline")}></i><i class="tp-icon" style={icon("copy_line")}></i><i class="tp-icon" style={icon("download_install_line")}></i>
+      </div>
+      <div class="tp-raised tp-tools" data-part="toolbar">
+        <i class="tp-icon" data-part="pinTool" style={icon("pin_line")}></i><i class="tp-icon" style={icon("copy_line")}></i><i class="tp-icon" style={icon("download_install_line")}></i><i class="tp-icon" style={icon("ocr")}></i>
+        <span class="tp-sep"></span>
+        <span class="tp-chosen-wrap"><span class="tp-chosen" data-part="rectangleChosen"></span><i class="tp-icon" data-part="rectangleTool" style={icon("rectangle")}></i></span>
+        <i class="tp-icon" style={icon("signature")}></i><i class="tp-icon" style={icon("add_note")}></i>
+      </div>
+
+      <div class="tp-copied" data-part="copiedFrame"></div>
+      <div class="tp-tag" data-part="copiedTag"><span>{text.copied}</span></div>
+
+      <div class="tp-raised tp-card tp-panel" data-part="lookupPanel">
+        <div class="tp-head">
+          <span class="tp-field tp-list">{text.auto}</span>
+          <i class="tp-icon tp-small" style={icon("swap_arrows")}></i>
+          <span class="tp-field tp-list">{text.language}</span>
+          <span class="tp-pins"><i class="tp-icon tp-small" data-part="panelPin" style={icon("pin_line")}></i><i class="tp-icon tp-small tp-solid" data-part="panelPinned" style={icon("pin_solid")}></i></span>
+          <i class="tp-icon tp-small" style={icon("close")}></i>
+        </div>
+        <div class="tp-field tp-box">{text.word}</div>
+        <p class="tp-section">{text.meaningLabel}</p>
+        <p class="tp-meaning" data-part="panelMeaning">{text.meaning}</p>
+      </div>
+
+      <div class="tp-raised tp-card tp-manager" data-part="manager">
+        <div class="tp-head tp-title-row">
+          <b>{text.manager}</b>
+          <i class="tp-icon tp-small" style={icon("pin_line")}></i><i class="tp-icon tp-small" style={icon("close")}></i>
+        </div>
+        <div class="tp-field tp-search"><span class="tp-hint" data-part="searchHint">{text.search}</span><span data-part="searchText"></span><i class="tp-caret" data-part="searchCaret"></i></div>
+        <div class="tp-rows" data-part="rows">
+          <div class="tp-entry" data-part="sentenceRow"><span>{text.before}{text.word}{text.after}</span><small>{format(text.secondsAgo, 5)}</small></div>
+          <div class="tp-entry" data-part="pictureRow"><span class="tp-picture"></span><small>{format(text.minutesAgo, 3)}</small></div>
+          <div class="tp-entry" data-part="fileRow"><span>notes.pdf</span><small>{format(text.minutesAgo, 12)}</small></div>
+          <div class="tp-entry" data-part="wordRow"><span>{text.word}</span><small>{format(text.minutesAgo, 40)}</small></div>
+          <div class="tp-entry tp-hover" data-part="rowHover"></div>
+        </div>
+        <div class="tp-kinds"><span>{text.text}</span><span>{text.images}</span><span>{text.files}</span><i class="tp-icon tp-small" style={icon("trash")}></i></div>
+      </div>
+
+      <div class="tp-press" data-part="pressRing"></div>
+      <i class="tp-pointer" data-part="pointer"></i>
+    </div>
+    <div class="tp-key" data-part="keyCap"><span data-part="keyText"></span></div>
+  </div>
+</div>

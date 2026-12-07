@@ -1,7 +1,7 @@
 ---
 import { contact, stores } from "../data/site";
 import { t } from "../i18n";
-import { localeOf, pageUrl, type SitePage } from "../i18n/locales";
+import { isToolsPage, localeOf, pageUrl, type SitePage } from "../i18n/locales";
 import LanguageList from "./LanguageList.astro";
 
 interface Props {
@@ -11,21 +11,32 @@ interface Props {
 const { page } = Astro.props;
 const locale = localeOf(Astro.currentLocale);
 const text = t(locale.path);
+const tools = isToolsPage(page);
 ---
 <footer class="site-footer">
   <div class="footer-brand">
-    <img src="/art/readers-edition-256.webp" alt="" width="44" height="44" loading="lazy" />
+    <img src={tools ? "/art/errant-tools-256.webp" : "/art/readers-edition-256.webp"} alt="" width="44" height="44" loading="lazy" />
     <div>
-      <p class="footer-title">Errant Ant</p>
-      <p>{text.footer.tagline}</p>
+      <p class="footer-title">{tools ? "Errant Tools" : "Errant Ant"}</p>
+      <p>{tools ? text.tools.footer.tagline : text.footer.tagline}</p>
     </div>
   </div>
-  <nav aria-label="Footer">
-    <a href={stores.steam}>{text.footer.steam}</a>
-    <a href={stores.microsoft}>{text.footer.microsoft}</a>
-    <a href={pageUrl(locale.path, "privacy")}>{text.footer.privacy}</a>
-    <a href={`mailto:${contact}`}>{text.footer.contact}</a>
-  </nav>
+  {tools ? (
+    <nav aria-label="Footer">
+      <a href={pageUrl(locale.path, "home")}>{text.tools.footer.errantAnt}</a>
+      {stores.toolsMicrosoft && <a href={stores.toolsMicrosoft}>{text.footer.microsoft}</a>}
+      <a href={pageUrl(locale.path, "toolsPrivacy")}>{text.footer.privacy}</a>
+      <a href={`mailto:${contact}`}>{text.footer.contact}</a>
+    </nav>
+  ) : (
+    <nav aria-label="Footer">
+      <a href={stores.steam}>{text.footer.steam}</a>
+      <a href={stores.microsoft}>{text.footer.microsoft}</a>
+      <a href={pageUrl(locale.path, "privacy")}>{text.footer.privacy}</a>
+      <a href={pageUrl(locale.path, "tools")}>Errant Tools</a>
+      <a href={`mailto:${contact}`}>{text.footer.contact}</a>
+    </nav>
+  )}
   <nav class="footer-languages" aria-label={text.nav.language}>
     <LanguageList page={page} />
   </nav>

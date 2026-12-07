@@ -164,6 +164,137 @@ const sv: Dictionary = {
     contactTitle: "Kontakta oss",
     contactText: "Frågor om denna policy:"
   },
+  tools: {
+    meta: {
+      title: "Errant Tools: skärmavbilder, text från bilder, uppslag och urklippshistorik",
+      description: "Fyra tangenter för allt på din skärm: ta och fäst skärmavbilder, läs texten i bilder, slå upp ord och spara allt du kopierar.",
+      privacyTitle: "Integritetspolicy · Errant Tools",
+      privacyDescription: "Integritetspolicyn för appen Errant Tools."
+    },
+    nav: {
+      home: "Errant Tools – startsida",
+      keys: "Tangenter",
+      plans: "Gratis och Pro",
+      products: "Produkter"
+    },
+    hero: {
+      eyebrow: "Från skaparna av Errant Ant",
+      tagline: "Fyra tangenter för allt på din skärm.",
+      lede: "Ta och fäst skärmavbilder, läs texten i bilder, slå upp ord och spara allt du kopierar. På din dator, offline.",
+      storeSoon: "Kommer snart till Microsoft Store",
+      inErrantAnt: "Inbyggt i Errant Ant på Steam",
+      platforms: "Windows i Microsoft Store · på macOS och Linux ingår verktygen i Errant Ant"
+    },
+    keys: {
+      title: "En tangent för varje",
+      text: "Tryck på den i vilken app som helst. Det här är tangenterna den börjar med; ändra dem när du vill.",
+      play: "Visa {0}",
+      list: [
+        { key: "F1", name: "Skärmavbild", text: "Välj ett fönster eller ett område, markera det med en penna, en ruta eller en pil, och kopiera det, spara det eller fäst det ovanpå allt annat." },
+        { key: "F2", name: "Läs text", text: "Välj vilken del av skärmen som helst med text i, en bild, en video, ett låst dokument, så kopieras orden, redo att klistras in." },
+        { key: "F3", name: "Slå upp", text: "Markera ett ord i vilken app som helst så visas dess betydelse bredvid, från ordböcker på din dator." },
+        { key: "F4", name: "Urklipp", text: "Allt du kopierar, text, bilder och filer, sparat och sökbart, en tangent bort från att klistras in igen." }
+      ]
+    },
+    preview: {
+      before: "Le ",
+      word: "papillon",
+      after: " se pose sur la fleur.",
+      meaning: "fjäril",
+      meaningLabel: "Betydelse",
+      auto: "Auto",
+      language: "Svenska",
+      copied: "Text kopierad",
+      manager: "Urklippshanterare",
+      search: "Sök i kopior",
+      secondsAgo: "för {0} s sedan",
+      minutesAgo: "för {0} min sedan",
+      text: "Text",
+      images: "Bilder",
+      files: "Filer"
+    },
+    shots: {
+      title: "I användning",
+      alt: [
+        "Ett utsnitt av en fransk sida markerat med en ram, en pil, en smiley och en anteckning",
+        "Ett stycke på en fransk sida markerat, texten kopierad",
+        "Betydelse, form och exempel för det markerade franska ordet ”explique”",
+        "Urklippshanteraren över en fransk sida med kopierad text, skärmbilder och en fil"
+      ]
+    },
+    plans: {
+      title: "Gratis, och Pro när du vill ha mer",
+      free: "Gratis",
+      freeNote: "Inget konto, inget nätverk",
+      freeItems: [
+        "Skärmavbilder att kopiera, spara och fästa, upp till 3 fästa åt gången",
+        "En penna, en ruta och en pil i en färg",
+        "Uppslag i offlineordböcker",
+        "De senaste 20 kopiorna: text, bilder och filer, med sökning"
+      ],
+      pro: "Pro",
+      proNote: "Ett köp som är ditt för alltid",
+      proItems: [
+        "Alla ritverktyg, färger, linjebredder och text; obegränsat antal fästa",
+        "Läs text i bilder (F2, och i skärmavbilder)",
+        "Översättningspaket för hela meningar, offline",
+        "Fästa kopior, anteckningar och längre historik i urklipp",
+        "Genomskinliga fönster och färgscheman"
+      ],
+      unlock: "Lås upp Pro i appen via Microsoft Store."
+    },
+    ant: {
+      text: "Lär du dig ett språk? **Errant Ant** har alla verktyg inbyggda, plus en läsare som minns orden du kan.",
+      link: "Möt Errant Ant"
+    },
+    footer: {
+      tagline: "Fyra tangenter för allt på din skärm.",
+      errantAnt: "Errant Ant"
+    },
+    privacy: {
+      eyebrow: "Errant Tools",
+      title: "Integritetspolicy",
+      effective: "Gäller från och med den 7 december 2026",
+      promiseTitle: "Vi samlar inte in personuppgifter.",
+      promiseText: "Errant Tools kräver inget konto och innehåller ingen analys, reklam, spårning, kraschrapportering eller AI. Dina skärmavbilder, texten appen läser, dina uppslag och din urklippshistorik stannar på din enhet.",
+      sections: [
+        {
+          title: "Data som lagras på din enhet",
+          paragraphs: [
+            "Din urklippshistorik (texten, bilderna och filerna du kopierar), dess anteckningar, din uppslagshistorik och dina inställningar lagras i Errant Tools egen datamapp på din enhet, åtskilda från Errant Ants data. Skärmavbilder du sparar hamnar i din mapp Bilder (på macOS där systemet sparar sina egna skärmavbilder), och fästa skärmavbilder stannar bara på skärmen tills du stänger dem. Inget av detta skickas till oss."
+          ]
+        },
+        {
+          title: "Läsning av skärmen och urklipp",
+          paragraphs: [
+            "Errant Tools tittar på skärmen bara när du trycker på tangenten för skärmavbild eller textläsning, och läser texten du har markerat bara när du trycker på uppslagstangenten. Text i bilder känns igen på din enhet av modellerna som följer med appen. Medan urklippshanteraren är på sparar den det du kopierar; du kan när som helst rensa historiken eller låta den rensas enligt ett schema. På macOS ber systemet dig om behörigheterna Hjälpmedel och Skärminspelning som funktionerna behöver."
+          ]
+        },
+        {
+          title: "Internet",
+          paragraphs: [
+            "Errant Tools ansluter till internet bara för att ladda ned de ordböcker och översättningspaket du väljer, från **GitHub**, som tar emot det varje internetförfrågan innehåller, till exempel din IP-adress, och hanterar det enligt sin egen integritetspolicy. Uppslag och översättningar körs sedan på din enhet."
+          ]
+        },
+        {
+          title: "Köp",
+          paragraphs: [
+            "Microsoft Store hanterar nedladdningar och köpet av Pro enligt sin egen integritetspolicy. Errant Tools frågar bara Store om Pro är upplåst och får inga betalnings- eller kontouppgifter."
+          ]
+        },
+        {
+          title: "Radera dina data",
+          paragraphs: [
+            "Du kan när som helst rensa urklippshistoriken i appen. För att ta bort allt, inklusive nedladdade ordböcker och översättningspaket, avinstallerar du Errant Tools och raderar dess datamapp."
+          ]
+        },
+        {
+          title: "Ändringar i denna policy",
+          paragraphs: ["Vi kan komma att uppdatera denna policy. Ändringar publiceras på denna sida med ett nytt datum för ikraftträdande."]
+        }
+      ] as { title: string; paragraphs: string[]; items?: string[]; after?: string }[]
+    }
+  },
   meanings: {
     en: {
       universally: "av alla; i alla fall",

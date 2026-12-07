@@ -164,6 +164,137 @@ const fi: Dictionary = {
     contactTitle: "Ota yhteyttä",
     contactText: "Kysymyksiä tästä käytännöstä:"
   },
+  tools: {
+    meta: {
+      title: "Errant Tools: kuvakaappaukset, teksti kuvista, sanahaku ja leikepöydän historia",
+      description: "Neljä näppäintä kaikkeen, mitä näytölläsi on: ota ja kiinnitä kuvakaappauksia, lue kuvien teksti, hae sanoja ja säilytä kaikki, mitä kopioit.",
+      privacyTitle: "Tietosuojakäytäntö · Errant Tools",
+      privacyDescription: "Errant Tools -sovelluksen tietosuojakäytäntö."
+    },
+    nav: {
+      home: "Errant Toolsin etusivu",
+      keys: "Näppäimet",
+      plans: "Ilmainen ja Pro",
+      products: "Tuotteet"
+    },
+    hero: {
+      eyebrow: "Errant Antin tekijöiltä",
+      tagline: "Neljä näppäintä kaikkeen, mitä näytölläsi on.",
+      lede: "Ota ja kiinnitä kuvakaappauksia, lue kuvien teksti, hae sanoja ja säilytä kaikki, mitä kopioit. Omalla tietokoneellasi, ilman verkkoa.",
+      storeSoon: "Tulossa pian Microsoft Storeen",
+      inErrantAnt: "Mukana Errant Antissa Steamissa",
+      platforms: "Windows Microsoft Storessa · macOS:ssä ja Linuxissa työkalut tulevat Errant Antin mukana"
+    },
+    keys: {
+      title: "Jokaiselle oma näppäin",
+      text: "Paina sitä missä tahansa sovelluksessa. Nämä ovat oletusnäppäimet; vaihda ne milloin haluat.",
+      play: "Näytä {0}",
+      list: [
+        { key: "F1", name: "Kuvakaappaus", text: "Valitse ikkuna tai alue, merkitse se kynällä, laatikolla tai nuolella ja kopioi, tallenna tai kiinnitä se kaiken muun päälle." },
+        { key: "F2", name: "Lue teksti", text: "Valitse mikä tahansa näytön kohta, jossa on tekstiä, kuva, video tai lukittu asiakirja, ja sanat kopioidaan liitettäviksi." },
+        { key: "F3", name: "Hae", text: "Valitse sana missä tahansa sovelluksessa, niin sen merkitys tulee viereen tietokoneellasi olevista sanakirjoista." },
+        { key: "F4", name: "Leikepöytä", text: "Kaikki, mitä kopioit, tekstit, kuvat ja tiedostot, tallessa ja haettavissa, yhden näppäimen päässä uudesta liittämisestä." }
+      ]
+    },
+    preview: {
+      before: "Le ",
+      word: "papillon",
+      after: " se pose sur la fleur.",
+      meaning: "perhonen",
+      meaningLabel: "Merkitys",
+      auto: "Automaattinen",
+      language: "Suomi",
+      copied: "Teksti kopioitu",
+      manager: "Leikepöydän hallinta",
+      search: "Hae kopioista",
+      secondsAgo: "{0} s sitten",
+      minutesAgo: "{0} min sitten",
+      text: "Teksti",
+      images: "Kuvat",
+      files: "Tiedostot"
+    },
+    shots: {
+      title: "Käytössä",
+      alt: [
+        "Ranskankielisen sivun alue merkittynä kehyksellä, nuolella, hymiöllä ja muistiinpanolla",
+        "Ranskankielisen sivun kappale valittuna, sen teksti kopioitu",
+        "Valitun ranskalaisen sanan ”explique” merkitys, muoto ja esimerkit",
+        "Leikepöydän hallinta ranskankielisen sivun päällä: kopioitua tekstiä, kuvakaappauksia ja tiedosto"
+      ]
+    },
+    plans: {
+      title: "Ilmainen, ja Pro kun haluat enemmän",
+      free: "Ilmainen",
+      freeNote: "Ei tiliä, ei verkkoa",
+      freeItems: [
+        "Kuvakaappaukset kopioitavaksi, tallennettavaksi ja kiinnitettäviksi, enintään 3 kiinnitettyä kerralla",
+        "Kynä, laatikko ja nuoli yhdellä värillä",
+        "Sanahaku offline-sanakirjoista",
+        "20 viimeisintä kopiota: tekstit, kuvat ja tiedostot, hakutoiminnolla"
+      ],
+      pro: "Pro",
+      proNote: "Yksi ostos, pysyvästi sinun",
+      proItems: [
+        "Kaikki piirtotyökalut, värit, viivanleveydet ja teksti; rajattomasti kiinnitettyjä",
+        "Lue teksti kuvista (F2 ja kuvakaappauksissa)",
+        "Käännöspaketit kokonaisille lauseille, ilman verkkoa",
+        "Leikepöydän kiinnitykset, muistiinpanot ja pidempi historia",
+        "Läpikuultavat ikkunat ja värimaailmat"
+      ],
+      unlock: "Avaa Pro sovelluksessa Microsoft Storen kautta."
+    },
+    ant: {
+      text: "Opetteletko kieltä? **Errant Antissa** on kaikki työkalut valmiina sekä lukuohjelma, joka muistaa osaamasi sanat.",
+      link: "Tutustu Errant Antiin"
+    },
+    footer: {
+      tagline: "Neljä näppäintä kaikkeen, mitä näytölläsi on.",
+      errantAnt: "Errant Ant"
+    },
+    privacy: {
+      eyebrow: "Errant Tools",
+      title: "Tietosuojakäytäntö",
+      effective: "Voimassa 7.12.2026 alkaen",
+      promiseTitle: "Emme kerää henkilötietoja.",
+      promiseText: "Errant Tools ei vaadi tiliä, eikä se sisällä analytiikkaa, mainontaa, seurantaa, kaatumisraportointia tai tekoälyä. Kuvakaappauksesi, sovelluksen lukema teksti, sanahakusi ja leikepöydän historiasi pysyvät laitteellasi.",
+      sections: [
+        {
+          title: "Laitteellesi tallennetut tiedot",
+          paragraphs: [
+            "Leikepöydän historiasi (kopioimasi tekstit, kuvat ja tiedostot), sen muistiinpanot, hakuhistoriasi ja asetuksesi tallennetaan Errant Toolsin omaan datakansioon laitteellasi, erillään Errant Antin tiedoista. Tallentamasi kuvakaappaukset menevät Kuvat-kansioosi (macOS:ssä sinne, minne järjestelmä tallentaa omat kuvakaappauksensa), ja kiinnitetyt kuvakaappaukset pysyvät vain näytölläsi, kunnes suljet ne. Mitään tästä ei lähetetä meille."
+          ]
+        },
+        {
+          title: "Näytön ja leikepöydän lukeminen",
+          paragraphs: [
+            "Errant Tools katsoo näyttöä vain, kun painat sen kuvakaappaus- tai tekstinlukunäppäintä, ja lukee valitsemasi tekstin vain, kun painat sen hakunäppäintä. Kuvien teksti tunnistetaan laitteellasi sovelluksen mukana tulevilla malleilla. Kun leikepöydän hallinta on päällä, se säilyttää kopioimasi; voit tyhjentää historian milloin tahansa tai antaa sen tyhjentyä aikataulun mukaan. macOS:ssä järjestelmä pyytää sinulta Käyttöapu- ja Näytön tallennus -luvat, joita nämä tarvitsevat."
+          ]
+        },
+        {
+          title: "Internet",
+          paragraphs: [
+            "Errant Tools muodostaa internetyhteyden vain ladatakseen valitsemasi sanakirjat ja käännöspaketit **GitHubista**, joka vastaanottaa sen, mitä mikä tahansa internetpyyntö sisältää, kuten IP-osoitteesi, ja käsittelee sitä oman tietosuojakäytäntönsä mukaisesti. Sanahaut ja käännökset toimivat sen jälkeen laitteellasi."
+          ]
+        },
+        {
+          title: "Ostot",
+          paragraphs: [
+            "Microsoft Store hoitaa lataukset ja Pro-oston oman tietosuojakäytäntönsä mukaisesti. Errant Tools kysyy Storelta vain, onko Pro avattu, eikä saa maksu- tai tilitietoja."
+          ]
+        },
+        {
+          title: "Tietojesi poistaminen",
+          paragraphs: [
+            "Voit tyhjentää leikepöydän historian sovelluksessa milloin tahansa. Jos haluat poistaa kaiken, myös ladatut sanakirjat ja käännöspaketit, poista Errant Toolsin asennus ja poista sen datakansio."
+          ]
+        },
+        {
+          title: "Muutokset tähän käytäntöön",
+          paragraphs: ["Voimme päivittää tätä käytäntöä. Muutokset julkaistaan tällä sivulla uuden voimaantulopäivän kanssa."]
+        }
+      ] as { title: string; paragraphs: string[]; items?: string[]; after?: string }[]
+    }
+  },
   meanings: {
     en: {
       universally: "yleisesti; kaikkien mielestä",

@@ -164,6 +164,137 @@ const ro: Dictionary = {
     contactTitle: "Contactează-ne",
     contactText: "Întrebări despre această politică:"
   },
+  tools: {
+    meta: {
+      title: "Errant Tools: capturi de ecran, text din imagini, căutare și istoric clipboard",
+      description: "Patru taste pentru tot ce ai pe ecran: fă și fixează capturi de ecran, citește textul din imagini, caută cuvinte și păstrează tot ce copiezi.",
+      privacyTitle: "Politica de confidențialitate · Errant Tools",
+      privacyDescription: "Politica de confidențialitate a aplicației Errant Tools."
+    },
+    nav: {
+      home: "Errant Tools – acasă",
+      keys: "Taste",
+      plans: "Gratuit și Pro",
+      products: "Produse"
+    },
+    hero: {
+      eyebrow: "De la creatorii Errant Ant",
+      tagline: "Patru taste pentru tot ce ai pe ecran.",
+      lede: "Fă și fixează capturi de ecran, citește textul din imagini, caută cuvinte și păstrează tot ce copiezi. Pe computerul tău, offline.",
+      storeSoon: "În curând în Microsoft Store",
+      inErrantAnt: "Inclus în Errant Ant pe Steam",
+      platforms: "Windows în Microsoft Store · pe macOS și Linux, instrumentele vin cu Errant Ant"
+    },
+    keys: {
+      title: "Câte o tastă pentru fiecare",
+      text: "Apas-o în orice aplicație. Acestea sunt tastele de la început; schimbă-le oricând vrei.",
+      play: "Arată {0}",
+      list: [
+        { key: "F1", name: "Captură de ecran", text: "Alege o fereastră sau o zonă, marcheaz-o cu un creion, un dreptunghi sau o săgeată, apoi copiaz-o, salveaz-o sau fixeaz-o deasupra tuturor." },
+        { key: "F2", name: "Citește textul", text: "Alege orice parte a ecranului care conține text, o imagine, un videoclip, un document blocat, iar cuvintele sunt copiate, gata de lipit." },
+        { key: "F3", name: "Caută", text: "Selectează un cuvânt în orice aplicație și sensul lui apare alături, din dicționarele de pe computerul tău." },
+        { key: "F4", name: "Clipboard", text: "Tot ce copiezi, text, imagini și fișiere, păstrat și ușor de căutat, la o tastă distanță de a fi lipit din nou." }
+      ]
+    },
+    preview: {
+      before: "Le ",
+      word: "papillon",
+      after: " se pose sur la fleur.",
+      meaning: "fluture",
+      meaningLabel: "Sens",
+      auto: "Automat",
+      language: "Română",
+      copied: "Text copiat",
+      manager: "Manager de clipboard",
+      search: "Căutați în copii",
+      secondsAgo: "acum {0} s",
+      minutesAgo: "acum {0} min",
+      text: "Text",
+      images: "Imagini",
+      files: "Fișiere"
+    },
+    shots: {
+      title: "În acțiune",
+      alt: [
+        "O zonă dintr-o pagină în franceză marcată cu un chenar, o săgeată, un emoticon și o notă",
+        "Un paragraf dintr-o pagină în franceză selectat, cu textul copiat",
+        "Sensul, forma și exemple pentru cuvântul francez selectat „explique”",
+        "Managerul de clipboard peste o pagină în franceză, cu text copiat, capturi de ecran și un fișier"
+      ]
+    },
+    plans: {
+      title: "Gratuit, și Pro când vrei mai mult",
+      free: "Gratuit",
+      freeNote: "Fără cont, fără rețea",
+      freeItems: [
+        "Capturi de ecran de copiat, salvat și fixat, până la 3 fixate deodată",
+        "Un creion, un dreptunghi și o săgeată într-o singură culoare",
+        "Căutare în dicționare offline",
+        "Ultimele 20 de copii: text, imagini și fișiere, cu căutare"
+      ],
+      pro: "Pro",
+      proNote: "O singură achiziție, a ta pentru totdeauna",
+      proItems: [
+        "Toate instrumentele de desen, culorile, grosimile și textul; fixări nelimitate",
+        "Citirea textului din imagini (F2 și în capturile de ecran)",
+        "Pachete de traducere pentru propoziții întregi, offline",
+        "Fixări, notițe și un istoric mai lung în clipboard",
+        "Ferestre translucide și scheme de culori"
+      ],
+      unlock: "Deblochează Pro în aplicație, prin Microsoft Store."
+    },
+    ant: {
+      text: "Înveți o limbă? **Errant Ant** are toate instrumentele incluse, plus un cititor care ține minte cuvintele pe care le știi.",
+      link: "Descoperă Errant Ant"
+    },
+    footer: {
+      tagline: "Patru taste pentru tot ce ai pe ecran.",
+      errantAnt: "Errant Ant"
+    },
+    privacy: {
+      eyebrow: "Errant Tools",
+      title: "Politica de confidențialitate",
+      effective: "În vigoare de la 7 decembrie 2026",
+      promiseTitle: "Nu colectăm date personale.",
+      promiseText: "Errant Tools nu are nevoie de cont și nu conține analiză de utilizare, publicitate, urmărire, raportare a erorilor sau AI. Capturile tale de ecran, textul pe care îl citește, căutările tale și istoricul clipboardului rămân pe dispozitivul tău.",
+      sections: [
+        {
+          title: "Date stocate pe dispozitivul tău",
+          paragraphs: [
+            "Istoricul clipboardului (textul, imaginile și fișierele pe care le copiezi), notițele lui, istoricul căutărilor și setările sunt stocate în folderul de date propriu al Errant Tools, pe dispozitivul tău, separat de datele Errant Ant. Capturile de ecran pe care le salvezi ajung în folderul Imagini (pe macOS, acolo unde sistemul își salvează propriile capturi de ecran), iar capturile de ecran fixate rămân doar pe ecran până când le închizi. Nimic din toate acestea nu ne este trimis."
+          ]
+        },
+        {
+          title: "Citirea ecranului și a clipboardului",
+          paragraphs: [
+            "Errant Tools se uită la ecran doar când apeși tasta pentru captură de ecran sau pentru citirea textului și citește textul pe care l-ai selectat doar când apeși tasta de căutare. Textul din imagini este recunoscut pe dispozitivul tău de modelele care vin cu aplicația. Cât timp managerul de clipboard este activ, păstrează ce copiezi; poți șterge istoricul oricând sau îl poți lăsa să se șteargă după un program. Pe macOS, sistemul îți cere permisiunile „Accesibilitate” și „Înregistrarea ecranului” de care au nevoie acestea."
+          ]
+        },
+        {
+          title: "Internet",
+          paragraphs: [
+            "Errant Tools se conectează la internet doar pentru a descărca dicționarele și pachetele de traducere pe care le alegi, de pe **GitHub**, care primește ce conține orice cerere pe internet, cum ar fi adresa ta IP, și o tratează conform propriei politici de confidențialitate. Căutările și traducerile rulează apoi pe dispozitivul tău."
+          ]
+        },
+        {
+          title: "Achiziții",
+          paragraphs: [
+            "Microsoft Store se ocupă de descărcări și de achiziția Pro conform propriei politici de confidențialitate. Errant Tools doar întreabă Store-ul dacă Pro este deblocat și nu primește nicio informație despre plăți sau cont."
+          ]
+        },
+        {
+          title: "Ștergerea datelor tale",
+          paragraphs: [
+            "Poți șterge oricând istoricul clipboardului din aplicație. Ca să elimini totul, inclusiv dicționarele și pachetele de traducere descărcate, dezinstalează Errant Tools și șterge-i folderul de date."
+          ]
+        },
+        {
+          title: "Modificări ale acestei politici",
+          paragraphs: ["Putem actualiza această politică. Modificările sunt publicate pe această pagină cu o nouă dată de intrare în vigoare."]
+        }
+      ] as { title: string; paragraphs: string[]; items?: string[]; after?: string }[]
+    }
+  },
   meanings: {
     en: {
       universally: "de toată lumea; în orice caz",

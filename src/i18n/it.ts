@@ -164,6 +164,137 @@ const it: Dictionary = {
     contactTitle: "Contattaci",
     contactText: "Domande su questa informativa:"
   },
+  tools: {
+    meta: {
+      title: "Errant Tools: istantanee dello schermo, testo dalle immagini, ricerca e cronologia degli appunti",
+      description: "Quattro tasti per tutto ciò che hai sullo schermo: scatta e fissa istantanee dello schermo, leggi il testo nelle immagini, cerca le parole e conserva tutto ciò che copi.",
+      privacyTitle: "Informativa sulla privacy · Errant Tools",
+      privacyDescription: "L’informativa sulla privacy dell’app Errant Tools."
+    },
+    nav: {
+      home: "Pagina iniziale di Errant Tools",
+      keys: "Tasti",
+      plans: "Gratis e Pro",
+      products: "Prodotti"
+    },
+    hero: {
+      eyebrow: "Dai creatori di Errant Ant",
+      tagline: "Quattro tasti per tutto ciò che hai sullo schermo.",
+      lede: "Scatta e fissa istantanee dello schermo, leggi il testo nelle immagini, cerca le parole e conserva tutto ciò che copi. Sul tuo computer, offline.",
+      storeSoon: "Presto su Microsoft Store",
+      inErrantAnt: "Incluso in Errant Ant su Steam",
+      platforms: "Windows su Microsoft Store · su macOS e Linux gli strumenti sono inclusi in Errant Ant"
+    },
+    keys: {
+      title: "Un tasto per ciascuno",
+      text: "Premilo in qualsiasi app. Questi sono i tasti con cui parte; cambiali quando vuoi.",
+      play: "Mostra {0}",
+      list: [
+        { key: "F1", name: "Istantanea dello schermo", text: "Scegli una finestra o un’area, annotala con una penna, un riquadro o una freccia, poi copiala, salvala o fissala sopra a tutto." },
+        { key: "F2", name: "Leggi testo", text: "Scegli qualsiasi parte dello schermo che contenga testo, un’immagine, un video, un documento protetto, e le parole vengono copiate, pronte da incollare." },
+        { key: "F3", name: "Cerca", text: "Seleziona una parola in qualsiasi app e il suo significato compare accanto, dai dizionari sul tuo computer." },
+        { key: "F4", name: "Appunti", text: "Tutto ciò che copi, testo, immagini e file, conservato e ricercabile, a un tasto dall’essere incollato di nuovo." }
+      ]
+    },
+    preview: {
+      before: "Le ",
+      word: "papillon",
+      after: " se pose sur la fleur.",
+      meaning: "farfalla",
+      meaningLabel: "Significato",
+      auto: "Automatico",
+      language: "Italiano",
+      copied: "Testo copiato",
+      manager: "Gestore degli appunti",
+      search: "Cerca nelle copie",
+      secondsAgo: "{0} s fa",
+      minutesAgo: "{0} min fa",
+      text: "Testo",
+      images: "Immagini",
+      files: "File"
+    },
+    shots: {
+      title: "All’opera",
+      alt: [
+        "Una zona di una pagina in francese segnata con un riquadro, una freccia, uno smile e una nota",
+        "Un paragrafo di una pagina in francese selezionato, con il testo copiato",
+        "Significato, forma ed esempi della parola francese selezionata «explique»",
+        "Il gestore degli appunti sopra una pagina in francese, con testo copiato, screenshot e un file"
+      ]
+    },
+    plans: {
+      title: "Gratis, e Pro quando vuoi di più",
+      free: "Gratis",
+      freeNote: "Nessun account, nessuna rete",
+      freeItems: [
+        "Istantanee dello schermo da copiare, salvare e fissare, fino a 3 fissate alla volta",
+        "Una penna, un riquadro e una freccia in un colore",
+        "Ricerca nei dizionari offline",
+        "Le ultime 20 copie: testo, immagini e file, con ricerca"
+      ],
+      pro: "Pro",
+      proNote: "Un solo acquisto, tuo per sempre",
+      proItems: [
+        "Tutti gli strumenti di disegno, colori, spessori e testo; elementi fissati illimitati",
+        "Leggi il testo nelle immagini (F2, e nelle istantanee dello schermo)",
+        "Pacchetti di traduzione per frasi intere, offline",
+        "Copie fissate, note e una cronologia più lunga negli appunti",
+        "Finestre traslucide e schemi colori"
+      ],
+      unlock: "Sblocca Pro nell’app, tramite Microsoft Store."
+    },
+    ant: {
+      text: "Stai imparando una lingua? **Errant Ant** ha tutti gli strumenti integrati, più un lettore che ricorda le parole che conosci.",
+      link: "Scopri Errant Ant"
+    },
+    footer: {
+      tagline: "Quattro tasti per tutto ciò che hai sullo schermo.",
+      errantAnt: "Errant Ant"
+    },
+    privacy: {
+      eyebrow: "Errant Tools",
+      title: "Informativa sulla privacy",
+      effective: "In vigore dal 7 dicembre 2026",
+      promiseTitle: "Non raccogliamo dati personali.",
+      promiseText: "Errant Tools non richiede alcun account e non contiene analisi, pubblicità, tracciamento, segnalazione degli arresti anomali né IA. Le tue istantanee dello schermo, il testo che legge, le tue ricerche e la tua cronologia degli appunti restano sul tuo dispositivo.",
+      sections: [
+        {
+          title: "Dati memorizzati sul tuo dispositivo",
+          paragraphs: [
+            "La cronologia degli appunti (il testo, le immagini e i file che copi), le sue note, la cronologia delle ricerche e le impostazioni sono memorizzate nella cartella dati di Errant Tools sul tuo dispositivo, separate dai dati di Errant Ant. Le istantanee dello schermo che salvi finiscono nella cartella Immagini (su macOS, dove il sistema salva le proprie istantanee dello schermo), e le istantanee dello schermo fissate restano solo sul tuo schermo finché non le chiudi. Nulla di tutto questo viene inviato a noi."
+          ]
+        },
+        {
+          title: "Lettura dello schermo e degli appunti",
+          paragraphs: [
+            "Errant Tools guarda lo schermo solo quando premi il suo tasto per l’istantanea dello schermo o per la lettura del testo, e legge il testo che hai selezionato solo quando premi il suo tasto di ricerca. Il testo nelle immagini viene riconosciuto sul tuo dispositivo dai modelli inclusi nell’app. Mentre il gestore degli appunti è attivo, conserva ciò che copi; puoi cancellare la cronologia in qualsiasi momento o farla cancellare secondo una pianificazione. Su macOS, il sistema ti chiede i permessi Accessibilità e Registrazione schermo di cui queste funzioni hanno bisogno."
+          ]
+        },
+        {
+          title: "Internet",
+          paragraphs: [
+            "Errant Tools si connette a internet solo per scaricare i dizionari e i pacchetti di traduzione che scegli, da **GitHub**, che riceve ciò che porta qualsiasi richiesta internet, come il tuo indirizzo IP, e lo tratta secondo la propria informativa sulla privacy. Ricerche e traduzioni avvengono poi sul tuo dispositivo."
+          ]
+        },
+        {
+          title: "Acquisti",
+          paragraphs: [
+            "Microsoft Store gestisce i download e l’acquisto di Pro secondo la propria informativa sulla privacy. Errant Tools chiede allo Store soltanto se Pro è sbloccato, e non riceve alcuna informazione di pagamento o sull’account."
+          ]
+        },
+        {
+          title: "Eliminare i tuoi dati",
+          paragraphs: [
+            "Puoi cancellare la cronologia degli appunti nell’app in qualsiasi momento. Per rimuovere tutto, compresi i dizionari e i pacchetti di traduzione scaricati, disinstalla Errant Tools ed elimina la sua cartella dati."
+          ]
+        },
+        {
+          title: "Modifiche a questa informativa",
+          paragraphs: ["Potremmo aggiornare questa informativa. Le modifiche vengono pubblicate su questa pagina con una nuova data di entrata in vigore."]
+        }
+      ] as { title: string; paragraphs: string[]; items?: string[]; after?: string }[]
+    }
+  },
   meanings: {
     en: {
       universally: "universalmente; da tutti, in ogni caso",

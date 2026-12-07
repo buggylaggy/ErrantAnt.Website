@@ -1,0 +1,132 @@
+---
+import "../../styles/tools.css";
+import { stores } from "../../data/site";
+import { format, strong, t } from "../../i18n";
+import { localeOf, pageUrl } from "../../i18n/locales";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import ToolPreview from "./ToolPreview.astro";
+import clipboardShot from "../../assets/tools-screenshots/clipboard.webp";
+import lookUpShot from "../../assets/tools-screenshots/look-up.webp";
+import readTextShot from "../../assets/tools-screenshots/read-text.webp";
+import screenshotShot from "../../assets/tools-screenshots/screenshot.webp";
+
+/**
+ * Errant Tools' home page ("Keycaps"): the four keys in the hero choose the scene the showcase plays, then each tool in a
+ * line, real screenshots of the tools in use, Free and Pro, and Errant Ant at the foot.
+ */
+const locale = localeOf(Astro.currentLocale);
+const text = t(locale.path).tools;
+const keys = text.keys.list;
+// The tools' screenshots over a French reading page, in the keys' order.
+const shots = [screenshotShot, readTextShot, lookUpShot, clipboardShot];
+---
+<BaseLayout page="tools" title={text.meta.title} description={text.meta.description}>
+  <section class="tools-hero">
+    <div class="tools-hero-copy">
+      <p class="eyebrow">{text.hero.eyebrow}</p>
+      <h1>Errant Tools</h1>
+      <p class="tools-tagline">{text.hero.tagline}</p>
+      <p class="tools-lede">{text.hero.lede}</p>
+      <div class="tools-cta">
+        {stores.toolsMicrosoft ? (
+          <a class="store-badge" href={stores.toolsMicrosoft}><img src="/brand/microsoft-store-badge.svg" alt={t(locale.path).store.microsoftAlt} width="161" height="44" /></a>
+        ) : (
+          <span class="button tools-soon">{text.hero.storeSoon}</span>
+        )}
+        <a class="button button-quiet" href={stores.steam}>{text.hero.inErrantAnt}</a>
+      </div>
+      <p class="platforms">{text.hero.platforms}</p>
+    </div>
+    <div class="keycaps" role="group" aria-label={text.nav.keys}>
+      {keys.map((tool, i) => (
+        <button type="button" class="keycap" data-scene={i} aria-label={format(text.keys.play, `${tool.key} ${tool.name}`)} aria-pressed={i === 0 ? "true" : "false"}>
+          <b>{tool.key}</b>
+          <span>{tool.name}</span>
+        </button>
+      ))}
+    </div>
+  </section>
+
+  <section class="showcase" id="keys">
+    <div class="showcase-copy">
+      {keys.map((tool, i) => (
+        <div class="showcase-text" data-scene-text={i} hidden={i !== 0}>
+          <h2>{tool.key} · {tool.name}</h2>
+          <p>{tool.text}</p>
+        </div>
+      ))}
+      <div class="showcase-tabs">
+        {keys.map((tool, i) => (
+          <button type="button" data-scene={i} aria-label={format(text.keys.play, `${tool.key} ${tool.name}`)} aria-pressed={i === 0 ? "true" : "false"}>{tool.key}</button>
+        ))}
+      </div>
+    </div>
+    <ToolPreview />
+  </section>
+
+  <section class="tools-shots" data-reveal>
+    <h2>{text.shots.title}</h2>
+    <div class="shots">
+      {keys.map((tool, i) => (
+        <figure class="shot">
+          <img src={shots[i].src} alt={text.shots.alt[i]} width={shots[i].width} height={shots[i].height} loading="lazy" decoding="async" />
+          <figcaption><span class="mini-cap">{tool.key}</span>{tool.name}</figcaption>
+        </figure>
+      ))}
+    </div>
+  </section>
+
+  <section class="tools-keys" data-reveal>
+    <h2>{text.keys.title}</h2>
+    <p class="section-note">{text.keys.text}</p>
+    <ul>
+      {keys.map((tool) => (
+        <li>
+          <span class="mini-cap">{tool.key}</span>
+          <div>
+            <h3>{tool.name}</h3>
+            <p>{tool.text}</p>
+          </div>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <section class="tools-plans" id="plans" data-reveal>
+    <h2>{text.plans.title}</h2>
+    <div class="plans">
+      <div class="plan">
+        <h3>{text.plans.free} <small>{text.plans.freeNote}</small></h3>
+        <ul>{text.plans.freeItems.map((item) => <li>{item}</li>)}</ul>
+      </div>
+      <div class="plan plan-pro">
+        <h3>{text.plans.pro} <small>{text.plans.proNote}</small></h3>
+        <ul>{text.plans.proItems.map((item) => <li>{item}</li>)}</ul>
+      </div>
+    </div>
+    <p class="section-note">{text.plans.unlock}</p>
+  </section>
+
+  <aside class="tools-ant">
+    <img src="/art/readers-edition-256.webp" alt="" width="56" height="56" loading="lazy" />
+    <p set:html={strong(text.ant.text)} />
+    <a class="button" href={pageUrl(locale.path, "home")}>{text.ant.link}</a>
+  </aside>
+</BaseLayout>
+
+<script>
+  import { startToolPreview } from "../../scripts/toolPreview";
+
+  // The keycaps and the showcase's tabs choose the scene; the scene playing marks its key and shows its text.
+  const preview = document.querySelector<HTMLElement>("[data-tool-preview]");
+  if (preview) {
+    const buttons = [...document.querySelectorAll<HTMLButtonElement>("button[data-scene]")];
+    const texts = [...document.querySelectorAll<HTMLElement>("[data-scene-text]")];
+    const scenes = ["F1", "F2", "F3", "F4"].map((key) => ({ key }));
+    const player = startToolPreview(preview, scenes, (index) => {
+      for (const button of buttons) button.setAttribute("aria-pressed", String(Number(button.dataset.scene) === index));
+      texts.forEach((text, i) => (text.hidden = i !== index));
+    });
+    for (const button of buttons) button.addEventListener("click", () => player.select(Number(button.dataset.scene)));
+  }
+</script>
