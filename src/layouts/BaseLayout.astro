@@ -5,6 +5,7 @@ import "@fontsource-variable/source-sans-3";
 import "../styles/site.css";
 import SiteFooter from "../components/SiteFooter.astro";
 import SiteHeader from "../components/SiteHeader.astro";
+import { contact, publisher, stores } from "../data/site";
 import { t } from "../i18n";
 import { defaultLocale, isToolsPage, localeOf, locales, pageUrl, type SitePage } from "../i18n/locales";
 
@@ -23,10 +24,25 @@ const absolute = (path: string) => new URL(path, Astro.site).href;
 // Errant Tools' pages carry its name and icon; the rest are Errant Ant's.
 const tools = isToolsPage(page);
 const product = tools ? "Errant Tools" : "Errant Ant";
+const socialImage = absolute(tools ? "/art/errant-tools-512.png" : "/social-quiet-library.jpg");
+const homePage = page === "home" || page === "tools";
 // The first visit to an English home page (Errant Ant's or Errant Tools') goes to the browser's language, unless a
 // language was picked before.
-const landing = (page === "home" || page === "tools") && locale.path === defaultLocale;
+const landing = homePage && locale.path === defaultLocale;
 const landingPaths = Object.fromEntries(locales.map((other) => [other.path, pageUrl(other.path, page)]));
+// The home pages describe their app to search engines: what it is, where it runs, where to get it and who makes it.
+const structuredData = homePage && {
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  name: product,
+  description,
+  url: absolute(pageUrl(locale.path, page)),
+  image: socialImage,
+  applicationCategory: tools ? "UtilitiesApplication" : "EducationalApplication",
+  operatingSystem: tools ? "Windows" : "Windows, macOS, Linux",
+  installUrl: tools ? (stores.toolsMicrosoft ?? undefined) : [stores.steam, stores.microsoft],
+  publisher: { "@type": "Organization", name: publisher, email: contact }
+};
 ---
 <!doctype html>
 <html lang={locale.tag}>
@@ -71,7 +87,7 @@ const landingPaths = Object.fromEntries(locales.map((other) => [other.path, page
     <meta property="og:locale" content={locale.app.replace("-", "_")} />
     {tools ? (
       <>
-        <meta property="og:image" content={absolute("/art/errant-tools-512.png")} />
+        <meta property="og:image" content={socialImage} />
         <meta property="og:image:width" content="512" />
         <meta property="og:image:height" content="512" />
         <meta property="og:image:alt" content={product} />
@@ -79,13 +95,14 @@ const landingPaths = Object.fromEntries(locales.map((other) => [other.path, page
       </>
     ) : (
       <>
-        <meta property="og:image" content={absolute("/social-quiet-library.jpg")} />
+        <meta property="og:image" content={socialImage} />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
         <meta property="og:image:alt" content={text.meta.socialAlt} />
         <meta name="twitter:card" content="summary_large_image" />
       </>
     )}
+    {structuredData && <script type="application/ld+json" is:inline set:html={JSON.stringify(structuredData).replace(/</g, "\\u003c")} />}
     <script is:inline>document.documentElement.classList.add("js");</script>
   </head>
   <body>

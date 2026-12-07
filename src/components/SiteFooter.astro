@@ -1,5 +1,5 @@
 ---
-import { contact, stores } from "../data/site";
+import { contact, publisher, stores } from "../data/site";
 import { t } from "../i18n";
 import { isToolsPage, localeOf, pageUrl, type SitePage } from "../i18n/locales";
 import LanguageList from "./LanguageList.astro";
@@ -40,5 +40,5 @@ const tools = isToolsPage(page);
   <nav class="footer-languages" aria-label={text.nav.language}>
     <LanguageList page={page} />
   </nav>
-  <p class="footer-legal">© 2026 Buggy Laggy Limited</p>
+  <p class="footer-legal">© 2026 {publisher}</p>
 </footer>

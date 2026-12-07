@@ -45,6 +45,9 @@ export type SitePage = "home" | "privacy" | "tools" | "toolsPrivacy";
 
 const pagePaths: Record<SitePage, string> = { home: "", privacy: "privacy/", tools: "tools/", toolsPrivacy: "tools/privacy/" };
 
+/** Every page, as the routes under `src/pages/` build them in each language. */
+export const sitePages = Object.keys(pagePaths) as SitePage[];
+
 /** The address of `page` in the language at `path`. */
 export const pageUrl = (path: string, page: SitePage) => `${path === defaultLocale ? "/" : `/${path}/`}${pagePaths[page]}`;
 

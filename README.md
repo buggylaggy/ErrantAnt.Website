@@ -26,6 +26,12 @@ the app's own translations (`ErrantAnt/src/ErrantAnt.App/Resources/Tunables/Loca
 every translation that the English version applies. A first visit to `/` goes to the browser's language unless a
 language was picked from the menu before (`localStorage` `site.lang`); so does a first visit to `/tools/`.
 
+Discoverability: every page's head carries its description, canonical address, hreflang alternates and Open Graph tags,
+and the two home pages a JSON-LD `SoftwareApplication` (platforms, store links, the publisher from `src/data/site.ts`).
+Three endpoints in `src/pages/` are built from the same page list (`sitePages` in `src/i18n/locales.ts`), dictionaries
+and `site.ts`: `/sitemap.xml` (every page in every language with its alternates), `/robots.txt` (every crawler, AI
+crawlers included, may read everything) and `/llms.txt` (both apps in brief for AI agents, from the English text).
+
 Images: `public/art/` holds WebP copies of the author's Steam art in the ErrantAnt repository's `Assets/Steam/` (the
 quiet library painting `library_hero_r3_03_quiet_library_3840x1240.png`, the painted start page background
 `gouache-c-home-background-1920x1080.png`) and of the Reader's Edition app icon

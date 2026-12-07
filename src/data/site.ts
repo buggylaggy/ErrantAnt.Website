@@ -11,3 +11,6 @@ export const stores = {
 };
 
 export const contact = "dev@buggylaggy.com";
+
+/** The company that makes and sells both apps. */
+export const publisher = "Buggy Laggy Limited";
