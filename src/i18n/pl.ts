@@ -115,7 +115,7 @@ const pl: Dictionary = {
   privacy: {
     eyebrow: "Errant Ant",
     title: "Polityka prywatności",
-    effective: "Obowiązuje od 2 grudnia 2026 r.",
+    effective: "Obowiązuje od 9 grudnia 2026 r.",
     englishPrevails: "To jest tłumaczenie. W razie rozbieżności z wersją angielską obowiązuje wersja angielska.",
     promiseTitle: "Nie zbieramy danych osobowych.",
     promiseText: "Errant Ant nie wymaga konta i nie zawiera analityki, reklam, śledzenia ani raportowania awarii. Naszym jedynym serwerem jest serwer darmowego tłumaczenia z AI, który otrzymuje tylko słowa, o których przetłumaczenie go prosisz, i nie przechowuje niczego, co Cię identyfikuje.",
@@ -147,7 +147,7 @@ const pl: Dictionary = {
       {
         title: "Zakupy",
         paragraphs: [
-          "Zakupy i pobieranie obsługują Steam i Microsoft Store zgodnie z własnymi politykami prywatności. Errant Ant nie otrzymuje od nich żadnych informacji o płatnościach ani o koncie."
+          "Zakupy i pobieranie obsługują Steam i Microsoft Store zgodnie z własnymi politykami prywatności. Errant Ant nie otrzymuje od nich żadnych informacji o płatnościach ani o koncie. Wersja z Microsoft Store pyta sklep tylko o to, czy pełna wersja została kupiona."
         ]
       },
       {

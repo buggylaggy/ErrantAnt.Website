@@ -115,7 +115,7 @@ const hu: Dictionary = {
   privacy: {
     eyebrow: "Errant Ant",
     title: "Adatvédelmi irányelvek",
-    effective: "Hatályos: 2026. december 2.",
+    effective: "Hatályos: 2026. december 9.",
     englishPrevails: "Ez egy fordítás. Ha eltér az angol változattól, az angol változat az irányadó.",
     promiseTitle: "Nem gyűjtünk személyes adatokat.",
     promiseText: "Az Errant Ant használatához nem kell fiók, és nem tartalmaz analitikát, hirdetést, nyomkövetést vagy hibajelentés-küldést. Egyetlen szerverünk az ingyenes MI-fordításé, amely csak azokat a szavakat kapja meg, amelyeket lefordíttatsz vele, és semmit sem őriz meg, ami azonosítana téged.",
@@ -147,7 +147,7 @@ const hu: Dictionary = {
       {
         title: "Vásárlások",
         paragraphs: [
-          "A vásárlásokat és a letöltéseket a Steam és a Microsoft Store kezeli, saját adatvédelmi irányelveik szerint. Az Errant Ant semmilyen fizetési vagy fiókadatot nem kap tőlük."
+          "A vásárlásokat és a letöltéseket a Steam és a Microsoft Store kezeli, saját adatvédelmi irányelveik szerint. Az Errant Ant semmilyen fizetési vagy fiókadatot nem kap tőlük. A Microsoft Store-os verzió csak azt kérdezi meg az áruháztól, hogy megvásárolták-e a teljes verziót."
         ]
       },
       {

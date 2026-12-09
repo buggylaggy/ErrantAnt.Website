@@ -115,7 +115,7 @@ const ko: Dictionary = {
   privacy: {
     eyebrow: "Errant Ant",
     title: "개인정보 처리방침",
-    effective: "시행일: 2026년 12월 2일",
+    effective: "시행일: 2026년 12월 9일",
     englishPrevails: "이 문서는 번역본입니다. 영어 원문과 내용이 다를 경우 영어 원문이 적용됩니다.",
     promiseTitle: "저희는 개인정보를 수집하지 않습니다.",
     promiseText: "Errant Ant는 계정이 필요 없으며 분석, 광고, 추적, 충돌 보고 기능을 포함하지 않습니다. 저희의 유일한 서버는 무료 AI 번역 서버이며, 사용자가 번역을 요청한 단어만 받고 사용자를 식별하는 정보는 전혀 보관하지 않습니다.",
@@ -147,7 +147,7 @@ const ko: Dictionary = {
       {
         title: "구매",
         paragraphs: [
-          "Steam과 Microsoft Store는 각자의 개인정보 처리방침에 따라 구매와 다운로드를 처리합니다. Errant Ant는 이들로부터 결제 정보나 계정 정보를 받지 않습니다."
+          "Steam과 Microsoft Store는 각자의 개인정보 처리방침에 따라 구매와 다운로드를 처리합니다. Errant Ant는 이들로부터 결제 정보나 계정 정보를 받지 않습니다. Microsoft Store 버전은 정식 버전을 구매했는지만 스토어에 확인합니다."
         ]
       },
       {

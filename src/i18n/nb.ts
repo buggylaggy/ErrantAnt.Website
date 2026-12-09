@@ -115,7 +115,7 @@ const nb: Dictionary = {
   privacy: {
     eyebrow: "Errant Ant",
     title: "Personvernerklæring",
-    effective: "Gjelder fra 2. desember 2026",
+    effective: "Gjelder fra 9. desember 2026",
     englishPrevails: "Dette er en oversettelse. Hvis den avviker fra den engelske versjonen, gjelder den engelske versjonen.",
     promiseTitle: "Vi samler ikke inn personopplysninger.",
     promiseText: "Errant Ant krever ingen konto og inneholder ingen analyse, reklame, sporing eller krasjrapportering. Vår eneste server er serveren for den gratis KI-oversettelsen, som bare mottar ordene du ber den oversette, og ikke tar vare på noe som identifiserer deg.",
@@ -147,7 +147,7 @@ const nb: Dictionary = {
       {
         title: "Kjøp",
         paragraphs: [
-          "Steam og Microsoft Store håndterer kjøp og nedlastinger etter sine egne personvernerklæringer. Errant Ant mottar ingen betalings- eller kontoopplysninger fra dem."
+          "Steam og Microsoft Store håndterer kjøp og nedlastinger etter sine egne personvernerklæringer. Errant Ant mottar ingen betalings- eller kontoopplysninger fra dem. Versjonen fra Microsoft Store spør bare butikken om fullversjonen er kjøpt."
         ]
       },
       {

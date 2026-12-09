@@ -115,7 +115,7 @@ const nl: Dictionary = {
   privacy: {
     eyebrow: "Errant Ant",
     title: "Privacybeleid",
-    effective: "Van kracht vanaf 2 december 2026",
+    effective: "Van kracht vanaf 9 december 2026",
     englishPrevails: "Dit is een vertaling. Als deze afwijkt van de Engelse versie, geldt de Engelse versie.",
     promiseTitle: "We verzamelen geen persoonsgegevens.",
     promiseText: "Errant Ant heeft geen account nodig en bevat geen analyses, advertenties, tracking of crashrapportage. Onze enige server is die van de gratis AI-vertaling, die alleen de woorden ontvangt die je hem vraagt te vertalen en niets bewaart wat jou identificeert.",
@@ -147,7 +147,7 @@ const nl: Dictionary = {
       {
         title: "Aankopen",
         paragraphs: [
-          "Steam en de Microsoft Store verwerken aankopen en downloads volgens hun eigen privacybeleid. Errant Ant ontvangt van hen geen betalings- of accountgegevens."
+          "Steam en de Microsoft Store verwerken aankopen en downloads volgens hun eigen privacybeleid. Errant Ant ontvangt van hen geen betalings- of accountgegevens. De versie uit de Microsoft Store vraagt de Store alleen of de volledige versie is gekocht."
         ]
       },
       {

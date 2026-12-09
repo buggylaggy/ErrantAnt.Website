@@ -115,7 +115,7 @@ const cs: Dictionary = {
   privacy: {
     eyebrow: "Errant Ant",
     title: "Zásady ochrany osobních údajů",
-    effective: "Účinné od 2. prosince 2026",
+    effective: "Účinné od 9. prosince 2026",
     englishPrevails: "Toto je překlad. Pokud se liší od anglické verze, platí anglická verze.",
     promiseTitle: "Neshromažďujeme osobní údaje.",
     promiseText: "Errant Ant nevyžaduje účet a neobsahuje žádnou analytiku, reklamu, sledování ani hlášení pádů. Náš jediný server je server bezplatného překladu pomocí AI, který přijímá jen slova, o jejichž překlad ho požádáte, a neuchovává nic, co by vás identifikovalo.",
@@ -147,7 +147,7 @@ const cs: Dictionary = {
       {
         title: "Nákupy",
         paragraphs: [
-          "Nákupy a stahování zajišťují Steam a Microsoft Store podle svých vlastních zásad ochrany osobních údajů. Errant Ant od nich nedostává žádné platební údaje ani údaje o účtu."
+          "Nákupy a stahování zajišťují Steam a Microsoft Store podle svých vlastních zásad ochrany osobních údajů. Errant Ant od nich nedostává žádné platební údaje ani údaje o účtu. Verze z Microsoft Store se obchodu jen ptá, zda byla plná verze zakoupena."
         ]
       },
       {

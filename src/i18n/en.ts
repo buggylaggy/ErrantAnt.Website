@@ -118,7 +118,7 @@ const en = {
   privacy: {
     eyebrow: "Errant Ant",
     title: "Privacy policy",
-    effective: "Effective 2 December 2026",
+    effective: "Effective 9 December 2026",
     /** Shown on translations only. */
     englishPrevails: "This is a translation. If it differs from the English version, the English version applies.",
     promiseTitle: "We do not collect personal data.",
@@ -151,7 +151,7 @@ const en = {
       {
         title: "Purchases",
         paragraphs: [
-          "Steam and the Microsoft Store handle purchases and downloads under their own privacy policies. Errant Ant receives no payment or account information from them."
+          "Steam and the Microsoft Store handle purchases and downloads under their own privacy policies. Errant Ant receives no payment or account information from them. The Microsoft Store version only asks the Store whether the full version has been bought."
         ]
       },
       {

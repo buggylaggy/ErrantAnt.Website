@@ -115,7 +115,7 @@ const tr: Dictionary = {
   privacy: {
     eyebrow: "Errant Ant",
     title: "Gizlilik politikası",
-    effective: "Yürürlük tarihi: 2 Aralık 2026",
+    effective: "Yürürlük tarihi: 9 Aralık 2026",
     englishPrevails: "Bu bir çeviridir. İngilizce sürümden farklı olması durumunda İngilizce sürüm geçerlidir.",
     promiseTitle: "Kişisel veri toplamıyoruz.",
     promiseText: "Errant Ant hesap gerektirmez; analiz, reklam, izleme ya da çökme raporlama içermez. Tek sunucumuz ücretsiz yapay zekâ çevirisinin sunucusudur; yalnızca çevirmesini istediğiniz kelimeleri alır ve sizi tanımlayan hiçbir şey saklamaz.",
@@ -147,7 +147,7 @@ const tr: Dictionary = {
       {
         title: "Satın almalar",
         paragraphs: [
-          "Steam ve Microsoft Store, satın almaları ve indirmeleri kendi gizlilik politikalarına göre yürütür. Errant Ant onlardan hiçbir ödeme veya hesap bilgisi almaz."
+          "Steam ve Microsoft Store, satın almaları ve indirmeleri kendi gizlilik politikalarına göre yürütür. Errant Ant onlardan hiçbir ödeme veya hesap bilgisi almaz. Microsoft Store sürümü mağazaya yalnızca tam sürümün satın alınıp alınmadığını sorar."
         ]
       },
       {

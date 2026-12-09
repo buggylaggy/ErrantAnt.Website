@@ -115,7 +115,7 @@ const zhTw: Dictionary = {
   privacy: {
     eyebrow: "Errant Ant",
     title: "隱私權政策",
-    effective: "2026年12月2日生效",
+    effective: "2026年12月9日生效",
     englishPrevails: "本文為翻譯版本。如與英文版本有所不同，以英文版本為準。",
     promiseTitle: "我們不蒐集個人資料。",
     promiseText: "Errant Ant 不需要帳號，也不含任何分析、廣告、追蹤或當機回報功能。我們唯一的伺服器是免費 AI 翻譯的伺服器，它只接收你要求翻譯的字詞，不保留任何能識別你身分的資訊。",
@@ -147,7 +147,7 @@ const zhTw: Dictionary = {
       {
         title: "購買",
         paragraphs: [
-          "Steam 和 Microsoft Store 依其各自的隱私權政策處理購買和下載。Errant Ant 不會從它們那裡收到任何付款或帳號資訊。"
+          "Steam 和 Microsoft Store 依其各自的隱私權政策處理購買和下載。Errant Ant 不會從它們那裡收到任何付款或帳號資訊。Microsoft Store 版只會向商店確認是否已購買完整版。"
         ]
       },
       {

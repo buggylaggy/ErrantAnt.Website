@@ -115,7 +115,7 @@ const de: Dictionary = {
   privacy: {
     eyebrow: "Errant Ant",
     title: "Datenschutzerklärung",
-    effective: "Gültig ab 2. Dezember 2026",
+    effective: "Gültig ab 9. Dezember 2026",
     englishPrevails: "Dies ist eine Übersetzung. Weicht sie von der englischen Fassung ab, gilt die englische Fassung.",
     promiseTitle: "Wir erheben keine personenbezogenen Daten.",
     promiseText: "Errant Ant braucht kein Konto und enthält keine Analyse, keine Werbung, kein Tracking und keine Absturzberichte. Unser einziger Server ist der für die kostenlose KI-Übersetzung, der nur die Wörter empfängt, die du übersetzen lassen möchtest, und nichts aufbewahrt, was dich identifiziert.",
@@ -147,7 +147,7 @@ const de: Dictionary = {
       {
         title: "Käufe",
         paragraphs: [
-          "Steam und der Microsoft Store wickeln Käufe und Downloads nach ihren eigenen Datenschutzerklärungen ab. Errant Ant erhält von ihnen keine Zahlungs- oder Kontoinformationen."
+          "Steam und der Microsoft Store wickeln Käufe und Downloads nach ihren eigenen Datenschutzerklärungen ab. Errant Ant erhält von ihnen keine Zahlungs- oder Kontoinformationen. Die Version aus dem Microsoft Store fragt den Store nur, ob die Vollversion gekauft wurde."
         ]
       },
       {

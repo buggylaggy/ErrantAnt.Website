@@ -115,7 +115,7 @@ const fi: Dictionary = {
   privacy: {
     eyebrow: "Errant Ant",
     title: "Tietosuojakäytäntö",
-    effective: "Voimassa 2.12.2026 alkaen",
+    effective: "Voimassa 9.12.2026 alkaen",
     englishPrevails: "Tämä on käännös. Jos se poikkeaa englanninkielisestä versiosta, sovelletaan englanninkielistä versiota.",
     promiseTitle: "Emme kerää henkilötietoja.",
     promiseText: "Errant Ant ei vaadi tiliä, eikä se sisällä analytiikkaa, mainontaa, seurantaa tai kaatumisraportointia. Ainoa palvelimemme on ilmaisen tekoälykäännöksen palvelin, joka vastaanottaa vain sanat, jotka pyydät sitä kääntämään, eikä säilytä mitään, mikä tunnistaa sinut.",
@@ -147,7 +147,7 @@ const fi: Dictionary = {
       {
         title: "Ostot",
         paragraphs: [
-          "Steam ja Microsoft Store hoitavat ostot ja lataukset omien tietosuojakäytäntöjensä mukaisesti. Errant Ant ei saa niiltä maksu- tai tilitietoja."
+          "Steam ja Microsoft Store hoitavat ostot ja lataukset omien tietosuojakäytäntöjensä mukaisesti. Errant Ant ei saa niiltä maksu- tai tilitietoja. Microsoft Storen versio kysyy kaupalta vain, onko täysversio ostettu."
         ]
       },
       {
